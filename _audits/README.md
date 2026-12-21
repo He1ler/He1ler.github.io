@@ -29,5 +29,5 @@ on github.com once pushed.
 8. **LinkedIn**: fix the URL spelling (`korolchuck` → `korolchuk`, then update site + CV links), pick
    Raccoons Games as the intro position, new headline/About, Featured with store links and clips.
 9. **GitHub**: profile README, pin 2–3 repos with READMEs/GIFs (nothing pinned, 0 stars today).
-10. **Confirm ownership** of the "probable" listings (Math Solitaire, Throne Siege, the Winaaagame
-    studio titles) before linking them.
+10. ~~Confirm ownership of the "probable" listings~~ — confirmed by the owner 2026-12-21; see
+    `creatives-plan.md` section 8 for all decisions (Tinyfront name, no publisher media for now).

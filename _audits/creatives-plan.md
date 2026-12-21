@@ -18,8 +18,8 @@ App Store, Google Play, YouTube, ad-library searches). Open it in Excel and filt
 | quality | A portfolio-ready · B usable after crop/trim/encode · C raw/dev material |
 | notes | trim hints, "UNCONFIRMED listing", publisher credit, etc. |
 
-Useful filters: `on_site = n` + `quality = A`; `kind = trailer`; `notes` contains `UNCONFIRMED` (confirm
-before use). Store media belongs to the publisher: use it with credit ("Developed for KNK DEVELOP").
+Useful filters: `on_site = n` + `quality = A`; `kind = trailer`; `notes` contains `owner-confirmed` (listings
+matched by title and confirmed by the owner from memory). Store media belongs to the publisher: use it with credit ("Developed for KNK DEVELOP").
 Steam trailers are HLS streams now (no mp4); use the YouTube copies or the Steam widget.
 
 ## 2. Where creatives come from
@@ -47,7 +47,7 @@ Void Island, Fall of Winnterwall (only a design deck).
    `com.rg.tinyfront`) with new bright-cartoon art. The site shows the older dark/pixel art. The new art
    is in the Figma mockups, `WinGameplayArena1/2.mp4` and `LoadingScreen.png` (Tinyfront key art). The art
    change itself (`arena3_attack_old_vs_new.jpg`, UnitsReskin GIF) is the best case-study material in the
-   catalog. A "Throne Siege" Play listing by Plushy Bug also exists — unconfirmed.
+   catalog. A "Throne Siege" Play listing by Plushy Bug also exists (owner-confirmed). Decision: show it as Tinyfront.
 2. **Math Solitaire is the biggest unused pool** (151 A/B local items, 0 images on site). The 41 skin
    screenshots (photo backgrounds: water lilies, cherry blossom, Venice, seashells…) are the most
    eye-catching images you own; the 25 ad creatives and the playable ad prove UA/monetization work.
@@ -149,24 +149,42 @@ frames with ad captions.
 
 ## 7. Execution plan
 
-- **Phase 0 — your decisions** (questions below).
-- **Phase 1 — creatives, no layout change:** pick from the catalog → download chosen web media into
-  `_originals` → encode per `CLAUDE.md` → add to galleries in this order: Math Solitaire, Grid Guardians,
-  Countryballs (trailer, Zombie, DLC 4K, English shots), Throne/Tinyfront new art, KidsProject, Last
-  Outpost, EpicUkraine, Jump-n-Slash and Game Jam clips. Add store links, badges and metrics.
+- **Phase 0 — your decisions:** done, see section 8.
+- **Phase 1 — creatives, no layout change:** pick own material from the catalog → encode per `CLAUDE.md`
+  → add to galleries in this order: Math Solitaire, Tinyfront new art (+ rename), Grid Guardians stills,
+  Countryballs (Zombie, v3.0, DLC 4K), KidsProject and Last Outpost frames, EpicUkraine, Jump-n-Slash and
+  Game Jam clips; rename NWO. Store links and metrics once confirmed (section 8, point 3).
 - **Phase 2 — style:** hero, Steam-style flagship cards, tier hierarchy, neon clean-up, device frames, fonts
   (pairs with the performance fixes in `portfolio-audit.md`: lazy posters, preview loops).
 - **Phase 3 — optional:** a 60–90 s showreel cut from trailers + new clips, the UnboltMe capture, hosting
   the Math playable, a local thumbnail viewer for the catalog.
 
-## 8. Questions for you
+## 8. Decisions (owner, 2026-12-21)
 
-1. Throne Siege or Tinyfront: which name and which art should the site show (or both, as a reskin story)?
-2. Are these yours: Math Solitaire (RexGround Play / Webmate iOS), Throne Siege (Plushy Bug), and the
-   Winaaagame-studio titles (Gas Station, Road Builder 3d, Scale Master 3D, Jump and Slash, Crush and
-   Create, Aircraft Hunter 3D = Ship Hunter?, Lost at Ocean = Survival Raft?)
-3. OK to show publisher store media and trailers with a credit line?
-4. Is NWO = "NWO - Anarchy Collapsed" on Steam?
-5. Should Grid Guardians move up to Flagship, and the two Countryballs sections (plus DLC) become one case
-   study?
-6. Extract NWO `Recordings.rar` (2.9 GB) to look for better clips?
+These override anything above that says otherwise.
+
+1. **Tinyfront**: the Throne Siege section becomes Tinyfront: Battle Cards and shows the new art.
+2. **All listed store pages are the owner's** (from memory): Math Solitaire (RexGround / Webmate),
+   Throne Siege (Plushy Bug), Gas Station Simulator, Road Builder 3d, Scale Master 3D, Jump and Slash,
+   Crush and Create, Aircraft Hunter 3D (Ship Hunter), Lost at Ocean (Survival Raft). The catalog notes say
+   "owner-confirmed (from memory)"; double-check a listing before quoting its numbers.
+3. **No publisher store media for now**: no Steam/App Store/Play screenshots, key art or trailers on the
+   site. Use own recordings, own captures and frames from clips. The web rows stay in the catalog for later.
+   Store *links* and metrics are not media; confirm them when Phase 1 starts.
+4. **NWO = "NWO - Anarchy Collapsed"** on Steam.
+5. **Grid Guardians stays in Mobile Games.** The two Countryballs sections (and the DLC) are decided in
+   the design phase.
+6. **NWO `Recordings.rar`: not now.**
+
+### What changes in Phase 1 because of these
+
+| Project | Plan now |
+|---|---|
+| Tinyfront (ex Throne Siege) | Rename; new-art clips cut from `WinGameplayArena1/2`, `Movie_001/002/004`; mockup strip; before/after |
+| Countryballs (Steam) | Own material only: Zombie and v3.0 clips, 7680x4320 stills; no Steam trailer/key art |
+| Secret Technologies DLC | 4K DLC stills, DLC GIFs and clips (local); layout decided in design phase |
+| NWO | Rename to "NWO - Anarchy Collapsed"; keep current media |
+| Math Solitaire | Unchanged (all own material) |
+| Grid Guardians | Stills from the 3 local 1920x1080 clips + `Image Sequence_001`; stays in Mobile Games |
+| KidsProject, Last Outpost | Frames from the site's own clips (no store screenshots) |
+| UnboltMe, Jump-n-Slash, Game Jam, EpicUkraine | Unchanged (all own material) |
