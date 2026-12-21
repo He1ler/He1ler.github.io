@@ -5,6 +5,8 @@
 | [portfolio-audit.md](portfolio-audit.md) | he1ler.github.io: scorecard, 18 ranked findings, 3-phase improvement plan |
 | [project-assets-local.md](project-assets-local.md) | Media for all 32 projects found on this PC vs what the site shows |
 | [project-assets-web.md](project-assets-web.md) | Public store pages, trailers and metrics per project; GitHub profile |
+| [creatives-plan.md](creatives-plan.md) | Per-project creative picks, recording needs, style proposals, execution plan, open questions |
+| [creatives-catalog.csv](creatives-catalog.csv) | 1,038 creatives (site, local, Steam/App Store/Play/YouTube links) to choose from; open in Excel |
 | [linkedin-audit.md](linkedin-audit.md) | LinkedIn profile fixes with headline/About drafts (live profile not read: sign-in wall) |
 
 This folder is not served by GitHub Pages (Jekyll skips folders starting with `_`), but it is readable
