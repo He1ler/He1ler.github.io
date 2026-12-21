@@ -66,6 +66,8 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 - Public repo (free Pages needs it): nothing secret may be committed. `.claude/`, `_originals/` and
   `Projects-Overview-All.md` are in `.gitignore` (the `.claude/` folder stays on disk, untracked; its
   earlier commits remain in history).
+- `_audits/` holds audit reports (portfolio, project media, LinkedIn; start at `_audits/README.md`). Jekyll
+  skips `_` folders so Pages doesn't serve them, but they are public on github.com.
 - CDN scripts/styles carry SRI hashes (`integrity=`) and Swiper is pinned to an exact version
   (`swiper@11.2.10`); when bumping a version, recompute the sha384 or the library will not load.
 - The email is assembled at runtime by `email.js` from `data-user` / `data-domain` (`a.js-email`); do not
@@ -122,6 +124,6 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 
 ## Git
 - Work directly on `main` (no `develop`). Commit messages: `P-<N> <what was done>`, continuing the
-  existing counter (last used: P-71). Commit/push only when asked (the owner has OK'd periodic local
+  existing counter (last used: P-73). Commit/push only when asked (the owner has OK'd periodic local
   commits to save progress during multi-step work; pushing still needs an explicit ask).
 - Preview locally: `python3 -m http.server 8000` from this folder (see `.claude/launch.json`).
