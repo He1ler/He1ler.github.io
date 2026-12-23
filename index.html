@@ -9,6 +9,7 @@
   <meta name="description" content="Portfolio of Denys Korolchuk, Unity and C# game developer: gameplay videos and screenshots from mobile, casual and mid-core projects.">
   <title>Denys Korolchuk | Unity Game Developer Portfolio</title>
   <meta name="theme-color" content="#080808">
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="canonical" href="https://he1ler.github.io/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23080808%27/%3E%3Ctext x=%2732%27 y=%2743%27 font-family=%27Arial,sans-serif%27 font-size=%2732%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23ff003c%27%3EDK%3C/text%3E%3C/svg%3E">
   <!-- Open Graph / social preview -->
@@ -40,14 +41,14 @@
   <!-- ============================================================== -->
   <!-- CUSTOM STYLES                                                  -->
   <!-- ============================================================== -->
-  <link rel="stylesheet" href="main.css?v=20261011">
-  <link rel="stylesheet" href="animations.css?v=20261011">
-  <link rel="stylesheet" href="modal.css?v=20261011">
+  <link rel="stylesheet" href="main.css?v=20261223">
+  <link rel="stylesheet" href="animations.css?v=20261223">
+  <link rel="stylesheet" href="modal.css?v=20261223">
 
   <!-- Tailwind, precompiled from tailwind.input.css. Keep it the last stylesheet: its utilities must beat
        equal-specificity Swiper/custom rules (.swiper-slide display, arrow color) and its `pulse` keyframes
        must override the ones in animations.css, exactly as the former Play CDN's end-of-head <style> did. -->
-  <link rel="stylesheet" href="tailwind.css?v=20261011">
+  <link rel="stylesheet" href="tailwind.css?v=20261223">
 </head>
 
 <body class="bg-deep text-white">
@@ -133,7 +134,14 @@
     <div class="absolute bottom-0 left-0 w-full h-1 bg-red-700 shadow-[0_0_20px_5px_#ff0000] animate-pulse"></div>
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <h1 class="text-5xl md:text-7xl font-bold neon-red mb-4">Denys Korolchuk</h1>
-      <p class="mt-2 text-xl text-gray-400">Crafted with Unity, C#, and passion</p>
+      <p class="hero-role">Lead Unity Developer</p>
+      <p class="mt-3 text-lg text-gray-400">Mobile and PC games in Unity and C#: gameplay, UI, monetization and releases.</p>
+      <ul class="hero-proof" aria-label="Highlights">
+        <li><strong>500K+</strong>installs on Google Play</li>
+        <li><strong>79%</strong>positive on Steam</li>
+        <li><strong>30+</strong>games shipped and prototyped</li>
+        <li><strong>5+</strong>years in Unity</li>
+      </ul>
       
       <div class="mt-10 flex justify-center gap-4 flex-wrap">
         <!-- GitHub -->
@@ -171,12 +179,6 @@
       <div class="mt-12 flex justify-center gap-4 flex-wrap">
         <a href="#projects" class="inline-block px-8 py-3 bg-red-600 text-white font-bold rounded-full shadow-lg transform transition hover:bg-red-700 hover:scale-105 hover:shadow-[0_0_15px_rgba(255,0,60,0.5)]">
           View My Projects
-        </a>
-        <a href="#contact" class="btn-accent js-email" data-user="hellerkorol" data-domain="gmail.com">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-          </svg>
-          Email Me
         </a>
         <a href="cv.html" class="btn-accent">View CV</a>
       </div>
@@ -296,36 +298,36 @@
       <h2 id="featured-title" class="featured-title">Featured</h2>
       <div class="featured-grid">
 
-        <a class="featured-card" href="#throne-siege-rts-strategy" aria-label="Throne Siege, jump to project">
+        <a class="featured-card" href="#tinyfront-battle-cards" aria-label="Tinyfront: Battle Cards, jump to project">
           <div class="featured-media is-portrait">
-            <video poster="Videos/ThroneSiege/ThroneSiege10.jpg" muted loop playsinline preload="none" aria-hidden="true">
-              <source src="Videos/ThroneSiege/ThroneSiege10.mp4" type="video/mp4" />
+            <video data-poster="Videos/Tinyfront/Tinyfront1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+              <source src="Videos/Tinyfront/Tinyfront1.mp4" type="video/mp4" />
             </video>
           </div>
-          <div class="featured-info"><span class="featured-cat">Tactics Card Game</span><h3>Throne Siege</h3><p>Mobile 2D tactics card game: draft cards, place armies on a grid, watch battles auto-resolve.</p><span class="featured-cta">View project &rarr;</span></div>
+          <div class="featured-info"><span class="featured-cat">Tactics Card Game</span><h3>Tinyfront: Battle Cards</h3><p>Mobile 2D tactics card game: draft cards, place armies on a grid, watch battles auto-resolve.</p><span class="featured-cta">View project &rarr;</span></div>
         </a>
 
-        <a class="featured-card" href="#countryballs-power-protocol-steam" aria-label="Countryballs: Power Protocol, jump to project">
+        <a class="featured-card" href="#countryballs-power-protocol" aria-label="Countryballs: Power Protocol, jump to project">
           <div class="featured-media">
-            <video poster="Videos/Countryballs/Countryballs1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+            <video data-poster="Videos/Countryballs/Countryballs1.jpg" muted loop playsinline preload="none" aria-hidden="true">
               <source src="Videos/Countryballs/Countryballs1.mp4" type="video/mp4" />
             </video>
           </div>
           <div class="featured-info"><span class="featured-cat">Grand Strategy</span><h3>Countryballs: Power Protocol</h3><p>PC/Mac 2D grand-strategy: lead one of ~166 country-ball nations across a real-world map.</p><span class="featured-cta">View project &rarr;</span></div>
         </a>
 
-        <a class="featured-card" href="#nwo" aria-label="NWO, jump to project">
+        <a class="featured-card" href="#nwo" aria-label="NWO - Anarchy Collapsed, jump to project">
           <div class="featured-media">
-            <video poster="Videos/NWO/NWO1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+            <video data-poster="Videos/NWO/NWO1.jpg" muted loop playsinline preload="none" aria-hidden="true">
               <source src="Videos/NWO/NWO1.mp4" type="video/mp4" />
             </video>
           </div>
-          <div class="featured-info"><span class="featured-cat">Grand Strategy</span><h3>NWO</h3><p>2D grand-strategy on a real-world map.</p><span class="featured-cta">View project &rarr;</span></div>
+          <div class="featured-info"><span class="featured-cat">Grand Strategy</span><h3>NWO - Anarchy Collapsed</h3><p>2D grand-strategy on a real-world map.</p><span class="featured-cta">View project &rarr;</span></div>
         </a>
 
         <a class="featured-card" href="#ship-hunter" aria-label="Ship Hunter, jump to project">
           <div class="featured-media">
-            <video poster="Videos/Ship/Ship.jpg" muted loop playsinline preload="none" aria-hidden="true">
+            <video data-poster="Videos/Ship/Ship.jpg" muted loop playsinline preload="none" aria-hidden="true">
               <source src="Videos/Ship/Ship.mp4" type="video/mp4" />
             </video>
           </div>
@@ -347,11 +349,13 @@
   </div>
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.1: Throne Siege: RTS Strategy -->
+    <!-- PROJECT 1.1: Tinyfront: Battle Cards -->
     <!-- -------------------------------------------- -->
-    <section id="throne-siege-rts-strategy" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
-      <h2 class="text-3xl font-bold neon-red mb-4">Throne Siege: RTS Strategy</h2>
+    <section id="tinyfront-battle-cards" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
+      <span id="throne-siege-rts-strategy" class="legacy-anchor" aria-hidden="true"></span>
+      <h2 class="text-3xl font-bold neon-red mb-4">Tinyfront: Battle Cards</h2>
       <p class="project-meta"><span class="genre">Tactics Card Game</span><span>Lead Unity developer, gameplay + UI + release builds</span><span>Team of 10</span><span>Android, iOS, Web</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Published as</dt><dd>Tinyfront (RexGround) · Throne Siege (Plushy Bug)</dd></div><div><dt>Throne Siege on Google Play</dt><dd>1K+ installs · 4.0★ (63)</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.rg.tinyfront" target="_blank" rel="noopener noreferrer">Google Play · Tinyfront</a><a class="store-btn" href="https://play.google.com/store/apps/details?id=thrones.kingdom.tactics.war.card.fortress.takeover" target="_blank" rel="noopener noreferrer">Google Play · Throne Siege</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A full mobile strategy product with its own meta game. Every round the player drafts cards to deploy units, buildings and buffs on a tile grid, then a deterministic auto-battle plays out against an AI opponent that drafts and picks boosters like a player. Twelve arenas, each with its own faction, units and card pool, are wrapped in a progression loop of card upgrades, chests, boosters, cups and a shop, all drawn in Spine skeletal animation.
       </p>
@@ -362,193 +366,161 @@
 
 <!-- Slide: Video -->
 <div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 1 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege10.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege10.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege10.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 2 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege11.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege11.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege11.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 3 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege12.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege12.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege12.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 4 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege13.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege13.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege13.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 5 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege1.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 6 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege2.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege2.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 7 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege3.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege3.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 8 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege4.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege4.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 9 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege5.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege5.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege5.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 10 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege6.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege6.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege6.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 11 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege7.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege7.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege7.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 12 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege8.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege8.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege8.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Throne Siege: RTS Strategy gameplay clip 13 full size"
-       onclick="openModal('Videos/ThroneSiege/ThroneSiege9.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/ThroneSiege/ThroneSiege9.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/ThroneSiege/ThroneSiege9.mp4" type="video/mp4" />
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle between two armies full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront5.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront5.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront5.mp4" type="video/mp4" />
     </video>
   </div>
 </div>
 
 <!-- Slide: Image -->
 <div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Throne Siege: RTS Strategy screenshot 1 full size"
-       onclick="openModal('Images/ThroneSiege/ThroneSiege1.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/ThroneSiege/ThroneSiege1.jpg" alt="Throne Siege: RTS Strategy screenshot 1\"
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, loading screen key art full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront1.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront1.jpg" alt="Tinyfront: Battle Cards, loading screen key art"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle 1 full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront1.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront1.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle 2 full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront2.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront2.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, two armies facing off before a battle full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront2.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront2.jpg" alt="Tinyfront: Battle Cards, two armies facing off before a battle"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: challenge, opponent search and first turns full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront6.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront6.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront6.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, arena turn with three cards in hand full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront3.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront3.jpg" alt="Tinyfront: Battle Cards, arena turn with three cards in hand"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle 3 full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront3.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront3.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle 4 full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront4.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront4.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, opponent search versus screen full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront5.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront5.jpg" alt="Tinyfront: Battle Cards, opponent search versus screen"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: card collection by faction and unit upgrades full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront7.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront7.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront7.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: faction browsing and archer upgrades full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront8.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront8.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront8.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): victory popup with rewards full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront4.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront4.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): victory popup with rewards"
          class="w-full h-full object-cover" />
   </div>
 </div>
 
 <!-- Slide: Image -->
 <div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Throne Siege: RTS Strategy screenshot 2 full size"
-       onclick="openModal('Images/ThroneSiege/ThroneSiege2.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/ThroneSiege/ThroneSiege2.jpg" alt="Throne Siege: RTS Strategy screenshot 2\"
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): arena unlock popup full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront6.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront6.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): arena unlock popup"
          class="w-full h-full object-cover" />
   </div>
 </div>
 
 <!-- Slide: Image -->
 <div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Throne Siege: RTS Strategy screenshot 3 full size"
-       onclick="openModal('Images/ThroneSiege/ThroneSiege3.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/ThroneSiege/ThroneSiege3.jpg" alt="Throne Siege: RTS Strategy screenshot 3\"
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5181" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): card collection full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront7.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront7.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): card collection"
          class="w-full h-full object-cover" />
   </div>
 </div>
 
 <!-- Slide: Image -->
 <div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Throne Siege: RTS Strategy screenshot 4 full size"
-       onclick="openModal('Images/ThroneSiege/ThroneSiege4.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/ThroneSiege/ThroneSiege4.jpg" alt="Throne Siege: RTS Strategy screenshot 4\"
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): shop with card packs full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront8.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront8.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): shop with card packs"
          class="w-full h-full object-cover" />
   </div>
 </div>
 
 <!-- Slide: Image -->
 <div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Throne Siege: RTS Strategy screenshot 5 full size"
-       onclick="openModal('Images/ThroneSiege/ThroneSiege5.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/ThroneSiege/ThroneSiege5.jpg" alt="Throne Siege: RTS Strategy screenshot 5\"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Throne Siege: RTS Strategy screenshot 6 full size"
-       onclick="openModal('Images/ThroneSiege/ThroneSiege6.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/ThroneSiege/ThroneSiege6.jpg" alt="Throne Siege: RTS Strategy screenshot 6\"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Throne Siege: RTS Strategy screenshot 7 full size"
-       onclick="openModal('Images/ThroneSiege/ThroneSiege7.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/ThroneSiege/ThroneSiege7.jpg" alt="Throne Siege: RTS Strategy screenshot 7\"
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): chest opening full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront9.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront9.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): chest opening"
          class="w-full h-full object-cover" />
   </div>
 </div>
@@ -577,15 +549,20 @@
     <!-- END PROJECT 1.1 -->
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.2: Countryballs: Power Protocol (Steam) -->
+    <!-- PROJECT 1.2: Countryballs: Power Protocol (Steam + Mobile + DLC) -->
     <!-- -------------------------------------------- -->
-    <section id="countryballs-power-protocol-steam" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
-      <h2 class="text-3xl font-bold neon-red mb-4">Countryballs: Power Protocol (Steam)</h2>
-      <p class="project-meta"><span class="genre">Grand Strategy</span><span>Lead Unity developer, gameplay + UI + docs</span><span>Team of 9</span><span>Steam (Windows primary, macOS secondary)</span></p>
+    <section id="countryballs-power-protocol" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
+      <span id="countryballs-power-protocol-steam" class="legacy-anchor" aria-hidden="true"></span>
+      <span id="countryballs-power-protocol-mobile" class="legacy-anchor" aria-hidden="true"></span>
+      <span id="countryballs-secret-technologies-dlc" class="legacy-anchor" aria-hidden="true"></span>
+      <h2 class="text-3xl font-bold neon-red mb-4">Countryballs: Power Protocol</h2>
+      <p class="project-meta"><span class="genre">Grand Strategy</span><span>Lead Unity developer, gameplay + UI + IAP + docs</span><span>Team of 9</span><span>Steam (Windows, macOS), Android, iOS</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Steam reviews</dt><dd>79% positive (183)</dd></div><div><dt>Google Play</dt><dd>500K+ installs · 4.0★ (7.3K)</dd></div><div><dt>App Store</dt><dd>4.5★ (1.2K)</dd></div><div><dt>Released</dt><dd>Steam Jul 2025 · mobile Jun 2026</dd></div><div><dt>Publishers</dt><dd>KNK DEVELOP · MAD PIXEL</dd></div></dl><div class="store-links"><a class="store-btn" href="https://store.steampowered.com/app/3780060/" target="_blank" rel="noopener noreferrer">Steam</a><a class="store-btn" href="https://store.steampowered.com/app/4604760/" target="_blank" rel="noopener noreferrer">Steam · DLC</a><a class="store-btn" href="https://play.google.com/store/apps/details?id=state.countryballs.dictators.world.war.idle" target="_blank" rel="noopener noreferrer">Google Play</a><a class="store-btn" href="https://apps.apple.com/us/app/countryballs-power-protocol/id6760022296" target="_blank" rel="noopener noreferrer">App Store</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
-        A deep real-time-with-pause grand strategy on a real-world map, driven by one of the largest code bases in the portfolio (about 9,600 runtime C# files). Players run economies, spheres of influence (religion, culture, business), armies and submarines, recruit leaders with skill trees and play through storyline chapters, DLC wars and achievements.
+        A deep real-time-with-pause grand strategy on a real-world map, driven by one of the largest code bases in the portfolio (about 9,600 runtime C# files). Players run economies, spheres of influence (religion, culture, business), armies and submarines, recruit leaders with skill trees and play through storyline chapters, DLC wars and achievements. The mobile edition shares the same simulation on Android and iOS, with tutorials, revolts, Spine-animated war units and an in-app shop, and the Secret Technologies DLC extends the Steam game as a paid add-on.
       </p>
 
+      <h3 class="gallery-label">PC · Steam</h3>
       <!-- Gallery Swiper -->
       <div class="swiper mySwiper">
         <div class="swiper-wrapper">
@@ -594,7 +571,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol (Steam) gameplay clip 1 full size"
        onclick="openModal('Videos/Countryballs/Countryballs1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Countryballs/Countryballs1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Countryballs/Countryballs1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Countryballs/Countryballs1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -602,11 +579,40 @@
 
 <!-- Slide: Video -->
 <div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.6000" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol (Steam) gameplay clip 2 full size"
-       onclick="openModal('Videos/Countryballs/Countryballs2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Countryballs/Countryballs2.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Countryballs/Countryballs2.mp4" type="video/mp4" />
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol gameplay clip: zombie mode infection spreading across the world full size"
+       onclick="openModal('Videos/Countryballs/Countryballs9.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Countryballs/Countryballs9.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Countryballs/Countryballs9.mp4" type="video/mp4" />
     </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol gameplay clip: zombie mode event and a battle in North Africa full size"
+       onclick="openModal('Videos/Countryballs/Countryballs10.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Countryballs/Countryballs10.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Countryballs/Countryballs10.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol gameplay clip: war over Europe ending in victory full size"
+       onclick="openModal('Videos/Countryballs/Countryballs11.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Countryballs/Countryballs11.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Countryballs/Countryballs11.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Countryballs: Power Protocol, colour-coded political world map full size"
+       onclick="openModal('Images/Countryballs/Countryballs22.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Countryballs/Countryballs22.jpg" alt="Countryballs: Power Protocol, colour-coded political world map"
+         class="w-full h-full object-cover" />
   </div>
 </div>
 
@@ -614,7 +620,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.6000" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol (Steam) gameplay clip 3 full size"
        onclick="openModal('Videos/Countryballs/Countryballs3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Countryballs/Countryballs3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Countryballs/Countryballs3.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Countryballs/Countryballs3.mp4" type="video/mp4" />
     </video>
   </div>
@@ -624,7 +630,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.6000" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol (Steam) gameplay clip 4 full size"
        onclick="openModal('Videos/Countryballs/Countryballs4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Countryballs/Countryballs4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Countryballs/Countryballs4.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Countryballs/Countryballs4.mp4" type="video/mp4" />
     </video>
   </div>
@@ -634,7 +640,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.6000" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol (Steam) gameplay clip 5 full size"
        onclick="openModal('Videos/Countryballs/Countryballs5.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Countryballs/Countryballs5.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Countryballs/Countryballs5.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Countryballs/Countryballs5.mp4" type="video/mp4" />
     </video>
   </div>
@@ -644,7 +650,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.6000" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol (Steam) gameplay clip 6 full size"
        onclick="openModal('Videos/Countryballs/Countryballs6.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Countryballs/Countryballs6.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Countryballs/Countryballs6.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Countryballs/Countryballs6.mp4" type="video/mp4" />
     </video>
   </div>
@@ -654,7 +660,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.6000" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol (Steam) gameplay clip 7 full size"
        onclick="openModal('Videos/Countryballs/Countryballs7.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Countryballs/Countryballs7.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Countryballs/Countryballs7.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Countryballs/Countryballs7.mp4" type="video/mp4" />
     </video>
   </div>
@@ -664,7 +670,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol (Steam) gameplay clip 8 full size"
        onclick="openModal('Videos/Countryballs/Countryballs8.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Countryballs/Countryballs8.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Countryballs/Countryballs8.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Countryballs/Countryballs8.mp4" type="video/mp4" />
     </video>
   </div>
@@ -859,95 +865,11 @@
   </div>
 </div>
 
-        </div>
-        <!-- Navigation Buttons -->
-        <div class="swiper-button-next text-red-500"></div>
-        <div class="swiper-button-prev text-red-500"></div>
-      </div>
-
-      <details class="project-details">
-        <summary>Features &amp; tech</summary>
-        <ul><li><strong>Stack:</strong> Unity 2023.2 (URP 2D), Zenject, UniTask, DOTween, Spine, I2 Localization, WorldMapStrategyKit, BestHTTP, Newtonsoft.Json saves</li><li><strong>Mechanics:</strong> tick-driven simulation with tiered update cadence, ~166 countries, diplomacy and influence, economy, armies, DLC wars, leaders and skill tree</li><li><strong>Content:</strong> JSON configs in StreamingAssets, chapters, events, quests and achievements</li><li><strong>Milestones:</strong> scale and performance of a large simulation, a manually refactored vendor map plugin, per-save scene context, localization with Asian fonts, full audit and GDD documentation for the repo</li></ul>
-      </details>
-
-      <!-- Project Technologies -->
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">URP (2D)</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WorldMapStrategyKit</span>
-      </div>
-    </section>
-    <!-- END PROJECT 1.2 -->
-
-    <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.3: Countryballs: Secret Technologies DLC -->
-    <!-- -------------------------------------------- -->
-    <section id="countryballs-secret-technologies-dlc" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
-      <h2 class="text-3xl font-bold neon-red mb-4">Countryballs: Secret Technologies DLC</h2>
-      <p class="project-meta"><span class="genre">Grand Strategy DLC</span><span>Lead Unity developer, gameplay + UI + docs</span><span>Team of 9</span><span>Steam</span></p>
-      <p class="text-gray-300 mb-6 max-w-4xl">
-        Downloadable content for Countryballs: Power Protocol on Steam, built on the same grand-strategy engine and shipped as an add-on to the base game. See the trailer and screenshots below.
-      </p>
-
-      <!-- Gallery Swiper -->
-      <div class="swiper mySwiper">
-        <div class="swiper-wrapper">
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Countryballs: Secret Technologies DLC gameplay clip 1 full size"
-       onclick="openModal('Videos/CountryballsDLC/CountryballsDLC1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/CountryballsDLC/CountryballsDLC1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/CountryballsDLC/CountryballsDLC1.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Countryballs: Secret Technologies DLC gameplay clip 2 full size"
-       onclick="openModal('Videos/CountryballsDLC/CountryballsDLC2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/CountryballsDLC/CountryballsDLC2.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/CountryballsDLC/CountryballsDLC2.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
 <!-- Slide: Image -->
 <div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Countryballs: Secret Technologies DLC screenshot 1 full size"
-       onclick="openModal('Images/CountryballsDLC/CountryballsDLC1.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/CountryballsDLC/CountryballsDLC1.jpg" alt="Countryballs: Secret Technologies DLC screenshot 1"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Countryballs: Secret Technologies DLC screenshot 2 full size"
-       onclick="openModal('Images/CountryballsDLC/CountryballsDLC2.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/CountryballsDLC/CountryballsDLC2.jpg" alt="Countryballs: Secret Technologies DLC screenshot 2"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Countryballs: Secret Technologies DLC screenshot 3 full size"
-       onclick="openModal('Images/CountryballsDLC/CountryballsDLC3.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/CountryballsDLC/CountryballsDLC3.jpg" alt="Countryballs: Secret Technologies DLC screenshot 3"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Countryballs: Secret Technologies DLC screenshot 4 full size"
-       onclick="openModal('Images/CountryballsDLC/CountryballsDLC4.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/CountryballsDLC/CountryballsDLC4.jpg" alt="Countryballs: Secret Technologies DLC screenshot 4"
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Countryballs: Power Protocol, map close-up of Europe, Africa and Asia full size"
+       onclick="openModal('Images/Countryballs/Countryballs23.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Countryballs/Countryballs23.jpg" alt="Countryballs: Power Protocol, map close-up of Europe, Africa and Asia"
          class="w-full h-full object-cover" />
   </div>
 </div>
@@ -958,28 +880,7 @@
         <div class="swiper-button-prev text-red-500"></div>
       </div>
 
-      <!-- Project Technologies -->
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">URP (2D)</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WorldMapStrategyKit</span>
-      </div>
-    </section>
-    <!-- END PROJECT 1.3 -->
-
-    <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.4: Countryballs: Power Protocol (Mobile) -->
-    <!-- -------------------------------------------- -->
-    <section id="countryballs-power-protocol-mobile" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
-      <h2 class="text-3xl font-bold neon-red mb-4">Countryballs: Power Protocol (Mobile)</h2>
-      <p class="project-meta"><span class="genre">Grand Strategy</span><span>Lead Unity developer, gameplay + UI + IAP</span><span>Team of 9</span><span>Android, iOS</span></p>
-      <p class="text-gray-300 mb-6 max-w-4xl">
-        The mobile edition of a large grand-strategy game. The player picks a country on a real-world map, builds a production economy and armies, plays diplomacy and fights wars, with tutorials, revolts, Spine-animated war units and an in-app shop. It shares its simulation with the Steam build, so a very large codebase runs on phones.
-      </p>
-
+      <h3 class="gallery-label">Mobile · Android and iOS</h3>
       <!-- Gallery Swiper -->
       <div class="swiper mySwiper">
         <div class="swiper-wrapper">
@@ -988,7 +889,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol (Mobile) gameplay clip 1 full size"
        onclick="openModal('Videos/CountryballsMobile/CountryballsMobile1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/CountryballsMobile/CountryballsMobile1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/CountryballsMobile/CountryballsMobile1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/CountryballsMobile/CountryballsMobile1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -998,7 +899,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Countryballs: Power Protocol (Mobile) gameplay clip 2 full size"
        onclick="openModal('Videos/CountryballsMobile/CountryballsMobile2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/CountryballsMobile/CountryballsMobile2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/CountryballsMobile/CountryballsMobile2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/CountryballsMobile/CountryballsMobile2.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1091,9 +992,113 @@
         <div class="swiper-button-prev text-red-500"></div>
       </div>
 
+      <h3 class="gallery-label">Secret Technologies DLC</h3>
+      <!-- Gallery Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Countryballs: Secret Technologies DLC gameplay clip 1 full size"
+       onclick="openModal('Videos/CountryballsDLC/CountryballsDLC1.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/CountryballsDLC/CountryballsDLC1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/CountryballsDLC/CountryballsDLC1.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Countryballs: Secret Technologies DLC gameplay clip 2 full size"
+       onclick="openModal('Videos/CountryballsDLC/CountryballsDLC2.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/CountryballsDLC/CountryballsDLC2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/CountryballsDLC/CountryballsDLC2.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Countryballs: Secret Technologies DLC screenshot 1 full size"
+       onclick="openModal('Images/CountryballsDLC/CountryballsDLC1.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/CountryballsDLC/CountryballsDLC1.jpg" alt="Countryballs: Secret Technologies DLC screenshot 1"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Countryballs: Secret Technologies DLC screenshot 2 full size"
+       onclick="openModal('Images/CountryballsDLC/CountryballsDLC2.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/CountryballsDLC/CountryballsDLC2.jpg" alt="Countryballs: Secret Technologies DLC screenshot 2"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Countryballs: Secret Technologies DLC screenshot 3 full size"
+       onclick="openModal('Images/CountryballsDLC/CountryballsDLC3.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/CountryballsDLC/CountryballsDLC3.jpg" alt="Countryballs: Secret Technologies DLC screenshot 3"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Countryballs: Secret Technologies DLC screenshot 4 full size"
+       onclick="openModal('Images/CountryballsDLC/CountryballsDLC4.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/CountryballsDLC/CountryballsDLC4.jpg" alt="Countryballs: Secret Technologies DLC screenshot 4"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Secret Technologies DLC, economy console over Asia full size"
+       onclick="openModal('Images/CountryballsDLC/CountryballsDLC5.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/CountryballsDLC/CountryballsDLC5.jpg" alt="Secret Technologies DLC, economy console over Asia"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Secret Technologies DLC, colonization console over the Americas full size"
+       onclick="openModal('Images/CountryballsDLC/CountryballsDLC6.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/CountryballsDLC/CountryballsDLC6.jpg" alt="Secret Technologies DLC, colonization console over the Americas"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Secret Technologies DLC, world policies console over Europe full size"
+       onclick="openModal('Images/CountryballsDLC/CountryballsDLC7.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/CountryballsDLC/CountryballsDLC7.jpg" alt="Secret Technologies DLC, world policies console over Europe"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+        </div>
+        <!-- Navigation Buttons -->
+        <div class="swiper-button-next text-red-500"></div>
+        <div class="swiper-button-prev text-red-500"></div>
+      </div>
+
+      <!-- Project Technologies -->
+      <div class="mt-6 flex flex-wrap gap-2">
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">URP (2D)</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WorldMapStrategyKit</span>
+      </div>
+
       <details class="project-details">
         <summary>Features &amp; tech</summary>
-        <ul><li><strong>Stack:</strong> Unity 6, Zenject, UniTask, Spine, WorldMapStrategyKit, I2 Localization; LevelPlay ads, IAP, AppMetrica, AppsFlyer, Firebase</li><li><strong>Mechanics:</strong> real-world map with selectable countries, production economy, armies and battles, diplomacy, revolts, tutorials</li><li><strong>Content:</strong> code base shared with the Steam build, plus a mobile shop, ads and purchase layer</li><li><strong>Milestones:</strong> a huge codebase running on a vendor map plugin, tutorial and battle soft locks eliminated, reliable save loading, IAP with buy-button gating, migration to Unity 6000.0.83 with Android API 36</li></ul>
+        <ul><li><strong>PC · Stack:</strong> Unity 2023.2 (URP 2D), Zenject, UniTask, DOTween, Spine, I2 Localization, WorldMapStrategyKit, BestHTTP, Newtonsoft.Json saves</li><li><strong>PC · Mechanics:</strong> tick-driven simulation with tiered update cadence, ~166 countries, diplomacy and influence, economy, armies, DLC wars, leaders and skill tree</li><li><strong>PC · Content:</strong> JSON configs in StreamingAssets, chapters, events, quests and achievements</li><li><strong>PC · Milestones:</strong> scale and performance of a large simulation, a manually refactored vendor map plugin, per-save scene context, localization with Asian fonts, full audit and GDD documentation for the repo</li><li><strong>Mobile · Stack:</strong> Unity 6, Zenject, UniTask, Spine, WorldMapStrategyKit, I2 Localization; LevelPlay ads, IAP, AppMetrica, AppsFlyer, Firebase</li><li><strong>Mobile · Mechanics:</strong> real-world map with selectable countries, production economy, armies and battles, diplomacy, revolts, tutorials</li><li><strong>Mobile · Content:</strong> code base shared with the Steam build, plus a mobile shop, ads and purchase layer</li><li><strong>Mobile · Milestones:</strong> a huge codebase running on a vendor map plugin, tutorial and battle soft locks eliminated, reliable save loading, IAP with buy-button gating, migration to Unity 6000.0.83 with Android API 36</li></ul>
       </details>
 
       <!-- Project Technologies -->
@@ -1102,18 +1107,19 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Spine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WorldMapStrategyKit</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">LevelPlay</span>
       </div>
     </section>
-    <!-- END PROJECT 1.4 -->
+    <!-- END PROJECT 1.2 -->
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.5: NWO -->
+    <!-- PROJECT 1.3: NWO - Anarchy Collapsed -->
     <!-- -------------------------------------------- -->
-    <section id="nwo" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
-      <h2 class="text-3xl font-bold neon-red mb-4">NWO</h2>
+    <section id="nwo" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
+      <h2 class="text-3xl font-bold neon-red mb-4">NWO - Anarchy Collapsed</h2>
       <p class="project-meta"><span class="genre">Grand Strategy</span><span>Lead Unity developer, gameplay + UI + AI</span><span>Team of 6</span><span>Steam (Windows primary, macOS secondary)</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Status</dt><dd>Coming soon on Steam</dd></div><div><dt>Publisher</dt><dd>KNK DEVELOP</dd></div></dl><div class="store-links"><a class="store-btn" href="https://store.steampowered.com/app/3275610/" target="_blank" rel="noopener noreferrer">Steam · Wishlist</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         The first full build of the Countryballs strategy engine. Countries, armies, diplomacy, influence and an industrial economy play out on a real-world map. It is the project where the diplomacy system, the influence dashboard and the aggressive army AI were designed.
       </p>
@@ -1126,7 +1132,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play NWO gameplay clip 1 full size"
        onclick="openModal('Videos/NWO/NWO1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/NWO/NWO1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/NWO/NWO1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/NWO/NWO1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1136,7 +1142,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play NWO gameplay clip 2 full size"
        onclick="openModal('Videos/NWO/NWO2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/NWO/NWO2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/NWO/NWO2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/NWO/NWO2.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1146,7 +1152,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play NWO gameplay clip 3 full size"
        onclick="openModal('Videos/NWO/NWO3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/NWO/NWO3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/NWO/NWO3.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/NWO/NWO3.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1156,7 +1162,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play NWO gameplay clip 4 full size"
        onclick="openModal('Videos/NWO/NWO4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/NWO/NWO4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/NWO/NWO4.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/NWO/NWO4.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1166,7 +1172,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play NWO gameplay clip 5 full size"
        onclick="openModal('Videos/NWO/NWO5.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/NWO/NWO5.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/NWO/NWO5.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/NWO/NWO5.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1176,7 +1182,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play NWO gameplay clip 6 full size"
        onclick="openModal('Videos/NWO/NWO6.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/NWO/NWO6.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/NWO/NWO6.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/NWO/NWO6.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1186,7 +1192,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play NWO gameplay clip 7 full size"
        onclick="openModal('Videos/NWO/NWO7.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/NWO/NWO7.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/NWO/NWO7.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/NWO/NWO7.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1330,14 +1336,15 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">I2 Localization</span>
       </div>
     </section>
-    <!-- END PROJECT 1.5 -->
+    <!-- END PROJECT 1.3 -->
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.6: Math Solitaire -->
+    <!-- PROJECT 1.4: Math Solitaire -->
     <!-- -------------------------------------------- -->
-    <section id="math-solitaire" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="math-solitaire" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Math Solitaire</h2>
       <p class="project-meta"><span class="genre">Solitaire Puzzle</span><span>Lead Unity developer, features + tools + localization</span><span>Team of 4</span><span>Android, iOS, Playable ad</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>10K+ installs · 4.7★ (352)</dd></div><div><dt>Released</dt><dd>Jun 2026</dd></div><div><dt>Publishers</dt><dd>RexGround · Webmate</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.rg.math.solitaire" target="_blank" rel="noopener noreferrer">Google Play</a><a class="store-btn" href="https://apps.apple.com/us/app/math-solitaire-number-puzzle/id6769379908" target="_blank" rel="noopener noreferrer">App Store</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A 300-level solitaire puzzle rebuilt from a word-game template into a math game. The player moves number and expression cards between stacks to clear the board, with undo, a smart hint engine, an interactive tutorial and 10 languages. Levels are delivered as data and can be changed live, and the whole game was balanced with a custom simulator.
       </p>
@@ -1346,13 +1353,40 @@
       <div class="swiper mySwiper">
         <div class="swiper-wrapper">
 
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.4612" role="button" tabindex="0" aria-label="Open Math Solitaire, water-lily pond table skin full size"
+       onclick="openModal('Images/MathSolitaire/MathSolitaire1.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire1.jpg" alt="Math Solitaire, water-lily pond table skin"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
 <!-- Slide: Video -->
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 1 full size"
        onclick="openModal('Videos/MathSolitaire/MathSolitaire1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/MathSolitaire/MathSolitaire1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/MathSolitaire/MathSolitaire1.mp4" type="video/mp4" />
     </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.4612" role="button" tabindex="0" aria-label="Open Math Solitaire, cherry blossom table skin full size"
+       onclick="openModal('Images/MathSolitaire/MathSolitaire2.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire2.jpg" alt="Math Solitaire, cherry blossom table skin"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Open Math Solitaire, level 47 with fruit equation cards full size"
+       onclick="openModal('Images/MathSolitaire/MathSolitaire5.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire5.jpg" alt="Math Solitaire, level 47 with fruit equation cards"
+         class="w-full h-full object-cover" />
   </div>
 </div>
 
@@ -1360,9 +1394,18 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 2 full size"
        onclick="openModal('Videos/MathSolitaire/MathSolitaire2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/MathSolitaire/MathSolitaire2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/MathSolitaire/MathSolitaire2.mp4" type="video/mp4" />
     </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.4612" role="button" tabindex="0" aria-label="Open Math Solitaire, seashell beach table skin full size"
+       onclick="openModal('Images/MathSolitaire/MathSolitaire3.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire3.jpg" alt="Math Solitaire, seashell beach table skin"
+         class="w-full h-full object-cover" />
   </div>
 </div>
 
@@ -1370,9 +1413,27 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 3 full size"
        onclick="openModal('Videos/MathSolitaire/MathSolitaire3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/MathSolitaire/MathSolitaire3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire3.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/MathSolitaire/MathSolitaire3.mp4" type="video/mp4" />
     </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Open Math Solitaire, level 72 late-game board full size"
+       onclick="openModal('Images/MathSolitaire/MathSolitaire6.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire6.jpg" alt="Math Solitaire, level 72 late-game board"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.4612" role="button" tabindex="0" aria-label="Open Math Solitaire, Venice sunset table skin full size"
+       onclick="openModal('Images/MathSolitaire/MathSolitaire4.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire4.jpg" alt="Math Solitaire, Venice sunset table skin"
+         class="w-full h-full object-cover" />
   </div>
 </div>
 
@@ -1380,7 +1441,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 4 full size"
        onclick="openModal('Videos/MathSolitaire/MathSolitaire4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/MathSolitaire/MathSolitaire4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire4.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/MathSolitaire/MathSolitaire4.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1390,8 +1451,18 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 5 full size"
        onclick="openModal('Videos/MathSolitaire/MathSolitaire5.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/MathSolitaire/MathSolitaire5.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire5.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/MathSolitaire/MathSolitaire5.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire ad creative (user acquisition video) full size"
+       onclick="openModal('Videos/MathSolitaire/MathSolitaire6.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire6.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/MathSolitaire/MathSolitaire6.mp4" type="video/mp4" />
     </video>
   </div>
 </div>
@@ -1417,14 +1488,15 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase Remote Config</span>
       </div>
     </section>
-    <!-- END PROJECT 1.6 -->
+    <!-- END PROJECT 1.4 -->
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.7: KidsProject (WalkSafe) -->
+    <!-- PROJECT 1.5: KidsProject (WalkSafe) -->
     <!-- -------------------------------------------- -->
-    <section id="kidsproject-walksafe" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="kidsproject-walksafe" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">KidsProject (WalkSafe)</h2>
       <p class="project-meta"><span class="genre">Educational</span><span>Main Unity developer</span><span>Team of 6</span><span>Android, iOS</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>5K+ installs</dd></div><div><dt>Published as</dt><dd>Walk Safe (UDA NGO)</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.RaccoonsGames.KidsProject" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         An educational 3D adventure that teaches children to stay safe around traffic and dangerous objects. Cinematic Timeline cutscenes, an encyclopedia of dangerous items with warnings, six puzzle mini-games, six 3D map sets, a skin shop and a leaderboard make it a full product.
       </p>
@@ -1437,9 +1509,18 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 1 full size"
        onclick="openModal('Videos/Kids/Kids1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Kids/Kids1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Kids/Kids1.mp4" type="video/mp4" />
     </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open KidsProject (WalkSafe), intro cutscene, boy with a phone full size"
+       onclick="openModal('Images/Kids/Kids1.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Kids/Kids1.jpg" alt="KidsProject (WalkSafe), intro cutscene, boy with a phone"
+         class="w-full h-full object-cover" />
   </div>
 </div>
 
@@ -1447,9 +1528,18 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 2 full size"
        onclick="openModal('Videos/Kids/Kids2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Kids/Kids2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Kids/Kids2.mp4" type="video/mp4" />
     </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open KidsProject (WalkSafe), child meets a rescuer on a park path full size"
+       onclick="openModal('Images/Kids/Kids2.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Kids/Kids2.jpg" alt="KidsProject (WalkSafe), child meets a rescuer on a park path"
+         class="w-full h-full object-cover" />
   </div>
 </div>
 
@@ -1457,9 +1547,18 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 3 full size"
        onclick="openModal('Videos/Kids/Kids3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Kids/Kids3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids3.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Kids/Kids3.mp4" type="video/mp4" />
     </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open KidsProject (WalkSafe), boy and his dog in a cutscene full size"
+       onclick="openModal('Images/Kids/Kids3.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Kids/Kids3.jpg" alt="KidsProject (WalkSafe), boy and his dog in a cutscene"
+         class="w-full h-full object-cover" />
   </div>
 </div>
 
@@ -1467,7 +1566,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 4 full size"
        onclick="openModal('Videos/Kids/Kids4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Kids/Kids4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids4.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Kids/Kids4.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1477,7 +1576,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 5 full size"
        onclick="openModal('Videos/Kids/Kids5.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Kids/Kids5.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids5.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Kids/Kids5.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1487,7 +1586,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 6 full size"
        onclick="openModal('Videos/Kids/Kids6.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Kids/Kids6.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids6.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Kids/Kids6.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1497,7 +1596,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 7 full size"
        onclick="openModal('Videos/Kids/Kids7.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Kids/Kids7.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids7.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Kids/Kids7.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1507,7 +1606,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 8 full size"
        onclick="openModal('Videos/Kids/Kids8.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Kids/Kids8.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids8.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Kids/Kids8.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1517,7 +1616,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 9 full size"
        onclick="openModal('Videos/Kids/Kids9.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Kids/Kids9.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids9.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Kids/Kids9.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1527,7 +1626,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 10 full size"
        onclick="openModal('Videos/Kids/Kids10.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Kids/Kids10.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids10.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Kids/Kids10.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1537,7 +1636,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 11 full size"
        onclick="openModal('Videos/Kids/Kids11.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Kids/Kids11.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids11.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Kids/Kids11.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1564,14 +1663,15 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">A* Pathfinding</span>
       </div>
     </section>
-    <!-- END PROJECT 1.7 -->
+    <!-- END PROJECT 1.5 -->
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.8: The Last Outpost -->
+    <!-- PROJECT 1.6: The Last Outpost -->
     <!-- -------------------------------------------- -->
-    <section id="the-last-outpost" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="the-last-outpost" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">The Last Outpost</h2>
       <p class="project-meta"><span class="genre">Military Defence</span><span>Main Unity developer</span><span>Android, iOS</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>App Store</dt><dd>4.5★ (46)</dd></div><div><dt>Publisher</dt><dd>Stfalcon</dd></div></dl><div class="store-links"><a class="store-btn" href="https://apps.apple.com/us/app/the-last-outpost/id1060615525" target="_blank" rel="noopener noreferrer">App Store</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A content-heavy military defence game: four episodes (78 levels) with boss and bonus levels and about 29 enemy types, from infantry and drones to helicopters, stealth units, kamikazes and bosses. The player upgrades five weapons, seven grenades and five defences (wood, blocks, barbwire, anti-aircraft, armor) and manages rations and battery between fights.
       </p>
@@ -1584,7 +1684,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play The Last Outpost gameplay clip 1 full size"
        onclick="openModal('Videos/Outpost/Outpost.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Outpost/Outpost.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Outpost/Outpost.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Outpost/Outpost.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1594,7 +1694,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play The Last Outpost gameplay clip 2 full size"
        onclick="openModal('Videos/Outpost/Outpost1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Outpost/Outpost1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Outpost/Outpost1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Outpost/Outpost1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1604,7 +1704,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play The Last Outpost gameplay clip 3 full size"
        onclick="openModal('Videos/Outpost/Outpost2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Outpost/Outpost2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Outpost/Outpost2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Outpost/Outpost2.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1637,6 +1737,24 @@
   </div>
 </div>
 
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open The Last Outpost, explosions over a desert shore full size"
+       onclick="openModal('Images/Outpost/Outpost6.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Outpost/Outpost6.jpg" alt="The Last Outpost, explosions over a desert shore"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open The Last Outpost, defending against a warship full size"
+       onclick="openModal('Images/Outpost/Outpost7.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Outpost/Outpost7.jpg" alt="The Last Outpost, defending against a warship"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
         </div>
         <!-- Navigation Buttons -->
         <div class="swiper-button-next text-red-500"></div>
@@ -1658,7 +1776,7 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">IAP</span>
       </div>
     </section>
-    <!-- END PROJECT 1.8 -->
+    <!-- END PROJECT 1.6 -->
 
   <!-- CATEGORY: Mobile Games -->
   <div id="cat-mobile-games" data-category="Mobile Games" class="fade-in relative my-24 flex justify-center">
@@ -1674,9 +1792,10 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 2.1: Grid Guardians -->
     <!-- -------------------------------------------- -->
-    <section id="grid-guardians" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="grid-guardians" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Grid Guardians</h2>
       <p class="project-meta"><span class="genre">Tower Defence</span><span>Main Unity developer</span><span>Team of 4</span><span>Android, iOS</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>5K+ installs</dd></div><div><dt>App Store</dt><dd>4.4★ (17)</dd></div><div><dt>Publisher</dt><dd>Suite Dynamix</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.grid.guardians" target="_blank" rel="noopener noreferrer">Google Play</a><a class="store-btn" href="https://apps.apple.com/us/app/grid-guardians-tower-defense/id6746839850" target="_blank" rel="noopener noreferrer">App Store</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A complete live-ops tower-defence game. Seven towers (Cannon, Catapult, Crossbow, Fire, Orb, Redstone, Tesla) face enemies such as Fast, Tank, Helicopter and gate blockers, each carrying a power number, across seven maps in a campaign and an endless mode. Five boosters, a leaderboard, daily rewards and special offers make up the retention layer.
       </p>
@@ -1685,13 +1804,31 @@
       <div class="swiper mySwiper">
         <div class="swiper-wrapper">
 
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Grid Guardians, desert level with a large enemy wave full size"
+       onclick="openModal('Images/GridGuardians/GridGuardians1.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/GridGuardians/GridGuardians1.jpg" alt="Grid Guardians, desert level with a large enemy wave"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
 <!-- Slide: Video -->
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Grid Guardians gameplay clip 1 full size"
        onclick="openModal('Videos/GridGuardians/GridGuardians1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/GridGuardians/GridGuardians1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/GridGuardians/GridGuardians1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/GridGuardians/GridGuardians1.mp4" type="video/mp4" />
     </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Grid Guardians, round 4, towers firing at heavy enemies full size"
+       onclick="openModal('Images/GridGuardians/GridGuardians2.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/GridGuardians/GridGuardians2.jpg" alt="Grid Guardians, round 4, towers firing at heavy enemies"
+         class="w-full h-full object-cover" />
   </div>
 </div>
 
@@ -1699,9 +1836,18 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Grid Guardians gameplay clip 2 full size"
        onclick="openModal('Videos/GridGuardians/GridGuardians2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/GridGuardians/GridGuardians2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/GridGuardians/GridGuardians2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/GridGuardians/GridGuardians2.mp4" type="video/mp4" />
     </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Grid Guardians, crystal cave level, cannons firing full size"
+       onclick="openModal('Images/GridGuardians/GridGuardians3.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/GridGuardians/GridGuardians3.jpg" alt="Grid Guardians, crystal cave level, cannons firing"
+         class="w-full h-full object-cover" />
   </div>
 </div>
 
@@ -1709,9 +1855,18 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Grid Guardians gameplay clip 3 full size"
        onclick="openModal('Videos/GridGuardians/GridGuardians3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/GridGuardians/GridGuardians3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/GridGuardians/GridGuardians3.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/GridGuardians/GridGuardians3.mp4" type="video/mp4" />
     </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Grid Guardians, snow level, first defence line being built full size"
+       onclick="openModal('Images/GridGuardians/GridGuardians4.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/GridGuardians/GridGuardians4.jpg" alt="Grid Guardians, snow level, first defence line being built"
+         class="w-full h-full object-cover" />
   </div>
 </div>
 
@@ -1719,9 +1874,18 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Grid Guardians gameplay clip 4 full size"
        onclick="openModal('Videos/GridGuardians/GridGuardians4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/GridGuardians/GridGuardians4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/GridGuardians/GridGuardians4.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/GridGuardians/GridGuardians4.mp4" type="video/mp4" />
     </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open Grid Guardians, round reward popup full size"
+       onclick="openModal('Images/GridGuardians/GridGuardians5.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/GridGuardians/GridGuardians5.jpg" alt="Grid Guardians, round reward popup"
+         class="w-full h-full object-cover" />
   </div>
 </div>
 
@@ -1729,7 +1893,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Grid Guardians gameplay clip 5 full size"
        onclick="openModal('Videos/GridGuardians/GridGuardians5.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/GridGuardians/GridGuardians5.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/GridGuardians/GridGuardians5.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/GridGuardians/GridGuardians5.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1739,7 +1903,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Grid Guardians gameplay clip 6 full size"
        onclick="openModal('Videos/GridGuardians/GridGuardians6.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/GridGuardians/GridGuardians6.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/GridGuardians/GridGuardians6.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/GridGuardians/GridGuardians6.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1749,7 +1913,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Grid Guardians gameplay clip 7 full size"
        onclick="openModal('Videos/GridGuardians/GridGuardians7.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/GridGuardians/GridGuardians7.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/GridGuardians/GridGuardians7.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/GridGuardians/GridGuardians7.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1759,7 +1923,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Grid Guardians gameplay clip 8 full size"
        onclick="openModal('Videos/GridGuardians/GridGuardians8.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/GridGuardians/GridGuardians8.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/GridGuardians/GridGuardians8.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/GridGuardians/GridGuardians8.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1769,7 +1933,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Grid Guardians gameplay clip 9 full size"
        onclick="openModal('Videos/GridGuardians/GridGuardians9.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/GridGuardians/GridGuardians9.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/GridGuardians/GridGuardians9.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/GridGuardians/GridGuardians9.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1779,7 +1943,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Grid Guardians gameplay clip 10 full size"
        onclick="openModal('Videos/GridGuardians/GridGuardians10.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/GridGuardians/GridGuardians10.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/GridGuardians/GridGuardians10.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/GridGuardians/GridGuardians10.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1811,9 +1975,10 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 2.2: UnboltMe! -->
     <!-- -------------------------------------------- -->
-    <section id="unboltme" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="unboltme" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">UnboltMe!</h2>
       <p class="project-meta"><span class="genre">Puzzle</span><span>Main Unity developer</span><span>Team of 3</span><span>Android, iOS</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Publisher</dt><dd>MaxIT</dd></div></dl><div class="store-links"><a class="store-btn" href="https://apps.apple.com/us/app/unboltme/id6654909702" target="_blank" rel="noopener noreferrer">App Store</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A reusable puzzle template shipped under several names (UnboltMe!, Woodnuts, Screw It!). The player removes nuts and bolts from physics-driven constructions in the right order, with Undo, Unscrew and Reset boosters, timed and hard levels, skins, daily bonus, a mini shop, a leaderboard and a level map. A built-in Reskin scene turns it into a new game quickly.
       </p>
@@ -1902,9 +2067,10 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 2.3: Ship Hunter -->
     <!-- -------------------------------------------- -->
-    <section id="ship-hunter" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="ship-hunter" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Ship Hunter</h2>
       <p class="project-meta"><span class="genre">Military Casual</span><span>Unity developer, gameplay + monetization</span><span>Team of 2</span><span>Android</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>10K+ installs</dd></div><div><dt>Published as</dt><dd>Aircraft Hunter 3D</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.winaaagame.aircraft.ship.hunter" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A polished military shooter where the player controls a combat aircraft over open sea and takes on ships, planes, airships and submarines. Bombs, rockets, torpedoes and mines, upgradeable light and heavy guns, ranks and rewarded buffs create a deep progression, backed by a very heavy monetisation stack.
       </p>
@@ -1917,7 +2083,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 1 full size"
        onclick="openModal('Videos/Ship/Ship.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Ship/Ship.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Ship/Ship.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1927,7 +2093,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 2 full size"
        onclick="openModal('Videos/Ship/Ship1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Ship/Ship1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Ship/Ship1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1937,7 +2103,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 3 full size"
        onclick="openModal('Videos/Ship/Ship2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Ship/Ship2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Ship/Ship2.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1947,7 +2113,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 4 full size"
        onclick="openModal('Videos/Ship/Ship3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Ship/Ship3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship3.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Ship/Ship3.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1957,7 +2123,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 5 full size"
        onclick="openModal('Videos/Ship/Ship4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Ship/Ship4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship4.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Ship/Ship4.mp4" type="video/mp4" />
     </video>
   </div>
@@ -1989,7 +2155,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 2.4: Tank Hunter -->
     <!-- -------------------------------------------- -->
-    <section id="tank-hunter" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="tank-hunter" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Tank Hunter</h2>
       <p class="project-meta"><span class="genre">Military Casual</span><span>Unity developer, gameplay + UI</span><span>Team of 2</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -2004,7 +2170,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 1 full size"
        onclick="openModal('Videos/Tank/Tank.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Tank/Tank.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Tank/Tank.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2014,7 +2180,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 2 full size"
        onclick="openModal('Videos/Tank/Tank1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Tank/Tank1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Tank/Tank1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2024,7 +2190,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 3 full size"
        onclick="openModal('Videos/Tank/Tank2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Tank/Tank2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Tank/Tank2.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2034,7 +2200,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 4 full size"
        onclick="openModal('Videos/Tank/Tank3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Tank/Tank3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank3.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Tank/Tank3.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2044,7 +2210,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 5 full size"
        onclick="openModal('Videos/Tank/Tank4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Tank/Tank4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank4.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Tank/Tank4.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2076,9 +2242,10 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 2.5: Gas Station Simulator -->
     <!-- -------------------------------------------- -->
-    <section id="gas-station-simulator" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="gas-station-simulator" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Gas Station Simulator</h2>
       <p class="project-meta"><span class="genre">Idle Tycoon</span><span>Unity developer, gameplay + economy</span><span>Team of 3</span><span>Android</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>10K+ installs</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.winaaagame.gas.station.simulator" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A 3D idle simulation where one player runs four service lines at once. Cars queue at fuel, wash, repair and energy stations while the player runs around with a joystick, collects money, builds new stations, hires assistants and upgrades. Cable and hose physics bring the stations to life.
       </p>
@@ -2176,7 +2343,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 2.6: Pet Cafe Shop -->
     <!-- -------------------------------------------- -->
-    <section id="pet-cafe-shop" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="pet-cafe-shop" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Pet Cafe Shop</h2>
       <p class="project-meta"><span class="genre">Idle Tycoon</span><span>Unity developer, gameplay + AI</span><span>Team of 2</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -2191,7 +2358,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Pet Cafe Shop gameplay clip 1 full size"
        onclick="openModal('Videos/Pet/Pet.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Pet/Pet.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Pet/Pet.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Pet/Pet.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2201,7 +2368,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Pet Cafe Shop gameplay clip 2 full size"
        onclick="openModal('Videos/Pet/Pet1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Pet/Pet1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Pet/Pet1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Pet/Pet1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2211,7 +2378,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Pet Cafe Shop gameplay clip 3 full size"
        onclick="openModal('Videos/Pet/Pet2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Pet/Pet2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Pet/Pet2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Pet/Pet2.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2221,7 +2388,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Pet Cafe Shop gameplay clip 4 full size"
        onclick="openModal('Videos/Pet/Pet3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Pet/Pet3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Pet/Pet3.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Pet/Pet3.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2253,7 +2420,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 2.7: House Builder 3D -->
     <!-- -------------------------------------------- -->
-    <section id="house-builder-3d" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="house-builder-3d" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">House Builder 3D</h2>
       <p class="project-meta"><span class="genre">Idle Builder</span><span>Unity developer, gameplay + systems</span><span>Team of 3</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -2353,7 +2520,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 2.8: Phunky Pharmacy -->
     <!-- -------------------------------------------- -->
-    <section id="phunky-pharmacy" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="phunky-pharmacy" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Phunky Pharmacy</h2>
       <p class="project-meta"><span class="genre">Idle Tycoon</span><span>Unity developer, gameplay + AI</span><span>Team of 2</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -2489,7 +2656,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 2.9: Desert Invasion -->
     <!-- -------------------------------------------- -->
-    <section id="desert-invasion" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="desert-invasion" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Desert Invasion</h2>
       <p class="project-meta"><span class="genre">Military Casual</span><span>Unity developer, gameplay + UI</span><span>Team of 2</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -2504,7 +2671,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Desert Invasion gameplay clip 1 full size"
        onclick="openModal('Videos/Invasion/Invasion.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Invasion/Invasion.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Invasion/Invasion.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Invasion/Invasion.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2514,7 +2681,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Desert Invasion gameplay clip 2 full size"
        onclick="openModal('Videos/Invasion/Invasion1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Invasion/Invasion1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Invasion/Invasion1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Invasion/Invasion1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2524,7 +2691,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Desert Invasion gameplay clip 3 full size"
        onclick="openModal('Videos/Invasion/Invasion2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Invasion/Invasion2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Invasion/Invasion2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Invasion/Invasion2.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2556,9 +2723,10 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 2.10: Survival Raft -->
     <!-- -------------------------------------------- -->
-    <section id="survival-raft" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="survival-raft" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Survival Raft</h2>
       <p class="project-meta"><span class="genre">Casual Survival</span><span>Unity developer, gameplay + systems</span><span>Team of 3</span><span>Android</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>10K+ installs</dd></div><div><dt>Published as</dt><dd>Lost at Ocean</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.winaaagame.raft.survival.island" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A 3D open-water survival game. The player sails between islands, harvests wood and resources, builds a raft piece by piece, fishes and defends it against sharks. A card shop, off-screen threat indicators, 8 languages, cloud services and publisher analytics turn it into a full product.
       </p>
@@ -2571,7 +2739,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7750" role="button" tabindex="0" aria-label="Play Survival Raft gameplay clip 1 full size"
        onclick="openModal('Videos/SurvivalRaft/SurvivalRaft.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/SurvivalRaft/SurvivalRaft.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/SurvivalRaft/SurvivalRaft.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/SurvivalRaft/SurvivalRaft.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2614,7 +2782,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 3.1: Jelly Guns -->
     <!-- -------------------------------------------- -->
-    <section id="jelly-guns" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="jelly-guns" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Jelly Guns</h2>
       <p class="project-meta"><span class="genre">Hyper-Casual</span><span>Unity developer, gameplay + physics</span><span>Team of 3</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -2629,7 +2797,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Jelly Guns gameplay clip 1 full size"
        onclick="openModal('Videos/JellyGuns/JellyGuns.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/JellyGuns/JellyGuns.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/JellyGuns/JellyGuns.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/JellyGuns/JellyGuns.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2639,7 +2807,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Jelly Guns gameplay clip 2 full size"
        onclick="openModal('Videos/JellyGuns/JellyGuns1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/JellyGuns/JellyGuns1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/JellyGuns/JellyGuns1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/JellyGuns/JellyGuns1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2671,7 +2839,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 3.2: Rainbow Race -->
     <!-- -------------------------------------------- -->
-    <section id="rainbow-race" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="rainbow-race" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Rainbow Race</h2>
       <p class="project-meta"><span class="genre">Hyper-Casual</span><span>Unity developer, gameplay + level tools</span><span>Team of 3</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -2686,7 +2854,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Rainbow Race gameplay clip 1 full size"
        onclick="openModal('Videos/RR/RR.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/RR/RR.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/RR/RR.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/RR/RR.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2718,7 +2886,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 3.3: Idle Clicker: Ball Blast -->
     <!-- -------------------------------------------- -->
-    <section id="idle-clicker-ball-blast" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="idle-clicker-ball-blast" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Idle Clicker: Ball Blast</h2>
       <p class="project-meta"><span class="genre">Hyper-Casual / Idler</span><span>Unity developer, gameplay + progression</span><span>Team of 2</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -2733,7 +2901,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Idle Clicker: Ball Blast gameplay clip 1 full size"
        onclick="openModal('Videos/Idler/Idler.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Idler/Idler.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Idler/Idler.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Idler/Idler.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2743,7 +2911,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Idle Clicker: Ball Blast gameplay clip 2 full size"
        onclick="openModal('Videos/Idler/Idler1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Idler/Idler1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Idler/Idler1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Idler/Idler1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2753,7 +2921,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Idle Clicker: Ball Blast gameplay clip 3 full size"
        onclick="openModal('Videos/Idler/Idler2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Idler/Idler2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Idler/Idler2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Idler/Idler2.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2763,7 +2931,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Idle Clicker: Ball Blast gameplay clip 4 full size"
        onclick="openModal('Videos/Idler/Idler3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Idler/Idler3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Idler/Idler3.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Idler/Idler3.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2795,9 +2963,10 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 3.4: Scale Master 3D -->
     <!-- -------------------------------------------- -->
-    <section id="scale-master-3d" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="scale-master-3d" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Scale Master 3D</h2>
       <p class="project-meta"><span class="genre">Hyper-Casual</span><span>Unity developer, gameplay + physics</span><span>Team of 3</span><span>Android</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>10K+ installs</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.winaaagame.scalemaster3d" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A physics-heavy 3D action game full of ragdolls. Friends and enemies are built on joint-driven bodies that copy animation, so they can be scaled, damaged and knocked apart. Guns, lasers and a final boss scene complete each level.
       </p>
@@ -2895,7 +3064,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 3.5: Synchro -->
     <!-- -------------------------------------------- -->
-    <section id="synchro" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="synchro" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Synchro</h2>
       <p class="project-meta"><span class="genre">Hyper-Casual</span><span>Unity developer, gameplay + animation</span><span>Team of 3</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -2910,7 +3079,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Synchro gameplay clip 1 full size"
        onclick="openModal('Videos/SynchUp/SynchUp.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/SynchUp/SynchUp.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/SynchUp/SynchUp.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/SynchUp/SynchUp.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2920,7 +3089,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Synchro gameplay clip 2 full size"
        onclick="openModal('Videos/SynchUp/SynchUp1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/SynchUp/SynchUp1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/SynchUp/SynchUp1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/SynchUp/SynchUp1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2930,7 +3099,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Synchro gameplay clip 3 full size"
        onclick="openModal('Videos/SynchUp/SynchUp2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/SynchUp/SynchUp2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/SynchUp/SynchUp2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/SynchUp/SynchUp2.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2962,9 +3131,10 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 3.6: Road Builder -->
     <!-- -------------------------------------------- -->
-    <section id="road-builder" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="road-builder" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Road Builder</h2>
       <p class="project-meta"><span class="genre">Hyper-Casual</span><span>Unity developer, gameplay + tools</span><span>Team of 2</span><span>Android</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>1K+ installs</dd></div><div><dt>Published as</dt><dd>Road Builder 3d</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.winaaagame.builder.road.master" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A satisfying tool-based hyper-casual game. The player swaps between road tools to prepare ground, pour and spread material and clean up, then a vehicle drives the finished road. Painted surfaces and destructible rubble make every action visible.
       </p>
@@ -2977,7 +3147,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Road Builder gameplay clip 1 full size"
        onclick="openModal('Videos/RoadMaker/RoadMaker.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/RoadMaker/RoadMaker.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/RoadMaker/RoadMaker.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/RoadMaker/RoadMaker.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2987,7 +3157,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Road Builder gameplay clip 2 full size"
        onclick="openModal('Videos/RoadMaker/RoadMaker1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/RoadMaker/RoadMaker1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/RoadMaker/RoadMaker1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/RoadMaker/RoadMaker1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -2997,7 +3167,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Road Builder gameplay clip 3 full size"
        onclick="openModal('Videos/RoadMaker/RoadMaker2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/RoadMaker/RoadMaker2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/RoadMaker/RoadMaker2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/RoadMaker/RoadMaker2.mp4" type="video/mp4" />
     </video>
   </div>
@@ -3029,7 +3199,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 3.7: Color Puzzle – Point Right Way -->
     <!-- -------------------------------------------- -->
-    <section id="color-puzzle-point-right-way" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="color-puzzle-point-right-way" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Color Puzzle – Point Right Way</h2>
       <p class="project-meta"><span class="genre">Puzzle</span><span>Unity developer, gameplay + levels</span><span>Team of 2</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -3044,7 +3214,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Color Puzzle – Point Right Way gameplay clip 1 full size"
        onclick="openModal('Videos/Coctails/Coctails.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Coctails/Coctails.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Coctails/Coctails.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Coctails/Coctails.mp4" type="video/mp4" />
     </video>
   </div>
@@ -3054,7 +3224,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Color Puzzle – Point Right Way gameplay clip 2 full size"
        onclick="openModal('Videos/Coctails/Coctails1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Coctails/Coctails1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Coctails/Coctails1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Coctails/Coctails1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -3064,7 +3234,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Color Puzzle – Point Right Way gameplay clip 3 full size"
        onclick="openModal('Videos/Coctails/Coctails2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Coctails/Coctails2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Coctails/Coctails2.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Coctails/Coctails2.mp4" type="video/mp4" />
     </video>
   </div>
@@ -3074,7 +3244,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5600" role="button" tabindex="0" aria-label="Play Color Puzzle – Point Right Way gameplay clip 4 full size"
        onclick="openModal('Videos/Coctails/Coctails3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/Coctails/Coctails3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Coctails/Coctails3.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/Coctails/Coctails3.mp4" type="video/mp4" />
     </video>
   </div>
@@ -3106,7 +3276,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 3.8: Block &amp; Blocks -->
     <!-- -------------------------------------------- -->
-    <section id="block-and-blocks" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="block-and-blocks" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Block &amp; Blocks</h2>
       <p class="project-meta"><span class="genre">Puzzle</span><span>Unity developer, gameplay + procedural tools</span><span>Team of 2</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -3224,7 +3394,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 3.9: Train 3D -->
     <!-- -------------------------------------------- -->
-    <section id="train-3d" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="train-3d" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Train 3D</h2>
       <p class="project-meta"><span class="genre">Puzzle</span><span>Unity developer, gameplay + levels</span><span>Team of 2</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -3315,9 +3485,10 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 3.10: Jump-n-Slash -->
     <!-- -------------------------------------------- -->
-    <section id="jump-n-slash" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="jump-n-slash" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Jump-n-Slash</h2>
       <p class="project-meta"><span class="genre">Hyper-Casual</span><span>Unity developer, gameplay + input</span><span>Team of 2</span><span>Android</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Published as</dt><dd>Jump and Slash</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.winaaagame.jumpslash" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A creative action game where the player draws lines that become trampolines, bounces a hero into battle and slashes through waves of ragdoll enemies. Equipment (saw, helmet, boots) changes the fight and a tutorial teaches the loop.
       </p>
@@ -3424,9 +3595,10 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 3.11: Crush and Create -->
     <!-- -------------------------------------------- -->
-    <section id="crush-and-create" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="crush-and-create" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Crush and Create</h2>
       <p class="project-meta"><span class="genre">Hyper-Casual</span><span>Unity developer, gameplay + mesh tools</span><span>Team of 2</span><span>Android</span></p>
+      <div class="project-proof"><dl class="proof-stats"></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.winaaagame.crushandcreate" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A satisfying destruction prototype. The player hits objects with a hammer or bomb, which are cut apart at runtime into mesh pieces and ground into sand; the sand is then collected and used to build a target model, with a director checking progress.
       </p>
@@ -3551,7 +3723,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 3.12: Global Game Jam Entry -->
     <!-- -------------------------------------------- -->
-    <section id="global-game-jam-entry" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="global-game-jam-entry" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Global Game Jam Entry</h2>
       <p class="project-meta"><span class="genre">Game Jam</span><span>Unity developer, gameplay + AI</span><span>Android / PC</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -3644,7 +3816,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 4.1: Void Island -->
     <!-- -------------------------------------------- -->
-    <section id="void-island" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="void-island" class="fade-in mb-16 border-glow tier-early rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Void Island</h2>
       <p class="project-meta"><span class="genre">Survival Prototype</span><span>Unity developer, systems + gameplay</span><span>Android (landscape)</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -3659,7 +3831,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Void Island gameplay clip 1 full size"
        onclick="openModal('Videos/FloatingIslands/FloatingIslands.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/FloatingIslands/FloatingIslands.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/FloatingIslands/FloatingIslands.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/FloatingIslands/FloatingIslands.mp4" type="video/mp4" />
     </video>
   </div>
@@ -3669,7 +3841,7 @@
 <div class="swiper-slide flex justify-center">
   <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Void Island gameplay clip 2 full size"
        onclick="openModal('Videos/FloatingIslands/FloatingIslands1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" poster="Videos/FloatingIslands/FloatingIslands1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/FloatingIslands/FloatingIslands1.jpg" muted loop playsinline preload="none" aria-hidden="true">
       <source src="Videos/FloatingIslands/FloatingIslands1.mp4" type="video/mp4" />
     </video>
   </div>
@@ -3701,7 +3873,7 @@
     <!-- -------------------------------------------- -->
     <!-- PROJECT 4.2: Fall of Winnterwall -->
     <!-- -------------------------------------------- -->
-    <section id="fall-of-winnterwall" class="fade-in mb-16 border-glow rounded-lg p-6 bg-black">
+    <section id="fall-of-winnterwall" class="fade-in mb-16 border-glow tier-early rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Fall of Winnterwall</h2>
       <p class="project-meta"><span class="genre">Action RPG</span><span>Sole developer, gameplay + UI + level design</span><span>Team of 1</span><span>PC</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
@@ -3864,10 +4036,10 @@
   <!-- SCRIPTS                                                        -->
   <!-- ============================================================== -->
   <!-- Custom JavaScript files -->
-  <script src="modal.js?v=20261011"></script>
-  <script src="swiper-config.js?v=20261011"></script>
-  <script src="particles-config.js?v=20261011"></script>
-  <script src="email.js?v=20261011"></script>
-  <script src="main.js?v=20261011"></script>
+  <script src="modal.js?v=20261223"></script>
+  <script src="swiper-config.js?v=20261223"></script>
+  <script src="particles-config.js?v=20261223"></script>
+  <script src="email.js?v=20261223"></script>
+  <script src="main.js?v=20261223"></script>
 </body>
 </html>

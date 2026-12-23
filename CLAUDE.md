@@ -25,18 +25,20 @@ border-glow">` per project → `#contact` → footer. Sections are delimited by 
 (`<!-- PROJECT 1.1: Tram Puzzle -->` / `<!-- END PROJECT 1.1 -->`).
 
 A project section = `h2.neon-red` title, `p` description, `.swiper.mySwiper` gallery whose slides wrap
-an `<img loading="lazy">` or a `<video poster=… muted loop playsinline preload="none">` inside a div
+an `<img loading="lazy">` or a `<video data-poster=… muted loop playsinline preload="none">` inside a div
 (`role="button" tabindex="0" aria-label=…`) with `onclick="openModal('<path>', 'image'|'video')"`, then
 a row of technology tag `<span>`s. Gallery videos have no `autoplay`: `main.js` (`initGalleryVideos`)
-plays a clip when ≥ 25 % visible and pauses it when it leaves; with reduced-motion or Save-Data they
-stay on the poster. Every video needs its poster (see Media).
+plays a clip when ≥ 25 % visible and pauses it when it leaves (phones play only the most visible one);
+with reduced-motion or Save-Data they stay on the poster. Every video needs its poster (see Media), written
+as `data-poster`: `initLazyPosters()` sets the real `poster` once its gallery is within 600 px of the
+viewport, so the first load fetches no posters.
 **To add a project, copy an existing section block and keep that exact markup** — `main.js`
 (`initializeMediaCollections`) scrapes the `onclick` strings with a regex to build the modal's
 prev/next list, so the `openModal('…', '…')` form is load-bearing.
 
 ## Added 2026-10-03 (UI pass)
 - Second accent: cyan `--accent` (`:root` in `main.css`) next to the neon red. Used by the sticky category
-  bar, the Featured cards, the hero "Email Me" button (`.btn-accent`), About sub-headings and tag hover.
+  bar, the Featured cards, the hero "View CV" button (`.btn-accent`), About sub-headings and tag hover.
   All new styles live in `main.css` (no new Tailwind utilities, so `tailwind.css` needs no regeneration).
 - **Featured strip** (`<section id="featured">`, first child of `<main>`): 4 hand-picked cards, each an
   `<a href="#<project-id>">` with an image or a poster+muted-loop video (`initGalleryVideos` also plays
@@ -61,6 +63,24 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
   one sentence like "Gameplay programmer, team of 3: ECS combat, Zenject DI".
 - Social preview: `og-image.jpg` (1200×630) referenced by `og:image`; no Twitter tags on purpose.
   Regenerate if the name/tagline/screenshots change.
+
+## Added 2026-12-23 (creatives + style pass, see `_audits/creatives-plan.md`)
+- Keep the neon-red design for every change (owner decision); new styles live in `main.css` (no Tailwind
+  CLI on the Windows machine, so no new utility classes in `index.html`).
+- Hero: role line `.hero-role` and proof chips `.hero-proof` (store metrics as of 2026-12-21).
+- **Proof panel** under the chips of projects with a store listing: `div.project-proof` with
+  `dl.proof-stats` (installs, ratings, publisher) and `a.store-btn` links. Metrics were read from the
+  stores on 2026-12-21; the owner reviews them.
+- **Tiers**: every project `<section>` carries `tier-flagship|tier-mobile|tier-casual|tier-early` (from its
+  category). Flagship: stronger glow, bigger title, on phones the gallery comes before the description.
+  Casual/early: smaller tiles (380/230 px), no glow pulse.
+- Portrait gallery tiles render as a phone frame (dark bezel, red rim); landscape tiles keep the red border.
+- `.fade-in` content is hidden only under `html.js` (set by an inline script in `<head>`); `main.js` starts the
+  reveal observer and the poster loader at parse time instead of waiting for the CDN scripts.
+- Renamed/merged sections keep their old ids as `span.legacy-anchor` so CV/LinkedIn deep links still land:
+  `#throne-siege-rts-strategy` → Tinyfront, the three Countryballs ids → `#countryballs-power-protocol`
+  (one section, three galleries under `h3.gallery-label`: PC, Mobile, DLC).
+- Media rules: English UI only, no debug/test overlays, Figma mockups labelled "UI design (Figma)".
 
 ## Protection
 - Public repo (free Pages needs it): nothing secret may be committed. `.claude/`, `_originals/` and
@@ -90,7 +110,7 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
   raise CRF (26, 29, …) until the file is ≤ 6 MB. Test in a scratch folder and commit once — every
   committed encode stays in history.
 - Screenshots: keep ≤ ~1600 px on the long side, JPEG quality ~70–80.
-- Working tree: ~15 MB images, ~174 MB videos + posters (68 clips, all ≤ 8 MB). `.git` is ~100 MB since
+- Working tree: ~20 MB images, ~254 MB videos + posters (96 clips, all ≤ 8 MB). `.git` is ~100 MB since
   the history was rewritten on 2026-09-29 to drop every old video encode (one-off, force-pushed; don't
   let it grow back — encode right before committing).
 
@@ -104,15 +124,15 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 - Source of truth for text: the owner's `Projects-Overview-All.md` (kept local, listed in `.git/info/exclude`,
   never published). Each section shows the title, role / team / platform chips, description, the gallery,
   a collapsible "Features & tech" list (`<details class="project-details">`) and 6 tech tags.
-- 32 project sections in 4 tiers, biggest / newest first and older / smaller last: Flagship Projects
-  (Throne Siege, Countryballs Steam, its Secret Technologies DLC, Countryballs Mobile, NWO, Math Solitaire, KidsProject,
-  The Last Outpost), Mobile Games, Hyper-Casual & Puzzles (includes Crush and Create and the published
-  Global Game Jam entry), Prototypes & Early Work (Void Island, Fall of Winnterwall). A red genre chip
-  (Puzzle, Idle Tycoon, ...) on each card replaces the old genre categories. The DLC section's text is a
-  short neutral blurb (the briefs have no separate DLC entry): replace it with real copy.
-  Media folders: `Images|Videos/Countryballs`, `CountryballsDLC`, `CountryballsMobile`, `ThroneSiege`, `MathSolitaire`, `GridGuardians`, `NWO`,
+- 30 project sections in 4 tiers, biggest / newest first and older / smaller last: Flagship Projects
+  (Tinyfront: Battle Cards — formerly Throne Siege, new art only; Countryballs: Power Protocol — Steam,
+  Mobile and the Secret Technologies DLC in one section; NWO - Anarchy Collapsed; Math Solitaire;
+  KidsProject; The Last Outpost), Mobile Games, Hyper-Casual & Puzzles (includes Crush and Create and the
+  published Global Game Jam entry), Prototypes & Early Work (Void Island, Fall of Winnterwall). A red genre
+  chip (Puzzle, Idle Tycoon, ...) on each card replaces the old genre categories.
+  Media folders: `Images|Videos/Countryballs`, `CountryballsDLC`, `CountryballsMobile`, `Tinyfront`, `MathSolitaire`, `GridGuardians`, `NWO`,
   `Kids`, `HouseBuilder`.
-- Featured strip: 2x2 cards (Throne Siege, Countryballs, NWO, Ship Hunter), each with genre chip, title,
+- Featured strip: 2x2 cards (Tinyfront, Countryballs, NWO, Ship Hunter), each with genre chip, title,
   the brief's one-liner and "View project"; portrait games use `.is-portrait` (contain on a dark stage).
   On phones it becomes a swipeable row.
 - Briefs without media on the site yet: EpicUkraine. Add a section (copy a block) once they have screenshots/clips.
@@ -124,6 +144,6 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 
 ## Git
 - Work directly on `main` (no `develop`). Commit messages: `P-<N> <what was done>`, continuing the
-  existing counter (last used: P-76). Commit/push only when asked (the owner has OK'd periodic local
+  existing counter (last used: P-77). Commit/push only when asked (the owner has OK'd periodic local
   commits to save progress during multi-step work; pushing still needs an explicit ask).
 - Preview locally: `python3 -m http.server 8000` from this folder (see `.claude/launch.json`).

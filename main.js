@@ -2,6 +2,11 @@
  * main.js - General JavaScript functionality for the portfolio website
  */
 
+// main.js runs at the end of <body>: reveal-on-scroll and poster loading start now, without waiting
+// for the deferred CDN scripts that DOMContentLoaded waits on
+setupIntersectionObserver();
+initLazyPosters();
+
 document.addEventListener('DOMContentLoaded', function() {
     if (typeof window.initializeSwiper === 'function') {
         window.initializeSwiper();
@@ -13,7 +18,6 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     initMobileMenu();
-    setupIntersectionObserver();
     initGalleryVideos();
     initializeMediaCollections();
     initGalleryKeyboardAccess();
@@ -80,26 +84,59 @@ function initMobileMenu() {
 }
 
 /**
- * Gallery videos ship with preload="none" and a poster. They only start
- * downloading and playing once they scroll into view, and pause when they leave.
- * With reduced motion or Save-Data the poster stays; a click opens the full clip.
+ * Video posters ship as data-poster and are set once their gallery comes near the viewport,
+ * so the first load does not fetch every poster on the page.
+ */
+function initLazyPosters() {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.querySelectorAll('video[data-poster]').forEach(video => {
+                video.poster = video.dataset.poster;
+                video.removeAttribute('data-poster');
+            });
+            observer.unobserve(entry.target);
+        });
+    }, { rootMargin: '600px 0px' });
+
+    document.querySelectorAll('.swiper, .featured').forEach(el => observer.observe(el));
+}
+
+/**
+ * Gallery videos ship with preload="none". They only start downloading and playing once at least
+ * a quarter is on screen, and pause when they leave. Phones play only the most visible clip, so a
+ * fast scroll does not stream every gallery at once. With reduced motion or Save-Data the poster
+ * stays; a click opens the full clip.
  */
 function initGalleryVideos() {
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const saveData = navigator.connection && navigator.connection.saveData;
     if (reduceMotion || saveData) return;
 
+    const onePlayer = window.matchMedia('(max-width: 767px)').matches;
+    const visible = new Map();
+
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
-            const video = entry.target;
-            if (entry.isIntersecting) {
-                const playing = video.play();
-                if (playing) playing.catch(() => {});
+            if (entry.intersectionRatio >= 0.25) {
+                visible.set(entry.target, entry.intersectionRatio);
             } else {
-                video.pause();
+                visible.delete(entry.target);
+                entry.target.pause();
             }
         });
-    }, { threshold: 0.25 });
+
+        let toPlay = Array.from(visible.keys());
+        if (onePlayer && toPlay.length > 1) {
+            const best = toPlay.reduce((a, b) => (visible.get(b) > visible.get(a) ? b : a));
+            toPlay.forEach(video => { if (video !== best) video.pause(); });
+            toPlay = [best];
+        }
+        toPlay.forEach(video => {
+            const playing = video.play();
+            if (playing) playing.catch(() => {});
+        });
+    }, { threshold: [0, 0.25, 0.5, 0.75, 1] });
 
     document.querySelectorAll('.swiper video, .featured video').forEach(video => observer.observe(video));
 }

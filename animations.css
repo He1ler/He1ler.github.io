@@ -19,13 +19,14 @@
   }
   
   /* Fade In Animation for Sections */
-  .fade-in {
+  /* Hidden only once the inline head script has flagged JS, so content never waits on the CDN scripts */
+  .js .fade-in {
     opacity: 0;
     transform: translateY(20px);
     transition: opacity 0.5s ease-out, transform 0.5s ease-out;
   }
   
-  .section-visible {
+  .js .fade-in.section-visible {
     opacity: 1;
     transform: translateY(0);
   }
@@ -68,7 +69,7 @@
     scroll-behavior: auto !important;
   }
 
-  .fade-in {
+  .js .fade-in {
     opacity: 1;
     transform: none;
   }
