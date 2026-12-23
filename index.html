@@ -42,14 +42,14 @@
   <!-- CUSTOM STYLES                                                  -->
   <!-- ============================================================== -->
   <link rel="preload" href="fonts/Rajdhani-700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="main.css?v=20261223d">
-  <link rel="stylesheet" href="animations.css?v=20261223d">
-  <link rel="stylesheet" href="modal.css?v=20261223d">
+  <link rel="stylesheet" href="main.css?v=20261223e">
+  <link rel="stylesheet" href="animations.css?v=20261223e">
+  <link rel="stylesheet" href="modal.css?v=20261223e">
 
   <!-- Tailwind, precompiled from tailwind.input.css. Keep it the last stylesheet: its utilities must beat
        equal-specificity Swiper/custom rules (.swiper-slide display, arrow color) and its `pulse` keyframes
        must override the ones in animations.css, exactly as the former Play CDN's end-of-head <style> did. -->
-  <link rel="stylesheet" href="tailwind.css?v=20261223d">
+  <link rel="stylesheet" href="tailwind.css?v=20261223e">
 </head>
 
 <body class="bg-deep text-white">
@@ -226,9 +226,9 @@
         monetization, builds and live-ops.
       </p>
       <p>
-        My best-known work is <span class="text-red-400 font-semibold">Countryballs: Power Protocol</span>. It launched on a fixed date with open bugs and unpolished
-        mechanics, and only half of its first Steam reviews were positive. After launch I was given the whole project: code, game design,
-        the Steam page and the team. We started a Discord server and talked with players, added new mechanics and polished old ones,
+        My best-known work is <span class="text-red-400 font-semibold">Countryballs: Power Protocol</span>. We first built it to the publisher's plan
+        and launch date, and the result was not good: open bugs, unpolished mechanics, and only half of the first Steam reviews were
+        positive. Then the project switched to <span class="text-red-400 font-semibold">my plan</span>: I was given all of it, from code and game design to the Steam page and the team. We started a Discord server and talked with players, added new mechanics and polished old ones,
         shipped 20 updates and a DLC, and <span class="text-red-400 font-semibold">89% of its 2026 Steam reviews are positive</span>. The mobile edition passed
         500K installs on Google Play. Since then the team has grown several times over and runs three projects in parallel.
       </p>
@@ -959,11 +959,11 @@
       </div>
 
       <div class="case-study">
-        <h3 class="case-title">Case study: from a rough launch to 89% positive</h3>
+        <h3 class="case-title">Case study: the publisher&rsquo;s plan, then mine: 50% → 89% positive</h3>
         <ol class="case-steps">
-          <li><span class="case-step">Problem</span><p>The game launched in July 2025 on a fixed publisher date, with open bugs, soft locks and
-            unpolished mechanics. Only half of its launch-quarter Steam reviews were positive.</p></li>
-          <li><span class="case-step">What I did</span><p>I was given the whole project, not only its code base (about 9,600 C# files): game
+          <li><span class="case-step">Problem</span><p>We first built the game to the publisher&rsquo;s plan and launch date (July 2025). The result was
+            not good: open bugs, soft locks and unpolished mechanics. Only half of its launch-quarter Steam reviews were positive.</p></li>
+          <li><span class="case-step">What I did</span><p>The project switched to my plan. I was given the whole project, not only its code base (about 9,600 C# files): game
             design, the Steam page and store settings, and a team of developers, artists, game and level designers and QA. We started
             a Discord server, talked with players and answered their questions, removed soft locks and save-loading bugs, added new
             mechanics, polished existing ones, reworked the simulation of ~166 countries, shipped 20 updates and the Secret Technologies DLC, built a zombie DLC and brought the game to Android and
@@ -1254,309 +1254,7 @@
 
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.3: Math Solitaire -->
-    <!-- -------------------------------------------- -->
-    <section id="math-solitaire" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
-      <h2 class="text-3xl font-bold neon-red mb-4">Math Solitaire</h2>
-      <p class="project-meta"><span class="genre">Solitaire Puzzle</span><span>Lead Unity developer, features + tools + localization</span><span>Team of 4</span><span>Android, iOS, Playable ads</span></p>
-      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>10K+ installs · 4.7★ (355)</dd></div><div><dt>Released</dt><dd>Jun 2026</dd></div><div><dt>Publishers</dt><dd>RexGround · Webmate</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.rg.math.solitaire" target="_blank" rel="noopener noreferrer">Google Play</a><a class="store-btn" href="https://apps.apple.com/us/app/math-solitaire-number-puzzle/id6769379908" target="_blank" rel="noopener noreferrer">App Store</a></div></div>
-      <p class="text-gray-300 mb-6 max-w-4xl">
-        A 300-level solitaire puzzle rebuilt from a word-game template into a math game. The player moves number and expression cards between stacks to clear the board, with undo, a smart hint engine, an interactive tutorial and 10 languages. Levels are delivered as data and can be changed live, and the whole game was balanced with a custom simulator.
-      </p>
-
-      <!-- Gallery Swiper -->
-      <div class="swiper mySwiper">
-        <div class="swiper-wrapper">
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.4612" role="button" tabindex="0" aria-label="Open Math Solitaire, water-lily pond table skin full size"
-       onclick="openModal('Images/MathSolitaire/MathSolitaire1.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire1.jpg" alt="Math Solitaire, water-lily pond table skin"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 1 full size"
-       onclick="openModal('Videos/MathSolitaire/MathSolitaire1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/MathSolitaire/MathSolitaire1.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.4612" role="button" tabindex="0" aria-label="Open Math Solitaire, cherry blossom table skin full size"
-       onclick="openModal('Images/MathSolitaire/MathSolitaire2.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire2.jpg" alt="Math Solitaire, cherry blossom table skin"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Open Math Solitaire, level 47 with fruit equation cards full size"
-       onclick="openModal('Images/MathSolitaire/MathSolitaire5.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire5.jpg" alt="Math Solitaire, level 47 with fruit equation cards"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 2 full size"
-       onclick="openModal('Videos/MathSolitaire/MathSolitaire2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire2.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/MathSolitaire/MathSolitaire2.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.4612" role="button" tabindex="0" aria-label="Open Math Solitaire, seashell beach table skin full size"
-       onclick="openModal('Images/MathSolitaire/MathSolitaire3.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire3.jpg" alt="Math Solitaire, seashell beach table skin"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 3 full size"
-       onclick="openModal('Videos/MathSolitaire/MathSolitaire3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire3.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/MathSolitaire/MathSolitaire3.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Open Math Solitaire, level 72 late-game board full size"
-       onclick="openModal('Images/MathSolitaire/MathSolitaire6.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire6.jpg" alt="Math Solitaire, level 72 late-game board"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.4612" role="button" tabindex="0" aria-label="Open Math Solitaire, Venice sunset table skin full size"
-       onclick="openModal('Images/MathSolitaire/MathSolitaire4.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire4.jpg" alt="Math Solitaire, Venice sunset table skin"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 4 full size"
-       onclick="openModal('Videos/MathSolitaire/MathSolitaire4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire4.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/MathSolitaire/MathSolitaire4.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 5 full size"
-       onclick="openModal('Videos/MathSolitaire/MathSolitaire5.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire5.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/MathSolitaire/MathSolitaire5.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire ad creative (user acquisition video) full size"
-       onclick="openModal('Videos/MathSolitaire/MathSolitaire6.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire6.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/MathSolitaire/MathSolitaire6.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-        </div>
-        <!-- Navigation Buttons -->
-        <div class="swiper-button-next text-red-500"></div>
-        <div class="swiper-button-prev text-red-500"></div>
-      </div>
-
-      <div class="case-study">
-        <h3 class="case-title">Case study: from a word-game template to a 4.7★ puzzle</h3>
-        <ol class="case-steps">
-          <li><span class="case-step">Problem</span><p>A word-solitaire template had to become a math game with its own rules, 300 levels and a fair
-            difficulty curve, built by a team of four.</p></li>
-          <li><span class="case-step">What I did</span><p>Rebuilt the core around number and expression cards with undoable command-pattern moves,
-            wrote the hint engine and tutorial, and tuned every level with a Python simulator. Levels ship as data and can be
-            retuned live through Remote Config. For user acquisition I built HTML5 playable ads (Phaser 3, TypeScript) for AppLovin
-            and Google Ads in five A/B variants, and we advertised the game on several ad platforms.</p></li>
-          <li><span class="case-step">Result</span><p>Released on Android and iOS in 10 languages: 10K+ installs and 4.7★ from 355 ratings on
-            Google Play. A stability pass cut the Android ANR rate from 1.46% on the worst build to 0.39%, under Google Play's 0.47%
-            threshold, with a 0.14% crash rate (December 2026).</p></li>
-        </ol>
-      </div>
-
-      <details class="project-details">
-        <summary>Features &amp; tech</summary>
-        <ul><li><strong>Stack:</strong> Unity 6 (URP), Zenject, UniTask, R3 reactive collections, Odin Inspector, I2 Localization, Firebase Remote Config, IAP, GameAnalytics, Adjust, AppsFlyer, AppMetrica</li><li><strong>Mechanics:</strong> command-pattern card moves with undo, hint engine (obvious moves first, Restore Deck hint), tutorial, level progression and win flow</li><li><strong>Content:</strong> 300 levels delivered as data with live overrides through Remote Config, 10 languages</li><li><strong>Milestones:</strong> difficulty tuned across all 300 levels with a Python simulator and reports, hints and tutorial made consistent, a separate HTML5 playable ad (Phaser + TypeScript for AppLovin and Google Ads), an Editor exporter for remote levels</li></ul>
-      </details>
-
-      <!-- Project Technologies -->
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity 6</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">URP</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">R3</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Addressables</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Odin Inspector</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">I2 Localization</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase Remote Config</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AdMob</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Adjust</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppMetrica</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Command pattern</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Playable ads (Phaser 3, TypeScript)</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Python level-balance simulator</span>
-      </div>
-    </section>
-    <!-- END PROJECT 1.3 -->
-
-
-    <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.4: The Last Outpost -->
-    <!-- -------------------------------------------- -->
-    <section id="the-last-outpost" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
-      <h2 class="text-3xl font-bold neon-red mb-4">The Last Outpost</h2>
-      <p class="project-meta"><span class="genre">Military Defence</span><span>Main Unity developer</span><span>Android, iOS</span></p>
-      <div class="project-proof"><dl class="proof-stats"><div><dt>App Store</dt><dd>4.5★ (46)</dd></div><div><dt>Publisher</dt><dd>Stfalcon</dd></div></dl><div class="store-links"><a class="store-btn" href="https://apps.apple.com/us/app/the-last-outpost/id1060615525" target="_blank" rel="noopener noreferrer">App Store</a></div></div>
-      <p class="text-gray-300 mb-6 max-w-4xl">
-        A content-heavy military defence game: four episodes (78 levels) with boss and bonus levels and about 29 enemy types, from infantry and drones to helicopters, stealth units, kamikazes and bosses. The player upgrades five weapons, seven grenades and five defences (wood, blocks, barbwire, anti-aircraft, armor) and manages rations and battery between fights.
-      </p>
-
-      <!-- Gallery Swiper -->
-      <div class="swiper mySwiper">
-        <div class="swiper-wrapper">
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play The Last Outpost gameplay clip 1 full size"
-       onclick="openModal('Videos/Outpost/Outpost.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Outpost/Outpost.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Outpost/Outpost.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play The Last Outpost gameplay clip 2 full size"
-       onclick="openModal('Videos/Outpost/Outpost1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Outpost/Outpost1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Outpost/Outpost1.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play The Last Outpost gameplay clip 3 full size"
-       onclick="openModal('Videos/Outpost/Outpost2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Outpost/Outpost2.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Outpost/Outpost2.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 2.1441" role="button" tabindex="0" aria-label="Open The Last Outpost screenshot 1 full size"
-       onclick="openModal('Images/Outpost/Outpost3.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Outpost/Outpost3.jpg" alt="The Last Outpost screenshot 1"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 2.1658" role="button" tabindex="0" aria-label="Open The Last Outpost screenshot 2 full size"
-       onclick="openModal('Images/Outpost/Outpost4.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Outpost/Outpost4.jpg" alt="The Last Outpost screenshot 2"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 2.1695" role="button" tabindex="0" aria-label="Open The Last Outpost screenshot 3 full size"
-       onclick="openModal('Images/Outpost/Outpost5.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Outpost/Outpost5.jpg" alt="The Last Outpost screenshot 3"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open The Last Outpost, explosions over a desert shore full size"
-       onclick="openModal('Images/Outpost/Outpost6.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Outpost/Outpost6.jpg" alt="The Last Outpost, explosions over a desert shore"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open The Last Outpost, defending against a warship full size"
-       onclick="openModal('Images/Outpost/Outpost7.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Outpost/Outpost7.jpg" alt="The Last Outpost, defending against a warship"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-        </div>
-        <!-- Navigation Buttons -->
-        <div class="swiper-button-next text-red-500"></div>
-        <div class="swiper-button-prev text-red-500"></div>
-      </div>
-
-      <details class="project-details">
-        <summary>Features &amp; tech</summary>
-        <ul><li><strong>Stack:</strong> Unity 2022.3, custom DI containers and installers, Appodeal and CleverAds, IAP, Firebase, GameAnalytics, Apple/Google sign-in</li><li><strong>Mechanics:</strong> tap-based combat, wave levels with state/transition logic, grenades, defences, rations, battery, boss fights</li><li><strong>Content:</strong> ~29 enemy types, 5 weapons, 7 grenades, 5 defences, 4 episodes (78 levels), all defined as ScriptableObject configs</li><li><strong>Milestones:</strong> a large data-driven content set, a resolution adaptor for gameplay across screens, two ad SDKs plus store integration</li></ul>
-      </details>
-
-      <!-- Project Technologies -->
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Custom DI</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Data-driven levels</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NavMesh</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Appodeal</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">CleverAds</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Apple and Google sign-in</span>
-      </div>
-    </section>
-    <!-- END PROJECT 1.4 -->
-
-
-    <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.5: Tinyfront: Battle Cards -->
+    <!-- PROJECT 1.3: Tinyfront: Battle Cards -->
     <!-- -------------------------------------------- -->
     <section id="tinyfront-battle-cards" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
       <span id="throne-siege-rts-strategy" class="legacy-anchor" aria-hidden="true"></span>
@@ -1764,13 +1462,588 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AI opponent</span>
       </div>
     </section>
+    <!-- END PROJECT 1.3 -->
+
+
+    <!-- -------------------------------------------- -->
+    <!-- PROJECT 1.4: Math Solitaire -->
+    <!-- -------------------------------------------- -->
+    <section id="math-solitaire" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
+      <h2 class="text-3xl font-bold neon-red mb-4">Math Solitaire</h2>
+      <p class="project-meta"><span class="genre">Solitaire Puzzle</span><span>Lead Unity developer, features + tools + localization</span><span>Team of 4</span><span>Android, iOS, Playable ads</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>10K+ installs · 4.7★ (355)</dd></div><div><dt>Released</dt><dd>Jun 2026</dd></div><div><dt>Publishers</dt><dd>RexGround · Webmate</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.rg.math.solitaire" target="_blank" rel="noopener noreferrer">Google Play</a><a class="store-btn" href="https://apps.apple.com/us/app/math-solitaire-number-puzzle/id6769379908" target="_blank" rel="noopener noreferrer">App Store</a></div></div>
+      <p class="text-gray-300 mb-6 max-w-4xl">
+        A 300-level solitaire puzzle rebuilt from a word-game template into a math game. The player moves number and expression cards between stacks to clear the board, with undo, a smart hint engine, an interactive tutorial and 10 languages. Levels are delivered as data and can be changed live, and the whole game was balanced with a custom simulator.
+      </p>
+
+      <!-- Gallery Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.4612" role="button" tabindex="0" aria-label="Open Math Solitaire, water-lily pond table skin full size"
+       onclick="openModal('Images/MathSolitaire/MathSolitaire1.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire1.jpg" alt="Math Solitaire, water-lily pond table skin"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 1 full size"
+       onclick="openModal('Videos/MathSolitaire/MathSolitaire1.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/MathSolitaire/MathSolitaire1.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.4612" role="button" tabindex="0" aria-label="Open Math Solitaire, cherry blossom table skin full size"
+       onclick="openModal('Images/MathSolitaire/MathSolitaire2.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire2.jpg" alt="Math Solitaire, cherry blossom table skin"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Open Math Solitaire, level 47 with fruit equation cards full size"
+       onclick="openModal('Images/MathSolitaire/MathSolitaire5.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire5.jpg" alt="Math Solitaire, level 47 with fruit equation cards"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 2 full size"
+       onclick="openModal('Videos/MathSolitaire/MathSolitaire2.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/MathSolitaire/MathSolitaire2.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.4612" role="button" tabindex="0" aria-label="Open Math Solitaire, seashell beach table skin full size"
+       onclick="openModal('Images/MathSolitaire/MathSolitaire3.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire3.jpg" alt="Math Solitaire, seashell beach table skin"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 3 full size"
+       onclick="openModal('Videos/MathSolitaire/MathSolitaire3.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/MathSolitaire/MathSolitaire3.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Open Math Solitaire, level 72 late-game board full size"
+       onclick="openModal('Images/MathSolitaire/MathSolitaire6.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire6.jpg" alt="Math Solitaire, level 72 late-game board"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.4612" role="button" tabindex="0" aria-label="Open Math Solitaire, Venice sunset table skin full size"
+       onclick="openModal('Images/MathSolitaire/MathSolitaire4.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/MathSolitaire/MathSolitaire4.jpg" alt="Math Solitaire, Venice sunset table skin"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 4 full size"
+       onclick="openModal('Videos/MathSolitaire/MathSolitaire4.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/MathSolitaire/MathSolitaire4.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire gameplay clip 5 full size"
+       onclick="openModal('Videos/MathSolitaire/MathSolitaire5.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire5.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/MathSolitaire/MathSolitaire5.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Math Solitaire ad creative (user acquisition video) full size"
+       onclick="openModal('Videos/MathSolitaire/MathSolitaire6.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/MathSolitaire/MathSolitaire6.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/MathSolitaire/MathSolitaire6.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+        </div>
+        <!-- Navigation Buttons -->
+        <div class="swiper-button-next text-red-500"></div>
+        <div class="swiper-button-prev text-red-500"></div>
+      </div>
+
+      <div class="case-study">
+        <h3 class="case-title">Case study: from a word-game template to a 4.7★ puzzle</h3>
+        <ol class="case-steps">
+          <li><span class="case-step">Problem</span><p>A word-solitaire template had to become a math game with its own rules, 300 levels and a fair
+            difficulty curve, built by a team of four.</p></li>
+          <li><span class="case-step">What I did</span><p>Rebuilt the core around number and expression cards with undoable command-pattern moves,
+            wrote the hint engine and tutorial, and tuned every level with a Python simulator. Levels ship as data and can be
+            retuned live through Remote Config. For user acquisition I built HTML5 playable ads (Phaser 3, TypeScript) for AppLovin
+            and Google Ads in five A/B variants, and we advertised the game on several ad platforms.</p></li>
+          <li><span class="case-step">Result</span><p>Released on Android and iOS in 10 languages: 10K+ installs and 4.7★ from 355 ratings on
+            Google Play. A stability pass cut the Android ANR rate from 1.46% on the worst build to 0.39%, under Google Play's 0.47%
+            threshold, with a 0.14% crash rate (December 2026).</p></li>
+        </ol>
+      </div>
+
+      <details class="project-details">
+        <summary>Features &amp; tech</summary>
+        <ul><li><strong>Stack:</strong> Unity 6 (URP), Zenject, UniTask, R3 reactive collections, Odin Inspector, I2 Localization, Firebase Remote Config, IAP, GameAnalytics, Adjust, AppsFlyer, AppMetrica</li><li><strong>Mechanics:</strong> command-pattern card moves with undo, hint engine (obvious moves first, Restore Deck hint), tutorial, level progression and win flow</li><li><strong>Content:</strong> 300 levels delivered as data with live overrides through Remote Config, 10 languages</li><li><strong>Milestones:</strong> difficulty tuned across all 300 levels with a Python simulator and reports, hints and tutorial made consistent, a separate HTML5 playable ad (Phaser + TypeScript for AppLovin and Google Ads), an Editor exporter for remote levels</li></ul>
+      </details>
+
+      <!-- Project Technologies -->
+      <div class="mt-6 flex flex-wrap gap-2">
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity 6</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">URP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">R3</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Addressables</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Odin Inspector</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">I2 Localization</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase Remote Config</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AdMob</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Adjust</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppMetrica</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Command pattern</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Playable ads (Phaser 3, TypeScript)</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Python level-balance simulator</span>
+      </div>
+    </section>
+    <!-- END PROJECT 1.4 -->
+
+
+    <!-- -------------------------------------------- -->
+    <!-- PROJECT 1.5: The Last Outpost -->
+    <!-- -------------------------------------------- -->
+    <section id="the-last-outpost" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
+      <h2 class="text-3xl font-bold neon-red mb-4">The Last Outpost</h2>
+      <p class="project-meta"><span class="genre">Military Defence</span><span>Main Unity developer</span><span>Android, iOS</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>App Store</dt><dd>4.5★ (46)</dd></div><div><dt>Publisher</dt><dd>Stfalcon</dd></div></dl><div class="store-links"><a class="store-btn" href="https://apps.apple.com/us/app/the-last-outpost/id1060615525" target="_blank" rel="noopener noreferrer">App Store</a></div></div>
+      <p class="text-gray-300 mb-6 max-w-4xl">
+        A content-heavy military defence game: four episodes (78 levels) with boss and bonus levels and about 29 enemy types, from infantry and drones to helicopters, stealth units, kamikazes and bosses. The player upgrades five weapons, seven grenades and five defences (wood, blocks, barbwire, anti-aircraft, armor) and manages rations and battery between fights.
+      </p>
+
+      <!-- Gallery Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play The Last Outpost gameplay clip 1 full size"
+       onclick="openModal('Videos/Outpost/Outpost.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Outpost/Outpost.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Outpost/Outpost.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play The Last Outpost gameplay clip 2 full size"
+       onclick="openModal('Videos/Outpost/Outpost1.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Outpost/Outpost1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Outpost/Outpost1.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play The Last Outpost gameplay clip 3 full size"
+       onclick="openModal('Videos/Outpost/Outpost2.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Outpost/Outpost2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Outpost/Outpost2.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 2.1441" role="button" tabindex="0" aria-label="Open The Last Outpost screenshot 1 full size"
+       onclick="openModal('Images/Outpost/Outpost3.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Outpost/Outpost3.jpg" alt="The Last Outpost screenshot 1"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 2.1658" role="button" tabindex="0" aria-label="Open The Last Outpost screenshot 2 full size"
+       onclick="openModal('Images/Outpost/Outpost4.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Outpost/Outpost4.jpg" alt="The Last Outpost screenshot 2"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 2.1695" role="button" tabindex="0" aria-label="Open The Last Outpost screenshot 3 full size"
+       onclick="openModal('Images/Outpost/Outpost5.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Outpost/Outpost5.jpg" alt="The Last Outpost screenshot 3"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open The Last Outpost, explosions over a desert shore full size"
+       onclick="openModal('Images/Outpost/Outpost6.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Outpost/Outpost6.jpg" alt="The Last Outpost, explosions over a desert shore"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Open The Last Outpost, defending against a warship full size"
+       onclick="openModal('Images/Outpost/Outpost7.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Outpost/Outpost7.jpg" alt="The Last Outpost, defending against a warship"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+        </div>
+        <!-- Navigation Buttons -->
+        <div class="swiper-button-next text-red-500"></div>
+        <div class="swiper-button-prev text-red-500"></div>
+      </div>
+
+      <details class="project-details">
+        <summary>Features &amp; tech</summary>
+        <ul><li><strong>Stack:</strong> Unity 2022.3, custom DI containers and installers, Appodeal and CleverAds, IAP, Firebase, GameAnalytics, Apple/Google sign-in</li><li><strong>Mechanics:</strong> tap-based combat, wave levels with state/transition logic, grenades, defences, rations, battery, boss fights</li><li><strong>Content:</strong> ~29 enemy types, 5 weapons, 7 grenades, 5 defences, 4 episodes (78 levels), all defined as ScriptableObject configs</li><li><strong>Milestones:</strong> a large data-driven content set, a resolution adaptor for gameplay across screens, two ad SDKs plus store integration</li></ul>
+      </details>
+
+      <!-- Project Technologies -->
+      <div class="mt-6 flex flex-wrap gap-2">
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Custom DI</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Data-driven levels</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NavMesh</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Appodeal</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">CleverAds</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Apple and Google sign-in</span>
+      </div>
+    </section>
     <!-- END PROJECT 1.5 -->
 
 
+  <!-- CATEGORY: Mobile Games -->
+  <div id="cat-mobile-games" data-category="Mobile Games" class="fade-in relative my-24 flex justify-center">
+    <div class="relative w-full py-6 border-4 border-red-600 rounded-xl text-center
+              text-3xl font-bold uppercase tracking-widest text-red-400
+              shadow-[0_0_25px_5px_#ff000088] animate-pulse">
+      <div class="absolute inset-0 bg-red-500/5 backdrop-blur-sm z-0 rounded-xl"></div>
+      <div class="absolute inset-0 rounded-xl border-4 border-red-500 opacity-30 blur-md animate-pulse"></div>
+      <span class="relative z-10">Mobile Games</span>
+    </div>
+  </div>
+
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.6: KidsProject (WalkSafe) -->
+    <!-- PROJECT 2.1: Ship Hunter -->
     <!-- -------------------------------------------- -->
-    <section id="kidsproject-walksafe" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
+    <section id="ship-hunter" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
+      <h2 class="text-3xl font-bold neon-red mb-4">Ship Hunter</h2>
+      <p class="project-meta"><span class="genre">Military Casual</span><span>Unity developer, gameplay + monetization</span><span>Team of 2</span><span>Android</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>10K+ installs</dd></div><div><dt>Published as</dt><dd>Aircraft Hunter 3D</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.winaaagame.aircraft.ship.hunter" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
+      <p class="text-gray-300 mb-6 max-w-4xl">
+        A polished military shooter where the player controls a combat aircraft over open sea and takes on ships, planes, airships and submarines. Bombs, rockets, torpedoes and mines, upgradeable light and heavy guns, ranks and rewarded buffs create a deep progression, backed by a very heavy monetisation stack.
+      </p>
+
+      <!-- Gallery Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 1 full size"
+       onclick="openModal('Videos/Ship/Ship.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Ship/Ship.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 2 full size"
+       onclick="openModal('Videos/Ship/Ship1.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Ship/Ship1.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 3 full size"
+       onclick="openModal('Videos/Ship/Ship2.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Ship/Ship2.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 4 full size"
+       onclick="openModal('Videos/Ship/Ship3.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Ship/Ship3.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 5 full size"
+       onclick="openModal('Videos/Ship/Ship4.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Ship/Ship4.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+        </div>
+        <!-- Navigation Buttons -->
+        <div class="swiper-button-next text-red-500"></div>
+        <div class="swiper-button-prev text-red-500"></div>
+      </div>
+
+      <details class="project-details">
+        <summary>Features &amp; tech</summary>
+        <ul><li><strong>Stack:</strong> Unity 2021.3, PathCreator, Cinemachine, Joystick Pack, Json.NET saves; Railgun Weapon Pack, ErbGameArt 3D Lasers, WarFX, Military Base Kit, Waypoint Indicators, NiceVibrations</li><li><strong>Mechanics:</strong> modular weapons (light gun, heavy gun, ship) with per-stat upgrade steps and prices for damage, cooldown, accuracy and zoom; enemy classes Ship, Plane, AirShip and Submarine on path-following spawners; bombs, rockets, torpedoes, mines, medkits; turrets</li><li><strong>Content:</strong> ranks panel, rewarded-ad buffs, no-ads purchase, 198 prefabs and 45 scenes</li><li><strong>Milestones:</strong> AppLovin MAX, Amazon APS, Adverty, Singular, MondayOFF, PlayOn, IAP catalog, GameAnalytics and Facebook all integrated</li></ul>
+      </details>
+
+      <!-- Project Technologies -->
+      <div class="mt-6 flex flex-wrap gap-2">
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">PathCreator</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Joystick Pack</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Json.NET saves</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WarFX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Nice Vibrations</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppLovin MAX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Singular</span>
+      </div>
+    </section>
+    <!-- END PROJECT 2.1 -->
+
+
+    <!-- -------------------------------------------- -->
+    <!-- PROJECT 2.2: Tank Hunter -->
+    <!-- -------------------------------------------- -->
+    <section id="tank-hunter" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
+      <h2 class="text-3xl font-bold neon-red mb-4">Tank Hunter</h2>
+      <p class="project-meta"><span class="genre">Military Casual</span><span>Unity developer, gameplay + UI</span><span>Team of 2</span><span>Android</span></p>
+      <p class="text-gray-300 mb-6 max-w-4xl">
+        A big 3D action game built around a joystick-driven tank. Waves of troopers, light, medium and heavy tanks and bosses attack along terrain paths, alongside zombies, while turrets, catapults and torpedoes support the player. The project carries over 500 prefabs and a rich set of environment packs.
+      </p>
+
+      <!-- Gallery Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 1 full size"
+       onclick="openModal('Videos/Tank/Tank.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tank/Tank.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 2 full size"
+       onclick="openModal('Videos/Tank/Tank1.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tank/Tank1.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 3 full size"
+       onclick="openModal('Videos/Tank/Tank2.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tank/Tank2.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 4 full size"
+       onclick="openModal('Videos/Tank/Tank3.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tank/Tank3.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 5 full size"
+       onclick="openModal('Videos/Tank/Tank4.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tank/Tank4.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+        </div>
+        <!-- Navigation Buttons -->
+        <div class="swiper-button-next text-red-500"></div>
+        <div class="swiper-button-prev text-red-500"></div>
+      </div>
+
+      <details class="project-details">
+        <summary>Features &amp; tech</summary>
+        <ul><li><strong>Stack:</strong> Unity 2021.3, Joystick Pack, PathCreator, Cinemachine, Waypoint Indicators, QuickOutline; NVJOB water shaders, WarFX, Toon Zombies, Military Base Kit, Village pack</li><li><strong>Mechanics:</strong> enemy tiers (Trooper, LightTank, MediumTank, HeavyTank, Boss), spawner with path-following enemies, turrets, catapult, torpedo, destructibles, scrolling tank tracks, zoom-in damage text</li><li><strong>Content:</strong> 506 prefabs, 253 models, terrain scenes with ocean, river and village sets</li><li><strong>Milestones:</strong> large 3D environments tuned for mobile with Adaptive Performance, AppLovin MAX, Adjust, GameAnalytics and Facebook integrations</li></ul>
+      </details>
+
+      <!-- Project Technologies -->
+      <div class="mt-6 flex flex-wrap gap-2">
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Joystick Pack</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">PathCreator</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">QuickOutline</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NVJOB Water</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WarFX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppLovin MAX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+      </div>
+    </section>
+    <!-- END PROJECT 2.2 -->
+
+
+    <!-- -------------------------------------------- -->
+    <!-- PROJECT 2.3: Desert Invasion -->
+    <!-- -------------------------------------------- -->
+    <section id="desert-invasion" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
+      <h2 class="text-3xl font-bold neon-red mb-4">Desert Invasion</h2>
+      <p class="project-meta"><span class="genre">Military Casual</span><span>Unity developer, gameplay + UI</span><span>Team of 2</span><span>Android</span></p>
+      <p class="text-gray-300 mb-6 max-w-4xl">
+        A fast action game shaped for publisher testing: the player fires guns and rockets at enemy waves, upgrades gear and smashes destructible objects. It mixes voxel, realistic and stylised model sets, and ships with a dedicated ads scene for creative capture.
+      </p>
+
+      <!-- Gallery Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Desert Invasion gameplay clip 1 full size"
+       onclick="openModal('Videos/Invasion/Invasion.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Invasion/Invasion.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Invasion/Invasion.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Desert Invasion gameplay clip 2 full size"
+       onclick="openModal('Videos/Invasion/Invasion1.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Invasion/Invasion1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Invasion/Invasion1.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Desert Invasion gameplay clip 3 full size"
+       onclick="openModal('Videos/Invasion/Invasion2.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Invasion/Invasion2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Invasion/Invasion2.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+        </div>
+        <!-- Navigation Buttons -->
+        <div class="swiper-button-next text-red-500"></div>
+        <div class="swiper-button-prev text-red-500"></div>
+      </div>
+
+      <details class="project-details">
+        <summary>Features &amp; tech</summary>
+        <ul><li><strong>Stack:</strong> Unity 2021.3, DOTween, Cinemachine, WarFX, Toony Colors Pro, Visual Scripting; Kwalee SDK, AppsFlyer, GameAnalytics, Facebook SDK</li><li><strong>Mechanics:</strong> gun and rocket system, enemy wave spawner, T-Rex boss controller, upgrades, ads-destroyable objects, tap-to-start</li><li><strong>Content:</strong> 3 scenes, voxel, real and styled model sets, 36 prefabs</li><li><strong>Milestones:</strong> a complete game built fast for publisher testing, an ads-ready scene for creatives</li></ul>
+      </details>
+
+      <!-- Project Technologies -->
+      <div class="mt-6 flex flex-wrap gap-2">
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">DOTween</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WarFX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Visual Scripting</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Kwalee SDK</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
+      </div>
+    </section>
+    <!-- END PROJECT 2.3 -->
+
+
+    <!-- -------------------------------------------- -->
+    <!-- PROJECT 2.4: KidsProject (WalkSafe) -->
+    <!-- -------------------------------------------- -->
+    <section id="kidsproject-walksafe" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">KidsProject (WalkSafe)</h2>
       <p class="project-meta"><span class="genre">Educational</span><span>Main Unity developer</span><span>Team of 6</span><span>Android, iOS</span></p>
       <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>5K+ installs</dd></div><div><dt>Published as</dt><dd>Walk Safe (UDA NGO)</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.RaccoonsGames.KidsProject" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
@@ -1920,21 +2193,11 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Nice Vibrations</span>
       </div>
     </section>
-    <!-- END PROJECT 1.6 -->
+    <!-- END PROJECT 2.4 -->
 
-  <!-- CATEGORY: Mobile Games -->
-  <div id="cat-mobile-games" data-category="Mobile Games" class="fade-in relative my-24 flex justify-center">
-    <div class="relative w-full py-6 border-4 border-red-600 rounded-xl text-center
-              text-3xl font-bold uppercase tracking-widest text-red-400
-              shadow-[0_0_25px_5px_#ff000088] animate-pulse">
-      <div class="absolute inset-0 bg-red-500/5 backdrop-blur-sm z-0 rounded-xl"></div>
-      <div class="absolute inset-0 rounded-xl border-4 border-red-500 opacity-30 blur-md animate-pulse"></div>
-      <span class="relative z-10">Mobile Games</span>
-    </div>
-  </div>
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 2.1: Grid Guardians -->
+    <!-- PROJECT 2.5: Grid Guardians -->
     <!-- -------------------------------------------- -->
     <section id="grid-guardians" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Grid Guardians</h2>
@@ -2125,10 +2388,11 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Sign in with Apple</span>
       </div>
     </section>
-    <!-- END PROJECT 2.1 -->
+    <!-- END PROJECT 2.5 -->
+
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 2.2: UnboltMe! -->
+    <!-- PROJECT 2.6: UnboltMe! -->
     <!-- -------------------------------------------- -->
     <section id="unboltme" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">UnboltMe!</h2>
@@ -2224,196 +2488,11 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Apple and Google sign-in</span>
       </div>
     </section>
-    <!-- END PROJECT 2.2 -->
+    <!-- END PROJECT 2.6 -->
+
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 2.3: Ship Hunter -->
-    <!-- -------------------------------------------- -->
-    <section id="ship-hunter" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
-      <h2 class="text-3xl font-bold neon-red mb-4">Ship Hunter</h2>
-      <p class="project-meta"><span class="genre">Military Casual</span><span>Unity developer, gameplay + monetization</span><span>Team of 2</span><span>Android</span></p>
-      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>10K+ installs</dd></div><div><dt>Published as</dt><dd>Aircraft Hunter 3D</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.winaaagame.aircraft.ship.hunter" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
-      <p class="text-gray-300 mb-6 max-w-4xl">
-        A polished military shooter where the player controls a combat aircraft over open sea and takes on ships, planes, airships and submarines. Bombs, rockets, torpedoes and mines, upgradeable light and heavy guns, ranks and rewarded buffs create a deep progression, backed by a very heavy monetisation stack.
-      </p>
-
-      <!-- Gallery Swiper -->
-      <div class="swiper mySwiper">
-        <div class="swiper-wrapper">
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 1 full size"
-       onclick="openModal('Videos/Ship/Ship.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Ship/Ship.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 2 full size"
-       onclick="openModal('Videos/Ship/Ship1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Ship/Ship1.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 3 full size"
-       onclick="openModal('Videos/Ship/Ship2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship2.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Ship/Ship2.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 4 full size"
-       onclick="openModal('Videos/Ship/Ship3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship3.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Ship/Ship3.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Ship Hunter gameplay clip 5 full size"
-       onclick="openModal('Videos/Ship/Ship4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Ship/Ship4.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Ship/Ship4.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-        </div>
-        <!-- Navigation Buttons -->
-        <div class="swiper-button-next text-red-500"></div>
-        <div class="swiper-button-prev text-red-500"></div>
-      </div>
-
-      <details class="project-details">
-        <summary>Features &amp; tech</summary>
-        <ul><li><strong>Stack:</strong> Unity 2021.3, PathCreator, Cinemachine, Joystick Pack, Json.NET saves; Railgun Weapon Pack, ErbGameArt 3D Lasers, WarFX, Military Base Kit, Waypoint Indicators, NiceVibrations</li><li><strong>Mechanics:</strong> modular weapons (light gun, heavy gun, ship) with per-stat upgrade steps and prices for damage, cooldown, accuracy and zoom; enemy classes Ship, Plane, AirShip and Submarine on path-following spawners; bombs, rockets, torpedoes, mines, medkits; turrets</li><li><strong>Content:</strong> ranks panel, rewarded-ad buffs, no-ads purchase, 198 prefabs and 45 scenes</li><li><strong>Milestones:</strong> AppLovin MAX, Amazon APS, Adverty, Singular, MondayOFF, PlayOn, IAP catalog, GameAnalytics and Facebook all integrated</li></ul>
-      </details>
-
-      <!-- Project Technologies -->
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">PathCreator</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Joystick Pack</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Json.NET saves</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WarFX</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Nice Vibrations</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppLovin MAX</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Singular</span>
-      </div>
-    </section>
-    <!-- END PROJECT 2.3 -->
-
-    <!-- -------------------------------------------- -->
-    <!-- PROJECT 2.4: Tank Hunter -->
-    <!-- -------------------------------------------- -->
-    <section id="tank-hunter" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
-      <h2 class="text-3xl font-bold neon-red mb-4">Tank Hunter</h2>
-      <p class="project-meta"><span class="genre">Military Casual</span><span>Unity developer, gameplay + UI</span><span>Team of 2</span><span>Android</span></p>
-      <p class="text-gray-300 mb-6 max-w-4xl">
-        A big 3D action game built around a joystick-driven tank. Waves of troopers, light, medium and heavy tanks and bosses attack along terrain paths, alongside zombies, while turrets, catapults and torpedoes support the player. The project carries over 500 prefabs and a rich set of environment packs.
-      </p>
-
-      <!-- Gallery Swiper -->
-      <div class="swiper mySwiper">
-        <div class="swiper-wrapper">
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 1 full size"
-       onclick="openModal('Videos/Tank/Tank.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tank/Tank.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 2 full size"
-       onclick="openModal('Videos/Tank/Tank1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tank/Tank1.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 3 full size"
-       onclick="openModal('Videos/Tank/Tank2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank2.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tank/Tank2.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 4 full size"
-       onclick="openModal('Videos/Tank/Tank3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank3.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tank/Tank3.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Tank Hunter gameplay clip 5 full size"
-       onclick="openModal('Videos/Tank/Tank4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tank/Tank4.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tank/Tank4.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-        </div>
-        <!-- Navigation Buttons -->
-        <div class="swiper-button-next text-red-500"></div>
-        <div class="swiper-button-prev text-red-500"></div>
-      </div>
-
-      <details class="project-details">
-        <summary>Features &amp; tech</summary>
-        <ul><li><strong>Stack:</strong> Unity 2021.3, Joystick Pack, PathCreator, Cinemachine, Waypoint Indicators, QuickOutline; NVJOB water shaders, WarFX, Toon Zombies, Military Base Kit, Village pack</li><li><strong>Mechanics:</strong> enemy tiers (Trooper, LightTank, MediumTank, HeavyTank, Boss), spawner with path-following enemies, turrets, catapult, torpedo, destructibles, scrolling tank tracks, zoom-in damage text</li><li><strong>Content:</strong> 506 prefabs, 253 models, terrain scenes with ocean, river and village sets</li><li><strong>Milestones:</strong> large 3D environments tuned for mobile with Adaptive Performance, AppLovin MAX, Adjust, GameAnalytics and Facebook integrations</li></ul>
-      </details>
-
-      <!-- Project Technologies -->
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Joystick Pack</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">PathCreator</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">QuickOutline</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NVJOB Water</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WarFX</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppLovin MAX</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
-      </div>
-    </section>
-    <!-- END PROJECT 2.4 -->
-
-    <!-- -------------------------------------------- -->
-    <!-- PROJECT 2.5: Gas Station Simulator -->
+    <!-- PROJECT 2.7: Gas Station Simulator -->
     <!-- -------------------------------------------- -->
     <section id="gas-station-simulator" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Gas Station Simulator</h2>
@@ -2516,10 +2595,11 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
       </div>
     </section>
-    <!-- END PROJECT 2.5 -->
+    <!-- END PROJECT 2.7 -->
+
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 2.6: Pet Cafe Shop -->
+    <!-- PROJECT 2.8: Pet Cafe Shop -->
     <!-- -------------------------------------------- -->
     <section id="pet-cafe-shop" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Pet Cafe Shop</h2>
@@ -2602,10 +2682,11 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity Ads</span>
       </div>
     </section>
-    <!-- END PROJECT 2.6 -->
+    <!-- END PROJECT 2.8 -->
+
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 2.7: House Builder 3D -->
+    <!-- PROJECT 2.9: House Builder 3D -->
     <!-- -------------------------------------------- -->
     <section id="house-builder-3d" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">House Builder 3D</h2>
@@ -2704,10 +2785,11 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">QuickOutline</span>
       </div>
     </section>
-    <!-- END PROJECT 2.7 -->
+    <!-- END PROJECT 2.9 -->
+
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 2.8: Phunky Pharmacy -->
+    <!-- PROJECT 2.10: Phunky Pharmacy -->
     <!-- -------------------------------------------- -->
     <section id="phunky-pharmacy" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Phunky Pharmacy</h2>
@@ -2847,83 +2929,11 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
       </div>
     </section>
-    <!-- END PROJECT 2.8 -->
+    <!-- END PROJECT 2.10 -->
+
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 2.9: Desert Invasion -->
-    <!-- -------------------------------------------- -->
-    <section id="desert-invasion" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
-      <h2 class="text-3xl font-bold neon-red mb-4">Desert Invasion</h2>
-      <p class="project-meta"><span class="genre">Military Casual</span><span>Unity developer, gameplay + UI</span><span>Team of 2</span><span>Android</span></p>
-      <p class="text-gray-300 mb-6 max-w-4xl">
-        A fast action game shaped for publisher testing: the player fires guns and rockets at enemy waves, upgrades gear and smashes destructible objects. It mixes voxel, realistic and stylised model sets, and ships with a dedicated ads scene for creative capture.
-      </p>
-
-      <!-- Gallery Swiper -->
-      <div class="swiper mySwiper">
-        <div class="swiper-wrapper">
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Desert Invasion gameplay clip 1 full size"
-       onclick="openModal('Videos/Invasion/Invasion.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Invasion/Invasion.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Invasion/Invasion.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Desert Invasion gameplay clip 2 full size"
-       onclick="openModal('Videos/Invasion/Invasion1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Invasion/Invasion1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Invasion/Invasion1.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.7500" role="button" tabindex="0" aria-label="Play Desert Invasion gameplay clip 3 full size"
-       onclick="openModal('Videos/Invasion/Invasion2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Invasion/Invasion2.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Invasion/Invasion2.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-        </div>
-        <!-- Navigation Buttons -->
-        <div class="swiper-button-next text-red-500"></div>
-        <div class="swiper-button-prev text-red-500"></div>
-      </div>
-
-      <details class="project-details">
-        <summary>Features &amp; tech</summary>
-        <ul><li><strong>Stack:</strong> Unity 2021.3, DOTween, Cinemachine, WarFX, Toony Colors Pro, Visual Scripting; Kwalee SDK, AppsFlyer, GameAnalytics, Facebook SDK</li><li><strong>Mechanics:</strong> gun and rocket system, enemy wave spawner, T-Rex boss controller, upgrades, ads-destroyable objects, tap-to-start</li><li><strong>Content:</strong> 3 scenes, voxel, real and styled model sets, 36 prefabs</li><li><strong>Milestones:</strong> a complete game built fast for publisher testing, an ads-ready scene for creatives</li></ul>
-      </details>
-
-      <!-- Project Technologies -->
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">DOTween</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WarFX</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Visual Scripting</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Kwalee SDK</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
-      </div>
-    </section>
-    <!-- END PROJECT 2.9 -->
-
-    <!-- -------------------------------------------- -->
-    <!-- PROJECT 2.10: Survival Raft -->
+    <!-- PROJECT 2.11: Survival Raft -->
     <!-- -------------------------------------------- -->
     <section id="survival-raft" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Survival Raft</h2>
@@ -2975,7 +2985,8 @@
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
       </div>
     </section>
-    <!-- END PROJECT 2.10 -->
+    <!-- END PROJECT 2.11 -->
+
 
   <!-- CATEGORY: Hyper-Casual & Puzzles -->
   <div id="cat-hyper-casual-and-puzzles" data-category="Hyper-Casual & Puzzles" class="fade-in relative my-24 flex justify-center">
@@ -4247,10 +4258,10 @@
   <!-- SCRIPTS                                                        -->
   <!-- ============================================================== -->
   <!-- Custom JavaScript files -->
-  <script src="modal.js?v=20261223d"></script>
-  <script src="swiper-config.js?v=20261223d"></script>
-  <script src="particles-config.js?v=20261223d"></script>
-  <script src="email.js?v=20261223d"></script>
-  <script src="main.js?v=20261223d"></script>
+  <script src="modal.js?v=20261223e"></script>
+  <script src="swiper-config.js?v=20261223e"></script>
+  <script src="particles-config.js?v=20261223e"></script>
+  <script src="email.js?v=20261223e"></script>
+  <script src="main.js?v=20261223e"></script>
 </body>
 </html>

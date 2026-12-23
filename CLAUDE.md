@@ -141,11 +141,13 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
   the project really used: engine, libraries, SDKs, key techniques such as Burst/Jobs).
 - 29 project sections in 4 tiers, biggest / newest first and older / smaller last: Flagship Projects
   (Countryballs: Power Protocol — Steam, Mobile and the Secret Technologies DLC in one section; NWO - Anarchy
-  Collapsed; Math Solitaire; The Last Outpost; Tinyfront: Battle Cards — in development, no store stats;
-  KidsProject — clips only), Mobile Games, Hyper-Casual & Puzzles (includes Crush and Create and the published
+  Collapsed; Tinyfront: Battle Cards — in development, no store stats; Math Solitaire; The Last Outpost), Mobile
+  Games (the military games Ship Hunter, Tank Hunter, Desert Invasion first, then KidsProject — clips only — then
+  the rest; order set by the owner 2026-12-23), Hyper-Casual & Puzzles (includes Crush and Create and the published
   Global Game Jam entry), Prototypes & Early Work (Fall of Winnterwall). Void Island was removed 2026-12-23.
 - Team wording (owner): teams of developers, artists, game and level designers and QA, plus work with HR and
-  technical interviews of candidates. Countryballs: the whole project was handed over (code, game design, Steam
+  technical interviews of candidates. Countryballs story: it was first built and launched to the publisher's plan with weak results, then switched to the
+  owner's plan; the whole project was handed over (code, game design, Steam
   page and store settings, Discord community), not only the code base.
 - A red genre chip (Puzzle, Idle Tycoon, ...) on each card replaces the old genre categories.
   Media folders: `Images|Videos/Countryballs`, `CountryballsDLC`, `CountryballsMobile`, `Tinyfront`, `MathSolitaire`, `GridGuardians`, `NWO`,
