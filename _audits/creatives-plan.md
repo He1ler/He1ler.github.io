@@ -127,23 +127,22 @@ each card is text-first (title, 3 chip rows, a paragraph before the first image)
 frames with ad captions.
 
 **Proposals:**
-1. **Hero:** muted 6–10 s showreel loop (poster first, ≤ 1.5 MB) or a key-art collage (Countryballs and NWO
-   library heroes, Tinyfront art, Math skins) under a dark gradient. Title "Lead Unity Developer", proof row
-   "Steam 79 % positive · 500K+ installs · 30+ games · 5+ years", two CTAs. Drop particles.js.
+1. **Hero (keeps the neon-red design and particles):** title "Lead Unity Developer", a proof row
+   ("30+ games · 5+ years", plus store metrics once approved), two CTAs. No collage or video background.
 2. **Flagship = Steam-style case study:** media column (trailer/hero clip + thumbnail strip) and an info
    column (app icon + title, pitch, proof rows: status, reviews/installs, developer → publisher, my role,
    team; official store badges; tags). On phones: media first, then text.
 3. **Visible tier hierarchy:** big Flagship cards → 2-column Mobile cards (icon, 1 clip, 3 shots) → dense
    Hyper-casual grid (poster, title, genre chip; tap opens the modal) → Early Work collapsed.
-4. **Calm the neon:** one accent for actions, white headings, neutral 1 px borders, no outline on tiles,
-   glow only on hover/focus, consistent 12–16 px radius, more whitespace.
+4. **Keep the neon-red style** (owner decision): every change is done in it. Polish inside it: consistent
+   glow strength and radius, more whitespace, stronger glow on Flagship cards so the tiers read differently.
 5. **Typography:** one self-hosted display face for headings (e.g. Space Grotesk or Unbounded, 1–2 weights),
    system/Inter for body, lines ≤ ~70ch.
 6. **Device frames** for portrait media (CSS phone frame), 16:9 frames for landscape: portrait captures read
    like store pages.
-7. **Key art for cards and Featured** (Steam header/capsule, Play feature graphic, app icon) instead of
-   gameplay frames with ad text.
-8. **Trailers via a click-to-play YouTube facade** (thumbnail until clicked, no iframe on load).
+7. **Own key art for cards and Featured** (Tinyfront `LoadingScreen.png`, Math skins collage, own stills)
+   instead of gameplay frames with ad text. Store key art only if publisher media is allowed later.
+8. **Trailers via a click-to-play YouTube facade** — later, only if publisher trailers are allowed.
 9. **Gallery rules:** English UI only, no debug/test overlays, one aspect ratio per gallery, 6–8 items,
    best first.
 
@@ -151,13 +150,13 @@ frames with ad captions.
 
 - **Phase 0 — your decisions:** done, see section 8.
 - **Phase 1 — creatives, no layout change:** pick own material from the catalog → encode per `CLAUDE.md`
-  → add to galleries in this order: Math Solitaire, Tinyfront new art (+ rename), Grid Guardians stills,
-  Countryballs (Zombie, v3.0, DLC 4K), KidsProject and Last Outpost frames, EpicUkraine, Jump-n-Slash and
-  Game Jam clips; rename NWO. Store links and metrics once confirmed (section 8, point 3).
-- **Phase 2 — style:** hero, Steam-style flagship cards, tier hierarchy, neon clean-up, device frames, fonts
-  (pairs with the performance fixes in `portfolio-audit.md`: lazy posters, preview loops).
-- **Phase 3 — optional:** a 60–90 s showreel cut from trailers + new clips, the UnboltMe capture, hosting
-  the Math playable, a local thumbnail viewer for the catalog.
+  → add to galleries in this order: Math Solitaire, Tinyfront (rename, new art only), Grid Guardians
+  stills, Countryballs as one section (Zombie, v3.0, DLC 4K), KidsProject and Last Outpost frames; rename
+  NWO. Store links and metrics once confirmed (section 8, point 3).
+- **Phase 2 — style, all in the neon-red design:** hero text and proof row, Steam-style flagship cards, the
+  single Countryballs section, tier hierarchy, device frames, fonts (pairs with the performance fixes in
+  `portfolio-audit.md`: lazy posters, preview loops).
+- **Phase 3 — optional:** a 60–90 s showreel from own clips, a local thumbnail viewer for the catalog.
 
 ## 8. Decisions (owner, 2026-12-21)
 
@@ -172,19 +171,26 @@ These override anything above that says otherwise.
    site. Use own recordings, own captures and frames from clips. The web rows stay in the catalog for later.
    Store *links* and metrics are not media; confirm them when Phase 1 starts.
 4. **NWO = "NWO - Anarchy Collapsed"** on Steam.
-5. **Grid Guardians stays in Mobile Games.** The two Countryballs sections (and the DLC) are decided in
-   the design phase.
+5. **Grid Guardians stays in Mobile Games.**
 6. **NWO `Recordings.rar`: not now.**
+
+Added 2026-12-23:
+
+7. **Tinyfront shows only the new design**: replace the old-art media; no before/after.
+8. **Countryballs becomes one big section**: Steam, Mobile and the Secret Technologies DLC together.
+9. **Keep the neon-red design**: all style changes stay in it; the hero keeps its look (no collage or video
+   background).
+10. **Not now:** a new EpicUkraine section, new clips for Jump-n-Slash and the Game Jam entry, an UnboltMe
+    recording, hosting the Math Solitaire playable ad.
 
 ### What changes in Phase 1 because of these
 
 | Project | Plan now |
 |---|---|
-| Tinyfront (ex Throne Siege) | Rename; new-art clips cut from `WinGameplayArena1/2`, `Movie_001/002/004`; mockup strip; before/after |
-| Countryballs (Steam) | Own material only: Zombie and v3.0 clips, 7680x4320 stills; no Steam trailer/key art |
-| Secret Technologies DLC | 4K DLC stills, DLC GIFs and clips (local); layout decided in design phase |
+| Tinyfront (ex Throne Siege) | Rename; replace all old-art media with new-art clips cut from `WinGameplayArena1/2`, `Movie_001/002/004` + a mockup strip; no before/after |
+| Countryballs (one section: Steam + Mobile + DLC) | Own material only: Zombie and v3.0 clips, 7680x4320 stills, 4K DLC stills/GIFs/clips, best of the current Mobile media; no Steam trailer/key art |
 | NWO | Rename to "NWO - Anarchy Collapsed"; keep current media |
 | Math Solitaire | Unchanged (all own material) |
 | Grid Guardians | Stills from the 3 local 1920x1080 clips + `Image Sequence_001`; stays in Mobile Games |
 | KidsProject, Last Outpost | Frames from the site's own clips (no store screenshots) |
-| UnboltMe, Jump-n-Slash, Game Jam, EpicUkraine | Unchanged (all own material) |
+| UnboltMe, Jump-n-Slash, Game Jam, EpicUkraine | No new media for now (decision 10) |
