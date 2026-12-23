@@ -68,6 +68,9 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 - Keep the neon-red design for every change (owner decision); new styles live in `main.css` (no Tailwind
   CLI on the Windows machine, so no new utility classes in `index.html`).
 - Hero: role line `.hero-role` and proof chips `.hero-proof` (store metrics as of 2026-12-21).
+- Display font: Rajdhani 600/700, self-hosted in `fonts/` (latin subset woff2 from Google Fonts, OFL in
+  `fonts/OFL.txt`), for h1–h4, `.hero-role` and the logo on both pages; body text stays Segoe UI. The 700
+  weight is preloaded in `index.html`.
 - **Proof panel** under the chips of projects with a store listing: `div.project-proof` with
   `dl.proof-stats` (installs, ratings, publisher) and `a.store-btn` links. Metrics were read from the
   stores on 2026-12-21; the owner reviews them.
@@ -144,6 +147,6 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 
 ## Git
 - Work directly on `main` (no `develop`). Commit messages: `P-<N> <what was done>`, continuing the
-  existing counter (last used: P-77). Commit/push only when asked (the owner has OK'd periodic local
+  existing counter (last used: P-78). Commit/push only when asked (the owner has OK'd periodic local
   commits to save progress during multi-step work; pushing still needs an explicit ask).
 - Preview locally: `python3 -m http.server 8000` from this folder (see `.claude/launch.json`).

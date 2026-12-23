@@ -12,6 +12,28 @@
     box-sizing: border-box;
 }
 
+@font-face {
+    font-family: 'Rajdhani';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('fonts/Rajdhani-600.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Rajdhani';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('fonts/Rajdhani-700.woff2') format('woff2');
+}
+
+h1, h2, h3,
+.cv-title,
+.cv-logo {
+    font-family: 'Rajdhani', 'Segoe UI', Tahoma, sans-serif;
+}
+
 body {
     margin: 0;
     background: var(--bg);

@@ -1,6 +1,29 @@
 /* main.css - Main styles for the portfolio website */
 
 /* Base Styles */
+@font-face {
+    font-family: 'Rajdhani';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('fonts/Rajdhani-600.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Rajdhani';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('fonts/Rajdhani-700.woff2') format('woff2');
+}
+
+h1, h2, h3, h4,
+.hero-role,
+nav a.neon-red {
+    font-family: 'Rajdhani', 'Segoe UI', Tahoma, sans-serif;
+    letter-spacing: 0.02em;
+}
+
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     scroll-behavior: smooth;
