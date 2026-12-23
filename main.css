@@ -1020,3 +1020,18 @@ main > section[id] {
         font-size: 1.5rem;
     }
 }
+
+/* Big publisher / platform SDKs, kept apart from the feature tags */
+.sdk-line {
+    margin-top: 0.75rem;
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
+
+.sdk-line span {
+    margin-right: 0.4rem;
+    color: #fca5a5;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}

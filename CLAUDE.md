@@ -137,8 +137,11 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 ## Project content
 - Source of truth for text: the owner's `Projects-Overview-All.md` (kept local, listed in `.git/info/exclude`,
   never published). Each section shows the title, role / team / platform chips, description, the gallery,
-  a collapsible "Features & tech" list (`<details class="project-details">`) and one row of tech tags (as many as
-  the project really used: engine, libraries, SDKs, key techniques such as Burst/Jobs).
+  a collapsible "Features & tech" list (`<details class="project-details">`) and one row of tags (owner rule, 2026-12-23):
+  features, mechanics and technologies (Burst, Jobs System, Zenject, Spine animation, mesh painting, ragdolls...), not
+  plugin or asset names; generic "Ads SDK", "Analytics", "Localization", "In-app purchases" instead of vendor names.
+  Big SDKs (Kwalee, Lion Studios, Voodoo, Ketchapp, AppsFlyer, Facebook, Firebase) go in the small `p.sdk-line` under
+  the tags. Never mention AppMetrica or Odin Inspector anywhere.
 - 29 project sections in 4 tiers, biggest / newest first and older / smaller last: Flagship Projects
   (Countryballs: Power Protocol — Steam, Mobile and the Secret Technologies DLC in one section; NWO - Anarchy
   Collapsed; Tinyfront: Battle Cards — in development, no store stats; Math Solitaire; The Last Outpost), Mobile
