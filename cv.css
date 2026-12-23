@@ -327,9 +327,18 @@ li {
         break-after: avoid;
     }
 
+    /* long jobs may split across pages; keep each heading with its first bullets and each bullet whole */
     .cv-job {
-        break-inside: avoid;
         margin-bottom: 7pt;
+    }
+
+    .cv-job-head {
+        break-after: avoid;
+    }
+
+    .cv-job li,
+    .cv-projects li {
+        break-inside: avoid;
     }
 
     li {

@@ -25,6 +25,10 @@ let allMediaItems = [];
 // Current media index
 let currentMediaIndex = 0;
 
+// Element that had focus before the viewer opened (focus returns there on close)
+let lastFocus = null;
+const closeButton = modal.querySelector('.modal-close-btn');
+
 // Initialize modal
 function initModal() {
     prevButton.addEventListener('click', prevMedia);
@@ -43,15 +47,24 @@ function openModal(src, type) {
     if (group) allMediaItems = group;
     currentMediaIndex = allMediaItems.findIndex(isCurrent);
 
-    // Show modal
+    // Show modal; on first open, make the page behind it inert and move focus into it
+    const opening = modal.getAttribute('aria-hidden') === 'true';
+    if (opening) {
+        lastFocus = document.activeElement;
+        modal.setAttribute('aria-hidden', 'false');
+        setPageInert(true);
+    }
     modal.style.display = 'flex';
     setTimeout(() => {
         modal.classList.add('visible');
+        if (opening) closeButton.focus();
     }, 10);
 
     // Load media
     if (type === 'image') {
         modalVideo.pause();
+        const galleryImage = document.querySelector('.gallery-tile img[src="' + src + '"]');
+        modalImage.alt = galleryImage ? galleryImage.alt : '';
         modalImage.src = src;
         modalImage.classList.remove('hidden');
         modalVideo.classList.add('hidden');
@@ -76,6 +89,10 @@ function openModal(src, type) {
 // Close modal
 function closeModal() {
     modal.classList.remove('visible');
+    modal.setAttribute('aria-hidden', 'true');
+    setPageInert(false);
+    if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
+    lastFocus = null;
     setTimeout(() => {
         modal.style.display = 'none';
         // Pause video if playing
@@ -116,7 +133,36 @@ function handleKeyPress(event) {
             case 'ArrowRight':
                 nextMedia();
                 break;
+            case 'Tab':
+                trapFocus(event);
+                break;
         }
+    }
+}
+
+// Everything outside the viewer ignores focus and clicks while it is open
+function setPageInert(on) {
+    for (const el of document.body.children) {
+        if (el !== modal) el.inert = on;
+    }
+}
+
+// Keep Tab / Shift+Tab cycling inside the viewer
+function trapFocus(event) {
+    const focusable = [...modal.querySelectorAll('button, video[controls]')]
+        .filter(el => el.getClientRects().length && !el.classList.contains('hidden'));
+    if (!focusable.length) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+        last.focus();
+        event.preventDefault();
+    } else if (!event.shiftKey && document.activeElement === last) {
+        first.focus();
+        event.preventDefault();
+    } else if (!modal.contains(document.activeElement)) {
+        first.focus();
+        event.preventDefault();
     }
 }
 

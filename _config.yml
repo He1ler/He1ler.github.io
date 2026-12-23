@@ -1,0 +1,5 @@
+# GitHub Pages (Jekyll) build settings: keep internal notes and build inputs off the published site.
+exclude:
+  - CLAUDE.md
+  - tailwind.input.css
+  - tailwind.config.js

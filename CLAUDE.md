@@ -84,6 +84,17 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
   `#throne-siege-rts-strategy` → Tinyfront, the three Countryballs ids → `#countryballs-power-protocol`
   (one section, three galleries under `h3.gallery-label`: PC, Mobile, DLC).
 - Media rules: English UI only, no debug/test overlays, Figma mockups labelled "UI design (Figma)".
+- **Showreel** (`#showreel`, right under the hero): `Videos/Showreel/Showreel1.mp4` (75 s, 1280x720, CRF 28, 8.2 MB;
+  the one clip allowed up to 10 MB) with a poster, `preload="none"`, played only on request (`initShowreel()` in
+  `main.js`: the overlay button and the hero link `.js-play-showreel`). Cut from own clips only.
+- **AI Workflow** section (`#ai-workflow`, also in the nav) after About; its numbers (29 skills, agent teams in 9
+  projects, 1,100+ AiAdjutant tests) are as of 2026-12-23. Keep studio-internal tools, hosts and codenames off it.
+- **Case studies**: `div.case-study` (Problem / What I did / Result, optional `figure.case-chart` of CSS bars, each
+  `li` with `--v: <percent>`) after the galleries of Countryballs and Math Solitaire. Sources: Steam review histogram,
+  store pages and Play Vitals, read 2026-12-23. On phones it sits after the description.
+- Media viewer: `role="dialog"`, the page behind is `inert` while open, Tab stays inside, focus returns to the tile on
+  close, and the closed viewer is `visibility: hidden` so its buttons are not tabbable.
+- `_config.yml` keeps `CLAUDE.md` and the Tailwind build inputs off the published site.
 
 ## Protection
 - Public repo (free Pages needs it): nothing secret may be committed. `.claude/`, `_originals/` and
@@ -147,6 +158,6 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 
 ## Git
 - Work directly on `main` (no `develop`). Commit messages: `P-<N> <what was done>`, continuing the
-  existing counter (last used: P-78). Commit/push only when asked (the owner has OK'd periodic local
+  existing counter (last used: P-79). Commit/push only when asked (the owner has OK'd periodic local
   commits to save progress during multi-step work; pushing still needs an explicit ask).
 - Preview locally: `python3 -m http.server 8000` from this folder (see `.claude/launch.json`).

@@ -895,3 +895,260 @@ main > section[id] {
     border-radius: 1.6rem;
     box-shadow: 0 0 0 2px #ef4444, 0 0 18px rgba(255, 0, 60, 0.45);
 }
+
+/* AI workflow section */
+.ai-lead {
+    max-width: 52rem;
+    font-size: 1.125rem;
+    line-height: 1.7;
+    color: #d1d5db;
+}
+
+.ai-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: 2.25rem;
+}
+
+.ai-card {
+    padding: 1.4rem 1.5rem;
+    border: 1px solid rgba(255, 0, 60, 0.35);
+    border-radius: 0.9rem;
+    background: rgba(0, 0, 0, 0.5);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.ai-card:hover {
+    border-color: rgba(255, 0, 60, 0.8);
+    box-shadow: 0 0 18px rgba(255, 0, 60, 0.25);
+}
+
+.ai-card .ai-stat {
+    font-family: 'Rajdhani', 'Segoe UI', Tahoma, sans-serif;
+    font-size: 2.6rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #ff003c;
+    text-shadow: 0 0 14px rgba(255, 0, 60, 0.55);
+}
+
+.ai-card h3 {
+    margin: 0.35rem 0 0.6rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.ai-card p:not(.ai-stat) {
+    color: #d1d5db;
+    line-height: 1.6;
+}
+
+.ai-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 2rem;
+}
+
+.ai-tools span {
+    padding: 0.25rem 0.8rem;
+    border: 1px solid rgba(239, 68, 68, 0.4);
+    border-radius: 9999px;
+    background: rgba(127, 29, 29, 0.3);
+    font-size: 0.875rem;
+    color: #fca5a5;
+}
+
+@media (max-width: 767px) {
+    .ai-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Case study panel inside a project section (Problem / What I did / Result, optional bar chart) */
+.case-study {
+    margin: 1.75rem 0 1.25rem;
+    padding: 1.5rem 1.6rem;
+    border: 1px solid rgba(255, 0, 60, 0.45);
+    border-left: 4px solid #ff003c;
+    border-radius: 0.9rem;
+    background: linear-gradient(135deg, rgba(40, 0, 8, 0.75), rgba(0, 0, 0, 0.6));
+}
+
+.case-study .case-title {
+    margin: 0 0 1rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 0 0 12px rgba(255, 0, 60, 0.45);
+}
+
+.case-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.case-steps .case-step {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-family: 'Rajdhani', 'Segoe UI', Tahoma, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+.case-steps p {
+    color: #d1d5db;
+    line-height: 1.6;
+}
+
+.case-chart {
+    margin: 1.5rem 0 0;
+}
+
+.case-chart ul {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.4rem;
+    height: 160px;
+    margin: 0;
+    padding: 0 0 1.6rem;
+    list-style: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.case-chart li {
+    position: relative;
+    flex: 1 1 0;
+    height: calc(var(--v) * 1%);
+    min-width: 0;
+    border-radius: 0.3rem 0.3rem 0 0;
+    background: linear-gradient(180deg, #ff003c, #7f1d1d);
+    box-shadow: 0 0 10px rgba(255, 0, 60, 0.35);
+}
+
+.case-chart li .bar-value {
+    position: absolute;
+    top: -1.35rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #fff;
+    white-space: nowrap;
+}
+
+.case-chart li .bar-label {
+    position: absolute;
+    bottom: -1.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.7rem;
+    color: #9ca3af;
+    white-space: nowrap;
+}
+
+.case-chart figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
+
+@media (max-width: 767px) {
+    .case-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .tier-flagship > .case-study {
+        order: 1;
+    }
+
+    .case-chart li .bar-value,
+    .case-chart li .bar-label {
+        font-size: 0.65rem;
+    }
+}
+
+/* Showreel block under the hero */
+.showreel {
+    max-width: 64rem;
+    margin: 5rem auto 0;
+    scroll-margin-top: 5rem;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+.showreel .featured-title span {
+    margin-left: 0.5rem;
+    font-size: 1rem;
+    color: #9ca3af;
+}
+
+.showreel-frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border: 3px solid #ef4444;
+    border-radius: 1rem;
+    overflow: hidden;
+    background: #000;
+    box-shadow: 0 0 30px rgba(255, 0, 60, 0.35);
+}
+
+.showreel-frame video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.showreel-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 5.5rem;
+    height: 5.5rem;
+    transform: translate(-50%, -50%);
+    border: 3px solid #fff;
+    border-radius: 9999px;
+    background: rgba(255, 0, 60, 0.85);
+    font-size: 2rem;
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(255, 0, 60, 0.7);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.showreel-play:hover {
+    transform: translate(-50%, -50%) scale(1.08);
+    background: #ff003c;
+}
+
+.showreel-play:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.showreel-play[hidden] {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .showreel {
+        margin-top: 3rem;
+        padding: 0 1rem;
+    }
+
+    .showreel-play {
+        width: 4.25rem;
+        height: 4.25rem;
+        font-size: 1.5rem;
+    }
+}

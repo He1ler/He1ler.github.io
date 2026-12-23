@@ -10,13 +10,16 @@
   justify-content: center;
   z-index: 50;
   opacity: 0;
+  visibility: hidden; /* keeps the hidden viewer's buttons out of the Tab order */
   pointer-events: none;
-  transition: opacity 0.5s ease-in-out;
+  transition: opacity 0.5s ease-in-out, visibility 0s linear 0.5s;
 }
 
 #mediaModal.visible {
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
+  transition: opacity 0.5s ease-in-out;
 }
 
 #mediaModal img,
@@ -42,6 +45,10 @@
   position: absolute;
   top: 1.25rem;
   right: 2rem;
+  padding: 0 0.5rem;
+  border: 0;
+  background: none;
+  line-height: 1;
   color: white;
   font-size: 2.25rem;
   cursor: pointer;
@@ -50,6 +57,11 @@
 
 .modal-close-btn:hover {
   color: #ef4444;
+}
+
+#mediaModal button:focus-visible {
+  outline: 2px solid #22d3ee;
+  outline-offset: 3px;
 }
 
 /* Position counter, e.g. "2 / 6" */

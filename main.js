@@ -6,6 +6,7 @@
 // for the deferred CDN scripts that DOMContentLoaded waits on
 setupIntersectionObserver();
 initLazyPosters();
+initShowreel();
 
 document.addEventListener('DOMContentLoaded', function() {
     if (typeof window.initializeSwiper === 'function') {
@@ -273,4 +274,19 @@ function initCategoryNav() {
     }, { passive: true });
     window.addEventListener('resize', update);
     update();
+}
+
+// Showreel: the overlay button and the hero "Watch Showreel" link start playback (a user gesture, so play() is allowed)
+function initShowreel() {
+    const video = document.getElementById('showreel-video');
+    const button = document.querySelector('.showreel-play');
+    if (!video || !button) return;
+    const play = () => {
+        button.hidden = true;
+        const playing = video.play();
+        if (playing) playing.catch(() => { button.hidden = false; });
+    };
+    button.addEventListener('click', play);
+    video.addEventListener('play', () => { button.hidden = true; });
+    document.querySelectorAll('.js-play-showreel').forEach(link => link.addEventListener('click', play));
 }
