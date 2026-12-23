@@ -83,7 +83,8 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 - Renamed/merged sections keep their old ids as `span.legacy-anchor` so CV/LinkedIn deep links still land:
   `#throne-siege-rts-strategy` → Tinyfront, the three Countryballs ids → `#countryballs-power-protocol`
   (one section, three galleries under `h3.gallery-label`: PC, Mobile, DLC).
-- Media rules: English UI only, no debug/test overlays, Figma mockups labelled "UI design (Figma)".
+- Media rules: English UI only, no debug/test overlays, Figma mockups labelled "UI design (Figma)". Exception the owner
+  accepted (2026-12-23): the small Ukrainian hit pop-ups and victory screen in `Videos/Outpost/Outpost1`, `Outpost2`.
 - **Showreel** (`#showreel`, right under the hero): `Videos/Showreel/Showreel1.mp4` (75 s, 1280x720, CRF 28, 8.2 MB;
   the one clip allowed up to 10 MB) with a poster, `preload="none"`, played only on request (`initShowreel()` in
   `main.js`: the overlay button and the hero link `.js-play-showreel`). Cut from own clips only.
