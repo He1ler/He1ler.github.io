@@ -362,144 +362,13 @@ footer {
     background-color: rgba(var(--accent-rgb), 0.1);
 }
 
-/* Featured strip: 2x2 landscape cards with a one-liner and a "View project" cue */
-.featured {
-    margin-bottom: 5rem;
-}
-
+/* Section title (showreel) */
 .featured-title {
     margin-bottom: 1.5rem;
     font-size: 1.875rem;
     font-weight: bold;
     color: var(--accent);
     letter-spacing: 0.05em;
-}
-
-.featured-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.5rem;
-}
-
-.featured-card {
-    position: relative;
-    display: block;
-    overflow: hidden;
-    border: 2px solid rgba(var(--accent-rgb), 0.35);
-    border-radius: 0.75rem;
-    background: #0d0d0d;
-    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-}
-
-.featured-card:hover,
-.featured-card:focus-visible {
-    transform: translateY(-6px);
-    border-color: var(--accent);
-    box-shadow: 0 0 24px rgba(var(--accent-rgb), 0.35);
-}
-
-.featured-media {
-    aspect-ratio: 16 / 9;
-    background: linear-gradient(100deg, #120000 30%, #2a0508 50%, #120000 70%) 0 0 / 200% 100%;
-    animation: media-shimmer 1.4s linear infinite;
-}
-
-.featured-media img,
-.featured-media video {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.6s ease;
-}
-
-.featured-card:hover .featured-media video,
-.featured-card:hover .featured-media img {
-    transform: scale(1.04);
-}
-
-/* Portrait games: show the whole phone screen on a dark stage instead of cropping it */
-.featured-media.is-portrait {
-    background: radial-gradient(circle at 50% 40%, #2a0a12, #0a0a0a 70%);
-    animation: none;
-}
-
-.featured-media.is-portrait img,
-.featured-media.is-portrait video {
-    object-fit: contain;
-}
-
-.featured-info {
-    padding: 1rem 1.25rem 1.25rem;
-    background: #0d0d0d;
-}
-
-.featured-info h3 {
-    margin-top: 0.4rem;
-    font-size: 1.4rem;
-    font-weight: bold;
-    color: #fff;
-}
-
-.featured-info p {
-    margin-top: 0.25rem;
-    font-size: 0.9rem;
-    line-height: 1.4;
-    color: #d1d5db;
-}
-
-.featured-cat {
-    display: inline-block;
-    padding: 0.1rem 0.6rem;
-    border: 1px solid rgba(var(--accent-rgb), 0.6);
-    border-radius: 9999px;
-    font-size: 0.75rem;
-    color: var(--accent);
-    background: rgba(var(--accent-rgb), 0.08);
-}
-
-.featured-cta {
-    display: inline-block;
-    margin-top: 0.6rem;
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--accent);
-    transition: transform 0.3s ease;
-}
-
-.featured-card:hover .featured-cta,
-.featured-card:focus-visible .featured-cta {
-    transform: translateX(6px);
-}
-
-/* Phones: swipeable row of cards instead of a grid */
-@media (max-width: 767px) {
-    .featured-grid {
-        display: flex;
-        overflow-x: auto;
-        gap: 1rem;
-        margin: 0 -1.5rem;
-        padding: 0.5rem 1.5rem 1rem;
-        scroll-snap-type: x mandatory;
-        scrollbar-width: none;
-    }
-
-    .featured-grid::-webkit-scrollbar {
-        display: none;
-    }
-
-    .featured-card {
-        flex: 0 0 82%;
-        scroll-snap-align: center;
-    }
-
-    .featured-media {
-        aspect-ratio: 4 / 3;
-    }
-
-    .featured-info p {
-        display: none;
-    }
 }
 
 /* Sticky category bar, slides in under the main nav once the project list starts */
@@ -682,7 +551,6 @@ footer {
 }
 
 /* Section jumps also clear the sticky category bar */
-#featured,
 [data-category],
 main > section[id] {
     scroll-margin-top: 8rem;

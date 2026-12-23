@@ -42,14 +42,14 @@
   <!-- CUSTOM STYLES                                                  -->
   <!-- ============================================================== -->
   <link rel="preload" href="fonts/Rajdhani-700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="main.css?v=20261223c">
-  <link rel="stylesheet" href="animations.css?v=20261223c">
-  <link rel="stylesheet" href="modal.css?v=20261223c">
+  <link rel="stylesheet" href="main.css?v=20261223d">
+  <link rel="stylesheet" href="animations.css?v=20261223d">
+  <link rel="stylesheet" href="modal.css?v=20261223d">
 
   <!-- Tailwind, precompiled from tailwind.input.css. Keep it the last stylesheet: its utilities must beat
        equal-specificity Swiper/custom rules (.swiper-slide display, arrow color) and its `pulse` keyframes
        must override the ones in animations.css, exactly as the former Play CDN's end-of-head <style> did. -->
-  <link rel="stylesheet" href="tailwind.css?v=20261223c">
+  <link rel="stylesheet" href="tailwind.css?v=20261223d">
 </head>
 
 <body class="bg-deep text-white">
@@ -167,14 +167,14 @@
           LinkedIn
         </a>
 
-        <!-- Steam: the flagship game's store page -->
-        <a href="https://store.steampowered.com/app/3780060/" target="_blank" rel="noopener noreferrer"
+        <!-- Steam -->
+        <a href="https://steamcommunity.com/id/danisamo" target="_blank" rel="noopener noreferrer"
           class="bg-[#200000] border border-red-500 hover:bg-red-700 hover:text-white hover:shadow-[0_0_10px_#ff0000] px-4 py-2 rounded-full transition duration-300 flex items-center gap-2 text-white shadow-md"
           style="background-color: #200000; transition: background-color 0.3s;"
           onmouseover="this.style.backgroundColor='#b91c1c'"
           onmouseout="this.style.backgroundColor='#200000'">
-          <img loading="lazy" src="https://cdn.simpleicons.org/steam/ffffff" class="w-5 h-5" alt="" />
-          Countryballs on Steam
+          <img loading="lazy" src="https://cdn.simpleicons.org/steam/ffffff" class="w-5 h-5" alt="Steam icon" />
+          Steam
         </a>
       </div>
       
@@ -221,13 +221,15 @@
     <div class="text-gray-300 text-lg leading-relaxed space-y-6">
       <p>
         I'm a <span class="text-red-400 font-semibold">Lead Unity Developer</span> with 5+ years of shipping mobile and PC games, from Android hyper-casual hits to a grand
-        strategy on Steam. I lead teams of developers and artists, work directly with international publishers, and own releases end
-        to end: gameplay, UI, monetization, builds and live-ops.
+        strategy on Steam. I lead cross-functional teams of developers, artists, game and level designers and QA, run technical
+        interviews for new hires, work directly with international publishers, and own releases end to end: gameplay, UI,
+        monetization, builds and live-ops.
       </p>
       <p>
         My best-known work is <span class="text-red-400 font-semibold">Countryballs: Power Protocol</span>. It launched on a fixed date with open bugs and unpolished
-        mechanics, and only half of its first Steam reviews were positive. After launch I was given full ownership of the game and its
-        team: we shipped 20 updates and a DLC, and <span class="text-red-400 font-semibold">89% of its 2026 Steam reviews are positive</span>. The mobile edition passed
+        mechanics, and only half of its first Steam reviews were positive. After launch I was given the whole project: code, game design,
+        the Steam page and the team. We started a Discord server and talked with players, added new mechanics and polished old ones,
+        shipped 20 updates and a DLC, and <span class="text-red-400 font-semibold">89% of its 2026 Steam reviews are positive</span>. The mobile edition passed
         500K installs on Google Play. Since then the team has grown several times over and runs three projects in parallel.
       </p>
       <p>
@@ -309,7 +311,11 @@
           <ul class="space-y-2">
             <li class="flex items-center">
               <span class="mr-2 text-red-500">•</span>
-              Teams of developers and artists
+              Teams of developers, artists, game and level designers, QA
+            </li>
+            <li class="flex items-center">
+              <span class="mr-2 text-red-500">•</span>
+              Technical interviews for new hires
             </li>
             <li class="flex items-center">
               <span class="mr-2 text-red-500">•</span>
@@ -338,19 +344,20 @@
     <div class="flex items-center gap-4 mb-8">
       <h2 class="text-4xl md:text-5xl font-bold text-red-500 tracking-wide">AI-Powered Workflow</h2>
     </div>
-    <p class="ai-lead">I run AI agents as a team that I direct and review, not as autocomplete. The goal: a small team ships
+    <p class="ai-lead">I run AI agents (Claude Code, OpenAI Codex, Google Gemini and others) as a team that I direct and review,
+      not as autocomplete. The goal: a small team ships
       faster and quality stays high, because every change passes builds, tests and an independent review before I approve it.</p>
 
     <div class="ai-grid">
       <article class="ai-card">
-        <p class="ai-stat">9</p>
+        <p class="ai-stat">10+</p>
         <h3>game projects with their own agent team</h3>
         <p>Each repo gets a tech-lead agent that plans the work and delegates to specialists (gameplay, UI, media, QA review),
           working from the project's own knowledge base and coding standards.</p>
       </article>
       <article class="ai-card">
-        <p class="ai-stat">29</p>
-        <h3>custom skills for Claude Code and Codex</h3>
+        <p class="ai-stat">30+</p>
+        <h3>custom skills for my AI agents</h3>
         <p>Figma screen to Unity hierarchy with sprites, fonts and anchors; Unity debugging and Android build triage; repair of
           merge-corrupted prefabs; balance docs with verified Excel calculators; competitor teardowns turned into a prioritized
           backlog; responsive UI and game-feel reviews.</p>
@@ -371,7 +378,7 @@
     </div>
 
     <div class="ai-tools" aria-label="AI tools">
-      <span>Claude Code</span><span>OpenAI Codex</span><span>MCP for Unity</span><span>Unity CLI</span><span>Figma MCP</span><span>.NET</span><span>TypeScript</span>
+      <span>Claude Code</span><span>OpenAI Codex</span><span>Google Gemini</span><span>MCP for Unity</span><span>Unity CLI</span><span>Figma MCP</span><span>.NET</span><span>TypeScript</span>
     </div>
   </section>
   <!-- END AI WORKFLOW SECTION -->
@@ -402,52 +409,6 @@
   <!-- ============================================================== -->
   <main class="max-w-7xl mx-auto px-6 py-12">
 
-    <!-- ============================================================== -->
-    <!-- FEATURED - hand-picked projects; each card jumps to its section -->
-    <!-- ============================================================== -->
-    <section id="featured" class="featured fade-in" aria-labelledby="featured-title">
-      <h2 id="featured-title" class="featured-title">Featured</h2>
-      <div class="featured-grid">
-
-        <a class="featured-card" href="#tinyfront-battle-cards" aria-label="Tinyfront: Battle Cards, jump to project">
-          <div class="featured-media is-portrait">
-            <video data-poster="Videos/Tinyfront/Tinyfront1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-              <source src="Videos/Tinyfront/Tinyfront1.mp4" type="video/mp4" />
-            </video>
-          </div>
-          <div class="featured-info"><span class="featured-cat">Tactics Card Game</span><h3>Tinyfront: Battle Cards</h3><p>Mobile 2D tactics card game: draft cards, place armies on a grid, watch battles auto-resolve.</p><span class="featured-cta">View project &rarr;</span></div>
-        </a>
-
-        <a class="featured-card" href="#countryballs-power-protocol" aria-label="Countryballs: Power Protocol, jump to project">
-          <div class="featured-media">
-            <video data-poster="Videos/Countryballs/Countryballs1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-              <source src="Videos/Countryballs/Countryballs1.mp4" type="video/mp4" />
-            </video>
-          </div>
-          <div class="featured-info"><span class="featured-cat">Grand Strategy</span><h3>Countryballs: Power Protocol</h3><p>PC/Mac 2D grand-strategy: lead one of ~166 country-ball nations across a real-world map.</p><span class="featured-cta">View project &rarr;</span></div>
-        </a>
-
-        <a class="featured-card" href="#nwo" aria-label="NWO - Anarchy Collapsed, jump to project">
-          <div class="featured-media">
-            <video data-poster="Videos/NWO/NWO1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-              <source src="Videos/NWO/NWO1.mp4" type="video/mp4" />
-            </video>
-          </div>
-          <div class="featured-info"><span class="featured-cat">Grand Strategy</span><h3>NWO - Anarchy Collapsed</h3><p>2D grand-strategy on a real-world map.</p><span class="featured-cta">View project &rarr;</span></div>
-        </a>
-
-        <a class="featured-card" href="#ship-hunter" aria-label="Ship Hunter, jump to project">
-          <div class="featured-media">
-            <video data-poster="Videos/Ship/Ship.jpg" muted loop playsinline preload="none" aria-hidden="true">
-              <source src="Videos/Ship/Ship.mp4" type="video/mp4" />
-            </video>
-          </div>
-          <div class="featured-info"><span class="featured-cat">Military Casual</span><h3>Ship Hunter</h3><p>Mobile 3D air-strike game: bomb and shoot down enemy fleets and upgrade your arsenal.</p><span class="featured-cta">View project &rarr;</span></div>
-        </a>
-      </div>
-    </section>
-    <!-- END FEATURED -->
-
   <!-- CATEGORY: Flagship Projects -->
   <div id="cat-flagship-projects" data-category="Flagship Projects" class="fade-in relative my-24 flex justify-center">
     <div class="relative w-full py-6 border-4 border-red-600 rounded-xl text-center
@@ -460,207 +421,7 @@
   </div>
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.1: Tinyfront: Battle Cards -->
-    <!-- -------------------------------------------- -->
-    <section id="tinyfront-battle-cards" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
-      <span id="throne-siege-rts-strategy" class="legacy-anchor" aria-hidden="true"></span>
-      <h2 class="text-3xl font-bold neon-red mb-4">Tinyfront: Battle Cards</h2>
-      <p class="project-meta"><span class="genre">Tactics Card Game</span><span>Lead Unity developer, gameplay + UI + release builds</span><span>Team of 10</span><span>Android, iOS, Web</span></p>
-      <div class="project-proof"><dl class="proof-stats"><div><dt>Published as</dt><dd>Tinyfront (RexGround) · Throne Siege (Plushy Bug)</dd></div><div><dt>Throne Siege on Google Play</dt><dd>1K+ installs · 4.0★ (63)</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.rg.tinyfront" target="_blank" rel="noopener noreferrer">Google Play · Tinyfront</a><a class="store-btn" href="https://play.google.com/store/apps/details?id=thrones.kingdom.tactics.war.card.fortress.takeover" target="_blank" rel="noopener noreferrer">Google Play · Throne Siege</a></div></div>
-      <p class="text-gray-300 mb-6 max-w-4xl">
-        A full mobile strategy product with its own meta game. Every round the player drafts cards to deploy units, buildings and buffs on a tile grid, then a deterministic auto-battle plays out against an AI opponent that drafts and picks boosters like a player. Twelve arenas, each with its own faction, units and card pool, are wrapped in a progression loop of card upgrades, chests, boosters, cups and a shop, all drawn in Spine skeletal animation.
-      </p>
-
-      <!-- Gallery Swiper -->
-      <div class="swiper mySwiper">
-        <div class="swiper-wrapper">
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle between two armies full size"
-       onclick="openModal('Videos/Tinyfront/Tinyfront5.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront5.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tinyfront/Tinyfront5.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, loading screen key art full size"
-       onclick="openModal('Images/Tinyfront/Tinyfront1.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront1.jpg" alt="Tinyfront: Battle Cards, loading screen key art"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle 1 full size"
-       onclick="openModal('Videos/Tinyfront/Tinyfront1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tinyfront/Tinyfront1.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle 2 full size"
-       onclick="openModal('Videos/Tinyfront/Tinyfront2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront2.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tinyfront/Tinyfront2.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, two armies facing off before a battle full size"
-       onclick="openModal('Images/Tinyfront/Tinyfront2.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront2.jpg" alt="Tinyfront: Battle Cards, two armies facing off before a battle"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: challenge, opponent search and first turns full size"
-       onclick="openModal('Videos/Tinyfront/Tinyfront6.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront6.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tinyfront/Tinyfront6.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, arena turn with three cards in hand full size"
-       onclick="openModal('Images/Tinyfront/Tinyfront3.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront3.jpg" alt="Tinyfront: Battle Cards, arena turn with three cards in hand"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle 3 full size"
-       onclick="openModal('Videos/Tinyfront/Tinyfront3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront3.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tinyfront/Tinyfront3.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle 4 full size"
-       onclick="openModal('Videos/Tinyfront/Tinyfront4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront4.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tinyfront/Tinyfront4.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, opponent search versus screen full size"
-       onclick="openModal('Images/Tinyfront/Tinyfront5.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront5.jpg" alt="Tinyfront: Battle Cards, opponent search versus screen"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: card collection by faction and unit upgrades full size"
-       onclick="openModal('Videos/Tinyfront/Tinyfront7.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront7.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tinyfront/Tinyfront7.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: faction browsing and archer upgrades full size"
-       onclick="openModal('Videos/Tinyfront/Tinyfront8.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront8.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Tinyfront/Tinyfront8.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): victory popup with rewards full size"
-       onclick="openModal('Images/Tinyfront/Tinyfront4.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront4.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): victory popup with rewards"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): arena unlock popup full size"
-       onclick="openModal('Images/Tinyfront/Tinyfront6.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront6.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): arena unlock popup"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5181" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): card collection full size"
-       onclick="openModal('Images/Tinyfront/Tinyfront7.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront7.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): card collection"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): shop with card packs full size"
-       onclick="openModal('Images/Tinyfront/Tinyfront8.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront8.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): shop with card packs"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): chest opening full size"
-       onclick="openModal('Images/Tinyfront/Tinyfront9.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront9.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): chest opening"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-        </div>
-        <!-- Navigation Buttons -->
-        <div class="swiper-button-next text-red-500"></div>
-        <div class="swiper-button-prev text-red-500"></div>
-      </div>
-
-      <details class="project-details">
-        <summary>Features &amp; tech</summary>
-        <ul><li><strong>Stack:</strong> Unity 6 (URP), Zenject DI, UniTask, DOTween, Spine; LevelPlay ads, IAP, Firebase Remote Config, AppMetrica, AppsFlyer</li><li><strong>Mechanics:</strong> card drafting with drag-and-place and a placement ghost, per-phase state machines (building / battle / booster / shop), auto-battle with up to 7 units per cell, enemy AI that drafts cards and picks boosters</li><li><strong>Content:</strong> 12 arenas with separate factions, units, buildings and buffs; card upgrades, chests and boosters</li><li><strong>Milestones:</strong> a responsive battle simulation and UI on mobile, balance configs kept in sync with the GDD, an in-house analytics dashboard and event system, Firebase dependency resolution on Android, production builds shipped through a Unity 6 upgrade</li></ul>
-      </details>
-
-      <!-- Project Technologies -->
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Spine</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">DOTween</span>
-      </div>
-    </section>
-    <!-- END PROJECT 1.1 -->
-
-    <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.2: Countryballs: Power Protocol (Steam + Mobile + DLC) -->
+    <!-- PROJECT 1.1: Countryballs: Power Protocol (Steam + Mobile + DLC) -->
     <!-- -------------------------------------------- -->
     <section id="countryballs-power-protocol" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
       <span id="countryballs-power-protocol-steam" class="legacy-anchor" aria-hidden="true"></span>
@@ -1202,9 +963,10 @@
         <ol class="case-steps">
           <li><span class="case-step">Problem</span><p>The game launched in July 2025 on a fixed publisher date, with open bugs, soft locks and
             unpolished mechanics. Only half of its launch-quarter Steam reviews were positive.</p></li>
-          <li><span class="case-step">What I did</span><p>I was given full ownership of the code base (about 9,600 C# files) and a team of
-            developers and artists. We removed soft locks and save-loading bugs, reworked mechanics and the simulation of ~166
-            countries, shipped 20 updates and the Secret Technologies DLC, built a zombie DLC and brought the game to Android and
+          <li><span class="case-step">What I did</span><p>I was given the whole project, not only its code base (about 9,600 C# files): game
+            design, the Steam page and store settings, and a team of developers, artists, game and level designers and QA. We started
+            a Discord server, talked with players and answered their questions, removed soft locks and save-loading bugs, added new
+            mechanics, polished existing ones, reworked the simulation of ~166 countries, shipped 20 updates and the Secret Technologies DLC, built a zombie DLC and brought the game to Android and
             iOS, with AI agents speeding up debugging, docs and reviews.</p></li>
           <li><span class="case-step">Result</span><p>89% positive Steam reviews in 2026 (115 of 129). On mobile: 500K+ installs, a Google Play
             rating up from 3.7 (August 2026) to 4.1, and 4.5★ on the App Store. The team then grew several times over and now
@@ -1227,10 +989,24 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">URP (2D)</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">DOTween</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Spine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Burst</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Jobs System</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WorldMapStrategyKit</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Steamworks.NET</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">I2 Localization</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Remote Config</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">LevelPlay</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppMetrica</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Tick-based simulation</span>
       </div>
 
       <details class="project-details">
@@ -1238,24 +1014,16 @@
         <ul><li><strong>PC · Stack:</strong> Unity 2023.2 (URP 2D), Zenject, UniTask, DOTween, Spine, I2 Localization, WorldMapStrategyKit, BestHTTP, Newtonsoft.Json saves</li><li><strong>PC · Mechanics:</strong> tick-driven simulation with tiered update cadence, ~166 countries, diplomacy and influence, economy, armies, DLC wars, leaders and skill tree</li><li><strong>PC · Content:</strong> JSON configs in StreamingAssets, chapters, events, quests and achievements</li><li><strong>PC · Milestones:</strong> scale and performance of a large simulation, a manually refactored vendor map plugin, per-save scene context, localization with Asian fonts, full audit and GDD documentation for the repo</li><li><strong>Mobile · Stack:</strong> Unity 6, Zenject, UniTask, Spine, WorldMapStrategyKit, I2 Localization; LevelPlay ads, IAP, AppMetrica, AppsFlyer, Firebase</li><li><strong>Mobile · Mechanics:</strong> real-world map with selectable countries, production economy, armies and battles, diplomacy, revolts, tutorials</li><li><strong>Mobile · Content:</strong> code base shared with the Steam build, plus a mobile shop, ads and purchase layer</li><li><strong>Mobile · Milestones:</strong> a huge codebase running on a vendor map plugin, tutorial and battle soft locks eliminated, reliable save loading, IAP with buy-button gating, migration to Unity 6000.0.83 with Android API 36</li></ul>
       </details>
 
-      <!-- Project Technologies -->
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WorldMapStrategyKit</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">LevelPlay</span>
-      </div>
-    </section>
-    <!-- END PROJECT 1.2 -->
+          </section>
+    <!-- END PROJECT 1.1 -->
+
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.3: NWO - Anarchy Collapsed -->
+    <!-- PROJECT 1.2: NWO - Anarchy Collapsed -->
     <!-- -------------------------------------------- -->
     <section id="nwo" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">NWO - Anarchy Collapsed</h2>
-      <p class="project-meta"><span class="genre">Grand Strategy</span><span>Lead Unity developer, gameplay + UI + AI</span><span>Team of 6</span><span>Steam (Windows primary, macOS secondary)</span></p>
+      <p class="project-meta"><span class="genre">Grand Strategy</span><span>Lead Unity developer, gameplay + UI + army AI</span><span>Team of 6</span><span>Steam (Windows primary, macOS secondary)</span></p>
       <div class="project-proof"><dl class="proof-stats"><div><dt>Status</dt><dd>Coming soon on Steam</dd></div><div><dt>Publisher</dt><dd>KNK DEVELOP</dd></div></dl><div class="store-links"><a class="store-btn" href="https://store.steampowered.com/app/3275610/" target="_blank" rel="noopener noreferrer">Steam · Wishlist</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         The first full build of the Countryballs strategy engine. Countries, armies, diplomacy, influence and an industrial economy play out on a real-world map. It is the project where the diplomacy system, the influence dashboard and the aggressive army AI were designed.
@@ -1467,20 +1235,30 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">URP (2D)</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">DOTween</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Spine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Burst</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Jobs System</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WorldMapStrategyKit</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Steamworks.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">I2 Localization</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Army AI</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Diplomacy and economy</span>
       </div>
     </section>
-    <!-- END PROJECT 1.3 -->
+    <!-- END PROJECT 1.2 -->
+
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.4: Math Solitaire -->
+    <!-- PROJECT 1.3: Math Solitaire -->
     <!-- -------------------------------------------- -->
     <section id="math-solitaire" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Math Solitaire</h2>
-      <p class="project-meta"><span class="genre">Solitaire Puzzle</span><span>Lead Unity developer, features + tools + localization</span><span>Team of 4</span><span>Android, iOS, Playable ad</span></p>
+      <p class="project-meta"><span class="genre">Solitaire Puzzle</span><span>Lead Unity developer, features + tools + localization</span><span>Team of 4</span><span>Android, iOS, Playable ads</span></p>
       <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>10K+ installs · 4.7★ (355)</dd></div><div><dt>Released</dt><dd>Jun 2026</dd></div><div><dt>Publishers</dt><dd>RexGround · Webmate</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.rg.math.solitaire" target="_blank" rel="noopener noreferrer">Google Play</a><a class="store-btn" href="https://apps.apple.com/us/app/math-solitaire-number-puzzle/id6769379908" target="_blank" rel="noopener noreferrer">App Store</a></div></div>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A 300-level solitaire puzzle rebuilt from a word-game template into a math game. The player moves number and expression cards between stacks to clear the board, with undo, a smart hint engine, an interactive tutorial and 10 languages. Levels are delivered as data and can be changed live, and the whole game was balanced with a custom simulator.
@@ -1617,7 +1395,8 @@
             difficulty curve, built by a team of four.</p></li>
           <li><span class="case-step">What I did</span><p>Rebuilt the core around number and expression cards with undoable command-pattern moves,
             wrote the hint engine and tutorial, and tuned every level with a Python simulator. Levels ship as data and can be
-            retuned live through Remote Config. I also built the HTML5 playable ad for user acquisition.</p></li>
+            retuned live through Remote Config. For user acquisition I built HTML5 playable ads (Phaser 3, TypeScript) for AppLovin
+            and Google Ads in five A/B variants, and we advertised the game on several ad platforms.</p></li>
           <li><span class="case-step">Result</span><p>Released on Android and iOS in 10 languages: 10K+ installs and 4.7★ from 355 ratings on
             Google Play. A stability pass cut the Android ANR rate from 1.46% on the worst build to 0.39%, under Google Play's 0.47%
             threshold, with a 0.14% crash rate (December 2026).</p></li>
@@ -1631,193 +1410,33 @@
 
       <!-- Project Technologies -->
       <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity 6</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">URP</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase Remote Config</span>
-      </div>
-    </section>
-    <!-- END PROJECT 1.4 -->
-
-    <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.5: KidsProject (WalkSafe) -->
-    <!-- -------------------------------------------- -->
-    <section id="kidsproject-walksafe" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
-      <h2 class="text-3xl font-bold neon-red mb-4">KidsProject (WalkSafe)</h2>
-      <p class="project-meta"><span class="genre">Educational</span><span>Main Unity developer</span><span>Team of 6</span><span>Android, iOS</span></p>
-      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>5K+ installs</dd></div><div><dt>Published as</dt><dd>Walk Safe (UDA NGO)</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.RaccoonsGames.KidsProject" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
-      <p class="text-gray-300 mb-6 max-w-4xl">
-        An educational 3D adventure that teaches children to stay safe around traffic and dangerous objects. Cinematic Timeline cutscenes, an encyclopedia of dangerous items with warnings, six puzzle mini-games, six 3D map sets, a skin shop and a leaderboard make it a full product.
-      </p>
-
-      <!-- Gallery Swiper -->
-      <div class="swiper mySwiper">
-        <div class="swiper-wrapper">
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 1 full size"
-       onclick="openModal('Videos/Kids/Kids1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Kids/Kids1.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open KidsProject (WalkSafe), intro cutscene, boy with a phone full size"
-       onclick="openModal('Images/Kids/Kids1.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Kids/Kids1.jpg" alt="KidsProject (WalkSafe), intro cutscene, boy with a phone"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 2 full size"
-       onclick="openModal('Videos/Kids/Kids2.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids2.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Kids/Kids2.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open KidsProject (WalkSafe), child meets a rescuer on a park path full size"
-       onclick="openModal('Images/Kids/Kids2.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Kids/Kids2.jpg" alt="KidsProject (WalkSafe), child meets a rescuer on a park path"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 3 full size"
-       onclick="openModal('Videos/Kids/Kids3.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids3.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Kids/Kids3.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Image -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open KidsProject (WalkSafe), boy and his dog in a cutscene full size"
-       onclick="openModal('Images/Kids/Kids3.jpg', 'image')">
-    <img loading="lazy" decoding="async" src="Images/Kids/Kids3.jpg" alt="KidsProject (WalkSafe), boy and his dog in a cutscene"
-         class="w-full h-full object-cover" />
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 4 full size"
-       onclick="openModal('Videos/Kids/Kids4.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids4.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Kids/Kids4.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 5 full size"
-       onclick="openModal('Videos/Kids/Kids5.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids5.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Kids/Kids5.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 6 full size"
-       onclick="openModal('Videos/Kids/Kids6.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids6.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Kids/Kids6.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 7 full size"
-       onclick="openModal('Videos/Kids/Kids7.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids7.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Kids/Kids7.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 8 full size"
-       onclick="openModal('Videos/Kids/Kids8.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids8.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Kids/Kids8.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 9 full size"
-       onclick="openModal('Videos/Kids/Kids9.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids9.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Kids/Kids9.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 10 full size"
-       onclick="openModal('Videos/Kids/Kids10.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids10.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Kids/Kids10.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 11 full size"
-       onclick="openModal('Videos/Kids/Kids11.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids11.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/Kids/Kids11.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-        </div>
-        <!-- Navigation Buttons -->
-        <div class="swiper-button-next text-red-500"></div>
-        <div class="swiper-button-prev text-red-500"></div>
-      </div>
-
-      <details class="project-details">
-        <summary>Features &amp; tech</summary>
-        <ul><li><strong>Stack:</strong> Unity 6 (upgraded from 2022.3), custom DI and state machines, Addressables, Cinemachine, Timeline, A* Pathfinding, EasyRoads3D, Odin, Nice Vibrations</li><li><strong>Mechanics:</strong> six mini-games (Match, Maze, Pair, Puzzle, Search, Sort) including a procedural maze generator with a hint path, safety encyclopedia, danger-warning flows</li><li><strong>Content:</strong> six 3D map sets (amusement park, beach, parking, parks, village, school), cutscenes, third-party 3D packs (vehicles, nature, characters)</li><li><strong>Milestones:</strong> heavy 3D content running on mobile, a procedural maze with hints, animation and cinematics pipeline, engine upgrade from 2022.3 to Unity 6</li></ul>
-      </details>
-
-      <!-- Project Technologies -->
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Timeline</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">R3</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Addressables</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">A* Pathfinding</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Odin Inspector</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">I2 Localization</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase Remote Config</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AdMob</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Adjust</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppMetrica</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Command pattern</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Playable ads (Phaser 3, TypeScript)</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Python level-balance simulator</span>
       </div>
     </section>
-    <!-- END PROJECT 1.5 -->
+    <!-- END PROJECT 1.3 -->
+
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 1.6: The Last Outpost -->
+    <!-- PROJECT 1.4: The Last Outpost -->
     <!-- -------------------------------------------- -->
     <section id="the-last-outpost" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">The Last Outpost</h2>
@@ -1921,10 +1540,384 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Custom DI</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Data-driven levels</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NavMesh</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Appodeal</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">CleverAds</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Apple and Google sign-in</span>
+      </div>
+    </section>
+    <!-- END PROJECT 1.4 -->
+
+
+    <!-- -------------------------------------------- -->
+    <!-- PROJECT 1.5: Tinyfront: Battle Cards -->
+    <!-- -------------------------------------------- -->
+    <section id="tinyfront-battle-cards" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
+      <span id="throne-siege-rts-strategy" class="legacy-anchor" aria-hidden="true"></span>
+      <h2 class="text-3xl font-bold neon-red mb-4">Tinyfront: Battle Cards</h2>
+      <p class="project-meta"><span class="genre">Tactics Card Game</span><span>Lead Unity developer, gameplay + UI + release builds</span><span>Team of 10</span><span>Android, iOS, Web</span><span>In development</span></p>
+      <p class="text-gray-300 mb-6 max-w-4xl">
+        A full mobile strategy product with its own meta game. Every round the player drafts cards to deploy units, buildings and buffs on a tile grid, then a deterministic auto-battle plays out against an AI opponent that drafts and picks boosters like a player. Twelve arenas, each with its own faction, units and card pool, are wrapped in a progression loop of card upgrades, chests, boosters, cups and a shop, all drawn in Spine skeletal animation.
+      </p>
+
+      <!-- Gallery Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle between two armies full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront5.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront5.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront5.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, loading screen key art full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront1.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront1.jpg" alt="Tinyfront: Battle Cards, loading screen key art"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle 1 full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront1.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront1.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle 2 full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront2.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront2.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, two armies facing off before a battle full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront2.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront2.jpg" alt="Tinyfront: Battle Cards, two armies facing off before a battle"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: challenge, opponent search and first turns full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront6.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront6.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront6.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, arena turn with three cards in hand full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront3.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront3.jpg" alt="Tinyfront: Battle Cards, arena turn with three cards in hand"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle 3 full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront3.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront3.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: arena battle 4 full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront4.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront4.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, opponent search versus screen full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront5.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront5.jpg" alt="Tinyfront: Battle Cards, opponent search versus screen"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: card collection by faction and unit upgrades full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront7.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront7.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront7.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play Tinyfront: Battle Cards gameplay clip: faction browsing and archer upgrades full size"
+       onclick="openModal('Videos/Tinyfront/Tinyfront8.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Tinyfront/Tinyfront8.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Tinyfront/Tinyfront8.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): victory popup with rewards full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront4.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront4.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): victory popup with rewards"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): arena unlock popup full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront6.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront6.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): arena unlock popup"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5181" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): card collection full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront7.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront7.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): card collection"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): shop with card packs full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront8.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront8.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): shop with card packs"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+<!-- Slide: Image -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5162" role="button" tabindex="0" aria-label="Open Tinyfront: Battle Cards, UI design (Figma): chest opening full size"
+       onclick="openModal('Images/Tinyfront/Tinyfront9.jpg', 'image')">
+    <img loading="lazy" decoding="async" src="Images/Tinyfront/Tinyfront9.jpg" alt="Tinyfront: Battle Cards, UI design (Figma): chest opening"
+         class="w-full h-full object-cover" />
+  </div>
+</div>
+
+        </div>
+        <!-- Navigation Buttons -->
+        <div class="swiper-button-next text-red-500"></div>
+        <div class="swiper-button-prev text-red-500"></div>
+      </div>
+
+      <details class="project-details">
+        <summary>Features &amp; tech</summary>
+        <ul><li><strong>Stack:</strong> Unity 6 (URP), Zenject DI, UniTask, DOTween, Spine; LevelPlay ads, IAP, Firebase Remote Config, AppMetrica, AppsFlyer</li><li><strong>Mechanics:</strong> card drafting with drag-and-place and a placement ghost, per-phase state machines (building / battle / booster / shop), auto-battle with up to 7 units per cell, enemy AI that drafts cards and picks boosters</li><li><strong>Content:</strong> 12 arenas with separate factions, units, buildings and buffs; card upgrades, chests and boosters</li><li><strong>Milestones:</strong> a responsive battle simulation and UI on mobile, balance configs kept in sync with the GDD, an in-house analytics dashboard and event system, Firebase dependency resolution on Android, production builds shipped through a Unity 6 upgrade</li></ul>
+      </details>
+
+      <!-- Project Technologies -->
+      <div class="mt-6 flex flex-wrap gap-2">
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity 6</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">URP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">DOTween</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Spine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Addressables</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Input System</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">I2 Localization</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">LevelPlay</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase Remote Config</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppMetrica</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Deterministic auto-battle</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AI opponent</span>
+      </div>
+    </section>
+    <!-- END PROJECT 1.5 -->
+
+
+    <!-- -------------------------------------------- -->
+    <!-- PROJECT 1.6: KidsProject (WalkSafe) -->
+    <!-- -------------------------------------------- -->
+    <section id="kidsproject-walksafe" class="fade-in mb-16 border-glow tier-flagship rounded-lg p-6 bg-black">
+      <h2 class="text-3xl font-bold neon-red mb-4">KidsProject (WalkSafe)</h2>
+      <p class="project-meta"><span class="genre">Educational</span><span>Main Unity developer</span><span>Team of 6</span><span>Android, iOS</span></p>
+      <div class="project-proof"><dl class="proof-stats"><div><dt>Google Play</dt><dd>5K+ installs</dd></div><div><dt>Published as</dt><dd>Walk Safe (UDA NGO)</dd></div></dl><div class="store-links"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.RaccoonsGames.KidsProject" target="_blank" rel="noopener noreferrer">Google Play</a></div></div>
+      <p class="text-gray-300 mb-6 max-w-4xl">
+        An educational 3D adventure that teaches children to stay safe around traffic and dangerous objects. Cinematic Timeline cutscenes, an encyclopedia of dangerous items with warnings, six puzzle mini-games, six 3D map sets, a skin shop and a leaderboard make it a full product.
+      </p>
+
+      <!-- Gallery Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 1 full size"
+       onclick="openModal('Videos/Kids/Kids1.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids1.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Kids/Kids1.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 2 full size"
+       onclick="openModal('Videos/Kids/Kids2.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids2.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Kids/Kids2.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 3 full size"
+       onclick="openModal('Videos/Kids/Kids3.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids3.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Kids/Kids3.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 4 full size"
+       onclick="openModal('Videos/Kids/Kids4.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids4.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Kids/Kids4.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 5 full size"
+       onclick="openModal('Videos/Kids/Kids5.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids5.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Kids/Kids5.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 6 full size"
+       onclick="openModal('Videos/Kids/Kids6.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids6.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Kids/Kids6.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 7 full size"
+       onclick="openModal('Videos/Kids/Kids7.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids7.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Kids/Kids7.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 8 full size"
+       onclick="openModal('Videos/Kids/Kids8.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids8.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Kids/Kids8.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 9 full size"
+       onclick="openModal('Videos/Kids/Kids9.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids9.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Kids/Kids9.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 10 full size"
+       onclick="openModal('Videos/Kids/Kids10.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids10.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Kids/Kids10.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+<!-- Slide: Video -->
+<div class="swiper-slide flex justify-center">
+  <div class="gallery-tile border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 0.5625" role="button" tabindex="0" aria-label="Play KidsProject (WalkSafe) gameplay clip 11 full size"
+       onclick="openModal('Videos/Kids/Kids11.mp4', 'video')">
+    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/Kids/Kids11.jpg" muted loop playsinline preload="none" aria-hidden="true">
+      <source src="Videos/Kids/Kids11.mp4" type="video/mp4" />
+    </video>
+  </div>
+</div>
+
+        </div>
+        <!-- Navigation Buttons -->
+        <div class="swiper-button-next text-red-500"></div>
+        <div class="swiper-button-prev text-red-500"></div>
+      </div>
+
+      <details class="project-details">
+        <summary>Features &amp; tech</summary>
+        <ul><li><strong>Stack:</strong> Unity 6 (upgraded from 2022.3), custom DI and state machines, Addressables, Cinemachine, Timeline, A* Pathfinding, EasyRoads3D, Odin, Nice Vibrations</li><li><strong>Mechanics:</strong> six mini-games (Match, Maze, Pair, Puzzle, Search, Sort) including a procedural maze generator with a hint path, safety encyclopedia, danger-warning flows</li><li><strong>Content:</strong> six 3D map sets (amusement park, beach, parking, parks, village, school), cutscenes, third-party 3D packs (vehicles, nature, characters)</li><li><strong>Milestones:</strong> heavy 3D content running on mobile, a procedural maze with hints, animation and cinematics pipeline, engine upgrade from 2022.3 to Unity 6</li></ul>
+      </details>
+
+      <!-- Project Technologies -->
+      <div class="mt-6 flex flex-wrap gap-2">
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity 6</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Custom DI</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">State machines</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Addressables</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Timeline</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Animation Rigging</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">A* Pathfinding</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">EasyRoads3D</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Odin Inspector</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Nice Vibrations</span>
       </div>
     </section>
     <!-- END PROJECT 1.6 -->
@@ -2113,12 +2106,23 @@
 
       <!-- Project Technologies -->
       <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity 6</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">URP</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Zenject</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">R3</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">DOTween</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Odin Inspector</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Appodeal</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Google Play Games</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Sign in with Apple</span>
       </div>
     </section>
     <!-- END PROJECT 2.1 -->
@@ -2207,10 +2211,17 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">UniTask</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">DOTween</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">LevelPlay</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Nice Vibrations</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Appodeal</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">LevelPlay</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppLovin MAX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Apple and Google sign-in</span>
       </div>
     </section>
     <!-- END PROJECT 2.2 -->
@@ -2295,9 +2306,15 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">PathCreator</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Joystick Pack</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Json.NET saves</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WarFX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Nice Vibrations</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppLovin MAX</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Singular</span>
       </div>
     </section>
@@ -2382,7 +2399,12 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Joystick Pack</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">PathCreator</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">QuickOutline</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NVJOB Water</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WarFX</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppLovin MAX</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
@@ -2483,9 +2505,14 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Obi</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Obi Rope</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Joystick Pack</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppLovin MAX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Adjust</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
       </div>
     </section>
@@ -2496,7 +2523,7 @@
     <!-- -------------------------------------------- -->
     <section id="pet-cafe-shop" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Pet Cafe Shop</h2>
-      <p class="project-meta"><span class="genre">Idle Tycoon</span><span>Unity developer, gameplay + AI</span><span>Team of 2</span><span>Android</span></p>
+      <p class="project-meta"><span class="genre">Idle Tycoon</span><span>Unity developer, gameplay + NPC AI</span><span>Team of 2</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A 3D idle tycoon in which AI pet customers walk in and wait for service while the player produces food and drinks, buys tables and hires employees. Buffs, a star rating and a shop deepen the loop across two levels.
       </p>
@@ -2560,10 +2587,19 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NavMesh</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NPC AI</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">PathCreator</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Joystick Pack</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">QuickOutline</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Ketchapp SDK</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity Ads</span>
       </div>
     </section>
     <!-- END PROJECT 2.6 -->
@@ -2660,9 +2696,11 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Addressables</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Localization</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity Localization</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Joystick Pack</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">QuickOutline</span>
       </div>
     </section>
@@ -2673,7 +2711,7 @@
     <!-- -------------------------------------------- -->
     <section id="phunky-pharmacy" class="fade-in mb-16 border-glow tier-mobile rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Phunky Pharmacy</h2>
-      <p class="project-meta"><span class="genre">Idle Tycoon</span><span>Unity developer, gameplay + AI</span><span>Team of 2</span><span>Android</span></p>
+      <p class="project-meta"><span class="genre">Idle Tycoon</span><span>Unity developer, gameplay + NPC AI</span><span>Team of 2</span><span>Android</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A pharmacy-themed idle tycoon with a full production chain: pill generators feed conveyors and tables that level up, while AI patients and doctors move through the shop. Buffs, a shop and three playable-ad style bonus levels (merge, painting, pig) round out the game.
       </p>
@@ -2796,10 +2834,17 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NavMesh</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NPC AI</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">PaintIn3D</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Joystick Pack</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Epic Toon FX</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppLovin MAX</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Adjust</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Lion Studios SDK</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
       </div>
     </section>
     <!-- END PROJECT 2.8 -->
@@ -2863,10 +2908,16 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">DOTween</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">WarFX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Visual Scripting</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Kwalee SDK</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
       </div>
     </section>
     <!-- END PROJECT 2.9 -->
@@ -2911,10 +2962,17 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Addressables</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Localization</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity Localization</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Epic Toon FX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Joystick Pack</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Parse</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Google Play Games</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">TinySauce SDK</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
       </div>
     </section>
     <!-- END PROJECT 2.10 -->
@@ -2979,10 +3037,17 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Physics</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NiceVibrations</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">FImpossible animation</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Epic Toon FX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Nice Vibrations</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppLovin MAX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Adjust</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Lion Studios SDK</span>
       </div>
     </section>
     <!-- END PROJECT 3.1 -->
@@ -3026,10 +3091,16 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NiceVibrations</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Epic Toon FX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Nice Vibrations</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">IronSource</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Parse</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">MoonSDK</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
       </div>
     </section>
     <!-- END PROJECT 3.2 -->
@@ -3103,10 +3174,15 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Epic Toon FX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">IronSource</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Firebase</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Parse</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">MoonSDK</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Adjust</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
       </div>
     </section>
     <!-- END PROJECT 3.3 -->
@@ -3204,10 +3280,14 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Physics</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Configurable Joints</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Epic Toon FX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
       </div>
     </section>
     <!-- END PROJECT 3.4 -->
@@ -3271,10 +3351,14 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Animator</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">TextMesh Pro</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">QuickOutline</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
       </div>
     </section>
     <!-- END PROJECT 3.5 -->
@@ -3339,10 +3423,18 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">PaintIn3D</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">PathCreator</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Epic Toon FX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">QuickOutline</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppLovin MAX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Adjust</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
       </div>
     </section>
     <!-- END PROJECT 3.6 -->
@@ -3416,10 +3508,14 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Water2D</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Lightweight RP</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">TextMesh Pro</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
       </div>
     </section>
     <!-- END PROJECT 3.7 -->
@@ -3534,10 +3630,14 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Procedural Meshes</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Water Pro</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">TinySauce SDK</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity IAP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity Ads</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity Analytics</span>
       </div>
     </section>
     <!-- END PROJECT 3.8 -->
@@ -3625,10 +3725,14 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">URP</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Shader Graph</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Post-processing</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">PathCreator</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">DOTween</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">GameAnalytics</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
       </div>
     </section>
     <!-- END PROJECT 3.9 -->
@@ -3735,9 +3839,14 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Input System</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">DOTween</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">QuickOutline</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Post-processing</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">AppsFlyer</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Facebook SDK</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Kwalee SDK</span>
       </div>
     </section>
@@ -3863,9 +3972,11 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Mesh Cutting</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Shader Graph</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">SimpleTerrainEditor</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">TinySauce SDK</span>
       </div>
     </section>
@@ -3876,7 +3987,7 @@
     <!-- -------------------------------------------- -->
     <section id="global-game-jam-entry" class="fade-in mb-16 border-glow tier-casual rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Global Game Jam Entry</h2>
-      <p class="project-meta"><span class="genre">Game Jam</span><span>Unity developer, gameplay + AI</span><span>Android / PC</span></p>
+      <p class="project-meta"><span class="genre">Game Jam</span><span>Unity developer, gameplay + NPC AI</span><span>Android / PC</span></p>
       <p class="text-gray-300 mb-6 max-w-4xl">
         A jam game with a surprisingly deep AI. A wolf and bots hunt the player with full state machines, while the player hides, leaves footprints, casts spells and opens doors with keys across procedurally built levels with a tutorial.
       </p>
@@ -3945,10 +4056,13 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">NavMesh</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">State Machines</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Joystick Pack</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Epic Toon FX</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Toony Colors Pro</span>
       </div>
     </section>
     <!-- END PROJECT 3.12 -->
@@ -3965,64 +4079,7 @@
   </div>
 
     <!-- -------------------------------------------- -->
-    <!-- PROJECT 4.1: Void Island -->
-    <!-- -------------------------------------------- -->
-    <section id="void-island" class="fade-in mb-16 border-glow tier-early rounded-lg p-6 bg-black">
-      <h2 class="text-3xl font-bold neon-red mb-4">Void Island</h2>
-      <p class="project-meta"><span class="genre">Survival Prototype</span><span>Unity developer, systems + gameplay</span><span>Android (landscape)</span></p>
-      <p class="text-gray-300 mb-6 max-w-4xl">
-        A feature-rich survival prototype. The player explores floating islands with a jetpack, gathers resources, crafts tools and armor and builds a house piece by piece with a grid placement system. Inventory, equipment, stats and a save system make it close to a full survival loop.
-      </p>
-
-      <!-- Gallery Swiper -->
-      <div class="swiper mySwiper">
-        <div class="swiper-wrapper">
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Void Island gameplay clip 1 full size"
-       onclick="openModal('Videos/FloatingIslands/FloatingIslands.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/FloatingIslands/FloatingIslands.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/FloatingIslands/FloatingIslands.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-<!-- Slide: Video -->
-<div class="swiper-slide flex justify-center">
-  <div class="gallery-tile is-landscape border-[4px] border-red-600 rounded-xl shadow-xl overflow-hidden cursor-pointer" style="--ar: 1.7778" role="button" tabindex="0" aria-label="Play Void Island gameplay clip 2 full size"
-       onclick="openModal('Videos/FloatingIslands/FloatingIslands1.mp4', 'video')">
-    <video class="w-full h-full object-cover pointer-events-none" data-poster="Videos/FloatingIslands/FloatingIslands1.jpg" muted loop playsinline preload="none" aria-hidden="true">
-      <source src="Videos/FloatingIslands/FloatingIslands1.mp4" type="video/mp4" />
-    </video>
-  </div>
-</div>
-
-        </div>
-        <!-- Navigation Buttons -->
-        <div class="swiper-button-next text-red-500"></div>
-        <div class="swiper-button-prev text-red-500"></div>
-      </div>
-
-      <details class="project-details">
-        <summary>Features &amp; tech</summary>
-        <ul><li><strong>Stack:</strong> Unity 2021.3, Cinemachine, Input System, Lean Touch, StarterAssets mobile, DOTween, Toony Colors Pro, QuickOutline</li><li><strong>Mechanics:</strong> grid-based house building with ghost preview (floors, walls, doors, windows, stairs), A* grid pathfinding, crafting with recipes, inventory with quick access, equipment slots with stats, jetpack movement</li><li><strong>Content:</strong> ~120 ScriptableObjects (buildings, items, equipment), 3-tier tools, armor sets, loose objects (stove, generator, filter, hammock), 94 prefabs</li><li><strong>Milestones:</strong> a full survival-crafting stack built on ScriptableObject data, a modular building system, mobile joystick and touch controls</li></ul>
-      </details>
-
-      <!-- Project Technologies -->
-      <div class="mt-6 flex flex-wrap gap-2">
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">ScriptableObjects</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Grid Building</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Cinemachine</span>
-        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Input System</span>
-      </div>
-    </section>
-    <!-- END PROJECT 4.1 -->
-
-    <!-- -------------------------------------------- -->
-    <!-- PROJECT 4.2: Fall of Winnterwall -->
+    <!-- PROJECT 4.1: Fall of Winnterwall -->
     <!-- -------------------------------------------- -->
     <section id="fall-of-winnterwall" class="fade-in mb-16 border-glow tier-early rounded-lg p-6 bg-black">
       <h2 class="text-3xl font-bold neon-red mb-4">Fall of Winnterwall</h2>
@@ -4122,13 +4179,16 @@
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Unity</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">C#</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">.NET</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">2D</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Animation</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">TextMesh Pro</span>
         <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Lightweight RP</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Custom save/load</span>
+        <span class="px-3 py-1 bg-red-900/30 border border-red-500/40 rounded-full text-sm text-red-300">Pixel art</span>
       </div>
     </section>
-    <!-- END PROJECT 4.2 -->
+    <!-- END PROJECT 4.1 -->
 
   </main>
   <!-- END PROJECTS SECTION -->
@@ -4187,10 +4247,10 @@
   <!-- SCRIPTS                                                        -->
   <!-- ============================================================== -->
   <!-- Custom JavaScript files -->
-  <script src="modal.js?v=20261223c"></script>
-  <script src="swiper-config.js?v=20261223c"></script>
-  <script src="particles-config.js?v=20261223c"></script>
-  <script src="email.js?v=20261223c"></script>
-  <script src="main.js?v=20261223c"></script>
+  <script src="modal.js?v=20261223d"></script>
+  <script src="swiper-config.js?v=20261223d"></script>
+  <script src="particles-config.js?v=20261223d"></script>
+  <script src="email.js?v=20261223d"></script>
+  <script src="main.js?v=20261223d"></script>
 </body>
 </html>

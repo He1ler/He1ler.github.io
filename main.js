@@ -100,7 +100,7 @@ function initLazyPosters() {
         });
     }, { rootMargin: '600px 0px' });
 
-    document.querySelectorAll('.swiper, .featured').forEach(el => observer.observe(el));
+    document.querySelectorAll('.swiper').forEach(el => observer.observe(el));
 }
 
 /**
@@ -139,7 +139,7 @@ function initGalleryVideos() {
         });
     }, { threshold: [0, 0.25, 0.5, 0.75, 1] });
 
-    document.querySelectorAll('.swiper video, .featured video').forEach(video => observer.observe(video));
+    document.querySelectorAll('.swiper video').forEach(video => observer.observe(video));
 }
 
 /**
@@ -219,11 +219,10 @@ function initMediaSkeletons() {
  */
 function initCategoryNav() {
     const projects = document.getElementById('projects');
-    const featured = document.getElementById('featured');
     const categories = Array.from(document.querySelectorAll('[data-category]'));
     if (!projects || categories.length === 0) return;
 
-    const targets = featured ? [{ id: 'featured', label: 'Featured', el: featured }] : [];
+    const targets = [];
     categories.forEach(el => targets.push({ id: el.id, label: el.dataset.category, el }));
 
     const bar = document.createElement('div');

@@ -40,11 +40,9 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 - Second accent: cyan `--accent` (`:root` in `main.css`) next to the neon red. Used by the sticky category
   bar, the Featured cards, the hero "View CV" button (`.btn-accent`), About sub-headings and tag hover.
   All new styles live in `main.css` (no new Tailwind utilities, so `tailwind.css` needs no regeneration).
-- **Featured strip** (`<section id="featured">`, first child of `<main>`): 4 hand-picked cards, each an
-  `<a href="#<project-id>">` with an image or a poster+muted-loop video (`initGalleryVideos` also plays
-  `.featured video`). To change the picks, edit the four `.featured-card` blocks.
+- The Featured strip was removed on 2026-12-23 (owner: visitors should land straight on the flagships).
 - **Sticky category bar**: built at runtime by `initCategoryNav()` (`main.js`) from the `[data-category]`
-  separators (+ Featured); appears once `#projects` scrolls past the top, scroll-spy highlights the
+  separators; appears once `#projects` scrolls past the top, scroll-spy highlights the
   current category. A new category separator needs `id="cat-<slug>" data-category="<Name>"` on its outer
   `div.fade-in`. Every project `<section>` has an `id` (slug of its title) for deep links.
 - **Image placeholders**: `initMediaSkeletons()` adds `.media-loading` (shimmer, min 180×320) to a gallery
@@ -88,8 +86,9 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 - **Showreel** (`#showreel`, right under the hero): `Videos/Showreel/Showreel1.mp4` (75 s, 1280x720, CRF 28, 8.2 MB;
   the one clip allowed up to 10 MB) with a poster, `preload="none"`, played only on request (`initShowreel()` in
   `main.js`: the overlay button and the hero link `.js-play-showreel`). Cut from own clips only.
-- **AI Workflow** section (`#ai-workflow`, also in the nav) after About; its numbers (29 skills, agent teams in 9
-  projects, 1,100+ AiAdjutant tests) are as of 2026-12-23. Keep studio-internal tools, hosts and codenames off it.
+- **AI Workflow** section (`#ai-workflow`, also in the nav) after About; its numbers (30+ skills, agent teams in 10+
+  projects, 1,100+ AiAdjutant tests) are as of 2026-12-23; name the vendors as "Claude Code, OpenAI Codex, Google
+  Gemini and others". Older (Winaaagame) work predates AI tools: never imply AI use there. Keep studio-internal tools, hosts and codenames off it.
 - **Case studies**: `div.case-study` (Problem / What I did / Result, optional `figure.case-chart` of CSS bars, each
   `li` with `--v: <percent>`) after the galleries of Countryballs and Math Solitaire. Sources: Steam review histogram,
   store pages and Play Vitals, read 2026-12-23. On phones it sits after the description.
@@ -138,18 +137,19 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 ## Project content
 - Source of truth for text: the owner's `Projects-Overview-All.md` (kept local, listed in `.git/info/exclude`,
   never published). Each section shows the title, role / team / platform chips, description, the gallery,
-  a collapsible "Features & tech" list (`<details class="project-details">`) and 6 tech tags.
-- 30 project sections in 4 tiers, biggest / newest first and older / smaller last: Flagship Projects
-  (Tinyfront: Battle Cards — formerly Throne Siege, new art only; Countryballs: Power Protocol — Steam,
-  Mobile and the Secret Technologies DLC in one section; NWO - Anarchy Collapsed; Math Solitaire;
-  KidsProject; The Last Outpost), Mobile Games, Hyper-Casual & Puzzles (includes Crush and Create and the
-  published Global Game Jam entry), Prototypes & Early Work (Void Island, Fall of Winnterwall). A red genre
-  chip (Puzzle, Idle Tycoon, ...) on each card replaces the old genre categories.
+  a collapsible "Features & tech" list (`<details class="project-details">`) and one row of tech tags (as many as
+  the project really used: engine, libraries, SDKs, key techniques such as Burst/Jobs).
+- 29 project sections in 4 tiers, biggest / newest first and older / smaller last: Flagship Projects
+  (Countryballs: Power Protocol — Steam, Mobile and the Secret Technologies DLC in one section; NWO - Anarchy
+  Collapsed; Math Solitaire; The Last Outpost; Tinyfront: Battle Cards — in development, no store stats;
+  KidsProject — clips only), Mobile Games, Hyper-Casual & Puzzles (includes Crush and Create and the published
+  Global Game Jam entry), Prototypes & Early Work (Fall of Winnterwall). Void Island was removed 2026-12-23.
+- Team wording (owner): teams of developers, artists, game and level designers and QA, plus work with HR and
+  technical interviews of candidates. Countryballs: the whole project was handed over (code, game design, Steam
+  page and store settings, Discord community), not only the code base.
+- A red genre chip (Puzzle, Idle Tycoon, ...) on each card replaces the old genre categories.
   Media folders: `Images|Videos/Countryballs`, `CountryballsDLC`, `CountryballsMobile`, `Tinyfront`, `MathSolitaire`, `GridGuardians`, `NWO`,
   `Kids`, `HouseBuilder`.
-- Featured strip: 2x2 cards (Tinyfront, Countryballs, NWO, Ship Hunter), each with genre chip, title,
-  the brief's one-liner and "View project"; portrait games use `.is-portrait` (contain on a dark stage).
-  On phones it becomes a swipeable row.
 - Briefs without media on the site yet: EpicUkraine. Add a section (copy a block) once they have screenshots/clips.
 - Landscape clips in the Ship Hunter / Tank Hunter / Invasion sections are shown cropped to 3:4 and several
   clips are portrait games pillarboxed inside a landscape frame (the tile `--ar` hides the bars).
@@ -159,6 +159,6 @@ prev/next list, so the `openModal('…', '…')` form is load-bearing.
 
 ## Git
 - Work directly on `main` (no `develop`). Commit messages: `P-<N> <what was done>`, continuing the
-  existing counter (last used: P-79). Commit/push only when asked (the owner has OK'd periodic local
+  existing counter (last used: P-80). Commit/push only when asked (the owner has OK'd periodic local
   commits to save progress during multi-step work; pushing still needs an explicit ask).
 - Preview locally: `python3 -m http.server 8000` from this folder (see `.claude/launch.json`).
